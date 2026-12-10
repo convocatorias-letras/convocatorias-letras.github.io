@@ -14,7 +14,9 @@ Tablón semanal de convocatorias **académicas** abiertas en letras y estudios l
 
 ## Campos de cada convocatoria
 
-`id, tipo (dossier|permanente|resenas|volumen|congreso|beca|premio), region, revista, institucion, pais, titulo, desc, resumen (condiciones, máx. 30 palabras), areas[], idiomas, referato, indexacion, requisitos, cierre (AAAA-MM-DD o null), cierreNota, publicacion, envio, url, fuente (pagina|buscador), alta`
+`id, tipo (dossier|permanente|resenas|volumen|congreso|beca|premio), region, revista, institucion, pais, titulo, desc, resumen (condiciones, máx. 30 palabras), areas[], idiomas, referato, indexacion, requisitos, cierre (AAAA-MM-DD o null), cierreNota, publicacion, envio, url, fuente (pagina|buscador), alta, lengua (es|pt|en|fr|it|otra)`
+
+**Lengua:** la mayoría de las convocatorias debe ser en español. Las en inglés son un mínimo (como máximo 5 o el 10 %, lo que sea mayor) y van con región «En inglés». `validate.py` lo controla. La lengua se muestra en cada ficha, en el RSS y en la edición semanal.
 
 `fuente: "buscador"` se muestra como «a confirmar»: se vio en un agregador pero no en la página oficial.
 
