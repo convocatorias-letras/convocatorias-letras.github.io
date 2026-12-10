@@ -18,6 +18,8 @@ cfg = json.loads((ROOT / "data/config.json").read_text(encoding="utf-8"))
 SITE = cfg["sitio"].rstrip("/") + "/"
 TIPOS = {"dossier": "Dossiers", "permanente": "Recepción permanente", "resenas": "Reseñas",
          "volumen": "Libros y capítulos", "congreso": "Congresos y jornadas", "beca": "Becas", "premio": "Premios académicos"}
+LENG = {"pt": "en portugués", "en": "en inglés", "fr": "en francés", "it": "en italiano"}
+lg = lambda i: f" [{LENG[i['lengua']].upper()}]" if i.get("lengua") in LENG else ""
 MESL = "enero febrero marzo abril mayo junio julio agosto septiembre octubre noviembre diciembre".split()
 
 hoy = dt.date.fromisoformat(data["actualizado"])
@@ -35,7 +37,7 @@ items = []
 for i in sorted(vivos, key=lambda i: (i.get("alta", ""), i["id"]), reverse=True)[:60]:
     pub = dt.datetime.combine(d(i.get("alta", data["actualizado"])), dt.time(12), dt.timezone.utc)
     cierre = f"Cierre: {larga(i['cierre'])}. " if i.get("cierre") else "Sin fecha de cierre. "
-    items.append(f"""<item><title>{e(i['revista'])}: {e(i['titulo'])}</title><link>{e(link(i))}</link><guid isPermaLink="false">{e(i['id'])}</guid><pubDate>{format_datetime(pub)}</pubDate><category>{e(TIPOS.get(i['tipo'], i['tipo']))}</category><description>{e(cierre + i.get('resumen', '') + ' ' + i.get('desc', ''))}</description></item>""")
+    items.append(f"""<item><title>{e(i['revista'])}: {e(i['titulo'])}{e(lg(i))}</title><link>{e(link(i))}</link><guid isPermaLink="false">{e(i['id'])}</guid><pubDate>{format_datetime(pub)}</pubDate><category>{e(TIPOS.get(i['tipo'], i['tipo']))}</category><description>{e(cierre + i.get('resumen', '') + ' ' + i.get('desc', ''))}</description></item>""")
 now = format_datetime(dt.datetime.combine(hoy, dt.time(12), dt.timezone.utc))
 (ROOT / "feed.xml").write_text(f"""<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0"><channel><title>Convocatorias de Letras</title><link>{SITE}</link><description>Convocatorias académicas abiertas en letras y estudios literarios. Se actualiza cada lunes.</description><language>es</language><lastBuildDate>{now}</lastBuildDate>
@@ -47,11 +49,11 @@ now = format_datetime(dt.datetime.combine(hoy, dt.time(12), dt.timezone.utc))
 def linea_md(i):
     c = f"**cierra el {larga(i['cierre'])}**" if i.get("cierre") else i.get("cierreNota") or "sin fecha de cierre"
     conf = " _(a confirmar)_" if i.get("fuente") == "buscador" else ""
-    return f"- **{i['revista']}** — {i['titulo']}. {c}.{conf} {i.get('resumen', '')} [Ver]({link(i)})"
+    return f"- **{i['revista']}**{lg(i)} — {i['titulo']}. {c}.{conf} {i.get('resumen', '')} [Ver]({link(i)})"
 def linea_html(i):
     c = f"<b>cierra el {larga(i['cierre'])}</b>" if i.get("cierre") else e(i.get("cierreNota") or "sin fecha de cierre")
     conf = " <i>(a confirmar)</i>" if i.get("fuente") == "buscador" else ""
-    return f"<li><b>{e(i['revista'])}</b>: {e(i['titulo'])}. {c}.{conf} {e(i.get('resumen', ''))} <a href=\"{e(link(i))}\">Ver</a></li>"
+    return f"<li><b>{e(i['revista'])}</b>{e(lg(i))}: {e(i['titulo'])}. {c}.{conf} {e(i.get('resumen', ''))} <a href=\"{e(link(i))}\">Ver</a></li>"
 
 titulo = f"Convocatorias de Letras · semana del {larga(data['actualizado'])}"
 intro = (f"Esta semana hay {len(vivos)} convocatorias abiertas: {len(nuevas)} nuevas y {len(pronto)} que cierran en los próximos 30 días. "

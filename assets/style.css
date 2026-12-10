@@ -107,6 +107,9 @@ select,input{font:13px "Public Sans",sans-serif;min-height:32px;padding:0 10px;b
 .pill{font-size:11px;font-weight:500;padding:1px 7px;border-radius:3px;background:light-dark(#efefed,#222);color:var(--ink);white-space:nowrap}
 .pill.typ{background:var(--c);color:#141414;font-weight:600}
 .pill.new{background:var(--red);color:#fff;font-weight:600}
+.pill.lang{background:#141414;color:#fff;font-weight:600;letter-spacing:.02em}
+.pill.lang-en{background:#1d3b8a}
+.rc .rl{color:#fff;font-weight:600}
 .pill.chk{background:transparent;color:var(--mut);box-shadow:inset 0 0 0 1px var(--line)}
 .card h3{font-size:17px;line-height:1.2;margin:2px 0 0}
 .ttl{margin:0;font-weight:500;font-size:13px}

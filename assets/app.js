@@ -8,6 +8,8 @@ const TIPOS = {
   resenas:['Reseñas','--t-resenas'], volumen:['Libros y capítulos','--t-volumen'], congreso:['Congresos y jornadas','--t-congreso'],
   beca:['Becas','--t-beca'], premio:['Premios académicos','--t-premio']
 };
+const LENG = {es:'En español', pt:'En portugués', en:'En inglés', fr:'En francés', it:'En italiano'};
+const lang = i => i.lengua && i.lengua !== 'es' ? `<span class="pill lang lang-${i.lengua}">${LENG[i.lengua] || 'Otra lengua'}</span>` : '';
 const col = t => TIPOS[t] ? `var(${TIPOS[t][1]})` : '#fff';
 const pd = s => { const [a,b,c] = s.split('-').map(Number); return new Date(a, b-1, c); };
 const t0 = new Date(); const today = new Date(t0.getFullYear(), t0.getMonth(), t0.getDate());
@@ -15,7 +17,7 @@ const days = s => Math.round((pd(s) - today) / 864e5);
 const fmt = s => { const d = pd(s); return d.getDate() + ' de ' + MESL[d.getMonth()] + ' de ' + d.getFullYear(); };
 const ymd = d => d.getFullYear() + String(d.getMonth()+1).padStart(2,'0') + String(d.getDate()).padStart(2,'0');
 
-let data, cfg = {}, st = {tipo:'todos', q:'', reg:'', area:'', orden:'cierre', saved:false};
+let data, cfg = {}, st = {tipo:'todos', q:'', reg:'', area:'', leng:'', orden:'cierre', saved:false};
 let saved = new Set();
 try { saved = new Set(JSON.parse(localStorage.getItem('cl-saved') || '[]')); } catch(e) {}
 try { const s = JSON.parse(localStorage.getItem('cl-filtros') || 'null'); if (s) st = {...st, ...s, saved:false}; } catch(e) {}
@@ -69,7 +71,7 @@ function timeline() {
   });
   tl.innerHTML = h;
   const tip = $('#tip');
-  const show = b => { const i = data.items.find(z => z.id === b.dataset.id); tip.innerHTML = `<b>${esc(i.revista.split(/[.:(]/)[0].trim())} · ${pd(i.cierre).getDate()} ${MES[pd(i.cierre).getMonth()]}</b>${esc(i.resumen || '')}`; tip.style.left = Math.min(Math.max(parseFloat(b.style.left), 18), 82) + '%'; tip.style.display = 'block'; };
+  const show = b => { const i = data.items.find(z => z.id === b.dataset.id); tip.innerHTML = `<b>${esc(i.revista.split(/[.:(]/)[0].trim())} · ${pd(i.cierre).getDate()} ${MES[pd(i.cierre).getMonth()]}${i.lengua && i.lengua !== 'es' ? ' · ' + LENG[i.lengua] : ''}</b>${esc(i.resumen || '')}`; tip.style.left = Math.min(Math.max(parseFloat(b.style.left), 18), 82) + '%'; tip.style.display = 'block'; };
   tl.onpointerover = e => { const b = e.target.closest('.dot'); if (b) show(b); };
   tl.onpointerout = () => tip.style.display = 'none';
   tl.onfocusin = e => { const b = e.target.closest('.dot'); if (b) show(b); };
@@ -83,7 +85,7 @@ function rail() {
   const v = vivos().filter(i => i.cierre && days(i.cierre) <= 30).sort((a,b) => a.cierre < b.cierre ? -1 : 1);
   $('#rail').innerHTML = v.length ? v.map(i => {
     const n = days(i.cierre);
-    return `<a class="rc" href="#c-${esc(i.id)}" data-id="${esc(i.id)}" style="--c:${col(i.tipo)}"><span class="big">${n === 0 ? 'Hoy' : n}</span><small>${n === 0 ? 'cierra hoy' : n === 1 ? 'día · ' + fmt(i.cierre) : 'días · ' + fmt(i.cierre)}</small><span class="rv">${esc(i.revista)}</span><small>${esc(TIPOS[i.tipo][0])} · ${esc(i.pais)}</small><span class="rs">${esc(i.resumen || '')}</span></a>`;
+    return `<a class="rc" href="#c-${esc(i.id)}" data-id="${esc(i.id)}" style="--c:${col(i.tipo)}"><span class="big">${n === 0 ? 'Hoy' : n}</span><small>${n === 0 ? 'cierra hoy' : n === 1 ? 'día · ' + fmt(i.cierre) : 'días · ' + fmt(i.cierre)}</small><span class="rv">${esc(i.revista)}</span><small>${esc(TIPOS[i.tipo][0])} · ${esc(i.pais)}${i.lengua && i.lengua !== 'es' ? ' · <b class="rl">' + LENG[i.lengua] + '</b>' : ''}</small><span class="rs">${esc(i.resumen || '')}</span></a>`;
   }).join('') : '<p class="empty-rail">Nada cierra en los próximos 30 días.</p>';
   $('#rail').onclick = e => { const a = e.target.closest('.rc'); if (a) { e.preventDefault(); jump(a.dataset.id); } };
   document.querySelectorAll('.arr').forEach(b => b.onclick = () => $('#rail').scrollBy({left: +b.dataset.dir * 320, behavior: 'smooth'}));
@@ -93,13 +95,16 @@ function rail() {
 function controls() {
   const v = vivos(), cnt = t => t === 'todos' ? v.length : v.filter(i => i.tipo === t).length;
   $('#tipos').innerHTML = Object.entries(TIPOS).filter(([k]) => cnt(k) > 0).map(([k,[l]]) => `<button class="chip" data-t="${k}" aria-pressed="${st.tipo === k}">${k !== 'todos' ? `<i style="--c:${col(k)}"></i>` : ''}${l} <em>${cnt(k)}</em></button>`).join('');
-  const order = ['Argentina','América Latina','Brasil y Portugal','España y Europa','En inglés','Otras lenguas'];
+  const order = ['Argentina','América Latina','España y Europa','Hispanismo internacional','Brasil y Portugal','Otras lenguas','En inglés'];
   const regs = [...new Set(data.items.map(i => i.region))].sort((a,b) => (order.indexOf(a)+99) % 99 - (order.indexOf(b)+99) % 99);
   $('#reg').innerHTML = '<option value="">Todas las regiones</option>' + regs.map(r => `<option>${esc(r)}</option>`).join('');
   const areas = [...new Set(data.items.flatMap(i => i.areas))].sort((a,b) => a.localeCompare(b, 'es'));
   $('#area').innerHTML = '<option value="">Todas las áreas</option>' + areas.map(r => `<option>${esc(r)}</option>`).join('');
   $('#tipos').onclick = e => { const b = e.target.closest('.chip'); if (b) { st.tipo = b.dataset.t; sync(); render(); } };
   $('#q').oninput = e => { st.q = e.target.value; store(); render(); };
+  const ls = Object.keys(LENG).filter(k => v.some(i => (i.lengua || 'es') === k));
+  $('#leng').innerHTML = '<option value="">Todas las lenguas</option>' + ls.map(k => `<option value="${k}">${LENG[k]} (${v.filter(i => (i.lengua || 'es') === k).length})</option>`).join('');
+  $('#leng').onchange = e => { st.leng = e.target.value; store(); render(); };
   $('#reg').onchange = e => { st.reg = e.target.value; store(); render(); };
   $('#area').onchange = e => { st.area = e.target.value; store(); render(); };
   $('#orden').onchange = e => { st.orden = e.target.value; store(); render(); };
@@ -108,7 +113,7 @@ function controls() {
 }
 function sync() {
   document.querySelectorAll('.chip').forEach(b => b.setAttribute('aria-pressed', b.dataset.t === st.tipo));
-  $('#q').value = st.q; $('#reg').value = st.reg; $('#area').value = st.area; $('#orden').value = st.orden;
+  $('#q').value = st.q; $('#reg').value = st.reg; $('#area').value = st.area; $('#leng').value = st.leng; $('#orden').value = st.orden;
   $('#saved').setAttribute('aria-pressed', st.saved); $('#savedn').textContent = saved.size ? `(${saved.size})` : '';
   store();
 }
@@ -126,7 +131,7 @@ function card(i) {
   const on = saved.has(i.id);
   return `<article class="card" id="c-${esc(i.id)}" style="--c:${col(i.tipo)}">
   <div class="ctop">${d}<button class="star" data-star="${esc(i.id)}" aria-pressed="${on}" aria-label="Guardar">${on ? '★' : '☆'}</button></div>${meter}
-  <div class="tags"><span class="pill typ">${esc(TIPOS[i.tipo]?.[0] || i.tipo)}</span>${isNew(i) ? '<span class="pill new">Nueva</span>' : ''}${i.fuente === 'buscador' ? '<span class="pill chk">a confirmar</span>' : ''}<span class="pill">${esc(i.region)}</span>${i.areas.map(a => `<span class="pill">${esc(a)}</span>`).join('')}</div>
+  <div class="tags"><span class="pill typ">${esc(TIPOS[i.tipo]?.[0] || i.tipo)}</span>${lang(i)}${isNew(i) ? '<span class="pill new">Nueva</span>' : ''}${i.fuente === 'buscador' ? '<span class="pill chk">a confirmar</span>' : ''}${i.region !== 'En inglés' ? `<span class="pill">${esc(i.region)}</span>` : ''}${i.areas.map(a => `<span class="pill">${esc(a)}</span>`).join('')}</div>
   <h3>${esc(i.revista)}</h3>
   <p class="ttl">${esc(i.titulo)}</p>
   ${i.desc ? `<p class="desc">${esc(i.desc)}</p>` : ''}
@@ -145,19 +150,19 @@ function card(i) {
 }
 function render() {
   const q = norm(st.q);
-  let v = vivos().filter(i => (st.tipo === 'todos' || i.tipo === st.tipo) && (!st.reg || i.region === st.reg) && (!st.area || i.areas.includes(st.area)) && (!st.saved || saved.has(i.id))
-    && (!q || norm([i.revista, i.titulo, i.desc, i.resumen, i.pais, i.institucion, i.areas.join(' '), i.idiomas, TIPOS[i.tipo]?.[0]].join(' ')).includes(q)));
+  let v = vivos().filter(i => (st.tipo === 'todos' || i.tipo === st.tipo) && (!st.reg || i.region === st.reg) && (!st.area || i.areas.includes(st.area)) && (!st.leng || (i.lengua || 'es') === st.leng) && (!st.saved || saved.has(i.id))
+    && (!q || norm([i.revista, i.titulo, i.desc, i.resumen, i.pais, i.institucion, i.areas.join(' '), i.idiomas, LENG[i.lengua] || '', TIPOS[i.tipo]?.[0]].join(' ')).includes(q)));
   const k = i => i.cierre || '9999';
   if (st.orden === 'cierre') v.sort((a,b) => k(a) < k(b) ? -1 : k(a) > k(b) ? 1 : a.revista.localeCompare(b.revista, 'es'));
   if (st.orden === 'nuevas') v.sort((a,b) => (b.alta || '').localeCompare(a.alta || '') || (k(a) < k(b) ? -1 : 1));
   if (st.orden === 'az') v.sort((a,b) => a.revista.localeCompare(b.revista, 'es'));
   $('#count').textContent = `${v.length} ${v.length === 1 ? 'convocatoria' : 'convocatorias'}${st.saved ? ' guardadas' : ''}`;
   $('#grid').innerHTML = v.length ? v.map(card).join('') : `<div class="none">${st.saved ? 'Todavía no guardaste convocatorias. Tocá ☆ en una tarjeta.' : 'No hay convocatorias con estos filtros.'}<br><br><button class="ab" id="clear">Limpiar filtros</button></div>`;
-  const c = $('#clear'); if (c) c.onclick = () => { st = {...st, tipo:'todos', q:'', reg:'', area:'', saved:false}; sync(); render(); };
+  const c = $('#clear'); if (c) c.onclick = () => { st = {...st, tipo:'todos', q:'', reg:'', area:'', leng:'', saved:false}; sync(); render(); };
 }
 function jump(id) {
   let el = document.getElementById('c-' + id);
-  if (!el) { st = {...st, tipo:'todos', q:'', reg:'', area:'', saved:false}; sync(); render(); el = document.getElementById('c-' + id); }
+  if (!el) { st = {...st, tipo:'todos', q:'', reg:'', area:'', leng:'', saved:false}; sync(); render(); el = document.getElementById('c-' + id); }
   if (!el) return;
   history.replaceState(null, '', '#c-' + id);
   el.scrollIntoView({behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'center'});

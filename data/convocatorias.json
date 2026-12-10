@@ -2,34 +2,8 @@
  "edicion": 2,
  "actualizado": "2026-12-10",
  "proxima": "2026-12-14",
- "notas": "Fechas tal como las publica cada convocatoria. Confirmá siempre en la fuente antes de enviar.",
+ "notas": "Prioridad a convocatorias en español; las de otras lenguas se indican en cada ficha.",
  "items": [
-  {
-   "id": "fes-21",
-   "tipo": "dossier",
-   "region": "En inglés",
-   "revista": "From the European South",
-   "institucion": "Revista transdisciplinaria de humanidades poscoloniales",
-   "pais": "Italia",
-   "titulo": "n.º 21: «Postcolonial Horror: Violence, Terror, and the Decolonial Imagination»",
-   "desc": "El terror como gramática crítica de la violencia colonial, la memoria, el extractivismo y la vigilancia en producciones indígenas, negras, diaspóricas y del Sur Global (literatura, cine, artes). Editan F. Furlan, M. Petrelli y A. Salion.",
-   "areas": [
-    "Terror y fantástico",
-    "Comparada y poscolonial"
-   ],
-   "idiomas": "Inglés",
-   "referato": "Revisión de pares (tipo no especificado)",
-   "indexacion": "No especificado",
-   "requisitos": "Propuesta de hasta 500 palabras + nota biográfica breve.",
-   "cierre": "2026-12-14",
-   "cierreNota": "resúmenes",
-   "publicacion": "Otoño boreal de 2027",
-   "envio": "Correo a los editores (direcciones en la convocatoria)",
-   "url": "https://call-for-papers.sas.upenn.edu/node/108891",
-   "fuente": "pagina",
-   "alta": "2026-12-09",
-   "resumen": "Resumen de hasta 500 palabras con bio breve, en inglés. Con revisión de pares. Se envía por correo a los editores."
-  },
   {
    "id": "brumal-agro",
    "tipo": "dossier",
@@ -53,7 +27,8 @@
    "url": "https://revistes.uab.cat/brumal/announcement/view/18",
    "fuente": "pagina",
    "alta": "2026-12-09",
-   "resumen": "Artículo inédito en español, catalán, inglés, francés, portugués o italiano. Indexada en Scopus. Se envía por OJS."
+   "resumen": "Artículo inédito en español, catalán, inglés, francés, portugués o italiano. Indexada en Scopus. Se envía por OJS.",
+   "lengua": "es"
   },
   {
    "id": "etl-39",
@@ -80,111 +55,8 @@
    "url": "https://fh.mdp.edu.ar/revistas/index.php/etl/index",
    "fuente": "pagina",
    "alta": "2026-12-09",
-   "resumen": "Artículo inédito en español, con evaluación por pares. Revista en Scopus y A&HCI. Normas en las directrices del OJS."
-  },
-  {
-   "id": "strange-tales",
-   "tipo": "volumen",
-   "region": "En inglés",
-   "revista": "Strange Tales of Latin(x) America and the Caribbean",
-   "institucion": "Ed. J. R. Deckman y W. S. Chavez (Stetson University)",
-   "pais": "EE. UU.",
-   "titulo": "Volumen colectivo: llamado a capítulos",
-   "desc": "Lo «extraño» (fantástico, monstruoso, siniestro) en la producción cultural latinoamericana, caribeña y latinx: terror y folclore, realismo mágico, migración, futuros especulativos.",
-   "areas": [
-    "Latinoamericana",
-    "Terror y fantástico"
-   ],
-   "idiomas": "Inglés",
-   "referato": "No especificado",
-   "indexacion": "No aplica",
-   "requisitos": "Resumen de hasta 500 palabras + bio de 75 palabras (Word, una página). Capítulo final de 6.000 a 8.000 palabras.",
-   "cierre": "2026-12-31",
-   "cierreNota": "resúmenes",
-   "publicacion": "Capítulo completo: 5/5/2027",
-   "envio": "Correo (dirección en la convocatoria)",
-   "url": "https://call-for-papers.sas.upenn.edu/cfp/2026/05/21/call-for-chapters-edited-volume-strange-tales-of-latinx-america-and-the-caribbean",
-   "fuente": "pagina",
-   "alta": "2026-12-09",
-   "resumen": "Resumen de hasta 500 palabras y bio de 75, en inglés. Capítulo final de 6.000 a 8.000 palabras. Por correo."
-  },
-  {
-   "id": "humanities-lgbtq",
-   "tipo": "dossier",
-   "region": "En inglés",
-   "revista": "Humanities (MDPI)",
-   "institucion": "MDPI",
-   "pais": "Suiza",
-   "titulo": "Special Issue: «The State of LGBTQ Fiction»",
-   "desc": "Número especial sobre la ficción LGBTQ contemporánea.",
-   "areas": [
-    "Narrativa contemporánea",
-    "Género y feminismos"
-   ],
-   "idiomas": "Inglés",
-   "referato": "Revisión de pares",
-   "indexacion": "No especificado",
-   "requisitos": "Revista de acceso abierto con cargo por publicación (APC): ver monto en su sitio.",
-   "cierre": "2026-12-31",
-   "cierreNota": "artículo",
-   "publicacion": "No especificado",
-   "envio": "Plataforma MDPI",
-   "url": "https://profession.mla.org/cfps/",
-   "fuente": "buscador",
-   "alta": "2026-12-09",
-   "resumen": "Artículo en inglés con revisión de pares. Acceso abierto con cargo por publicación (APC). Se envía por la plataforma MDPI."
-  },
-  {
-   "id": "onculture-22",
-   "tipo": "dossier",
-   "region": "España y Europa",
-   "revista": "On_Culture: The Open Journal for the Study of Culture",
-   "institucion": "Justus-Liebig-Universität Giessen",
-   "pais": "Alemania",
-   "titulo": "Issue 22: «Darkness»",
-   "desc": "Llamado a resúmenes para un número sobre la oscuridad en la cultura, abierto a enfoques literarios y culturales.",
-   "areas": [
-    "Teoría y crítica",
-    "Comparada y poscolonial"
-   ],
-   "idiomas": "Inglés",
-   "referato": "No especificado",
-   "indexacion": "No especificado",
-   "requisitos": "Resumen; ver detalles en la convocatoria.",
-   "cierre": "2027-01-15",
-   "cierreNota": "resúmenes",
-   "publicacion": "No especificado",
-   "envio": "Ver convocatoria",
-   "url": "https://www.cfplist.com/call-for-papers/literature/",
-   "fuente": "buscador",
-   "alta": "2026-12-09",
-   "resumen": "Resumen en inglés para un número sobre la oscuridad en la cultura. Detalles en la convocatoria (a confirmar)."
-  },
-  {
-   "id": "jmmla-2027",
-   "tipo": "dossier",
-   "region": "En inglés",
-   "revista": "Journal of the Midwest Modern Language Association",
-   "institucion": "Midwest Modern Language Association",
-   "pais": "EE. UU.",
-   "titulo": "Número de enero de 2027: «Computation, Interdisciplinarity, and the Humanities»",
-   "desc": "Cruces entre computación, humanidades digitales y estudios literarios.",
-   "areas": [
-    "Teoría y crítica",
-    "Humanidades digitales"
-   ],
-   "idiomas": "Inglés",
-   "referato": "No especificado",
-   "indexacion": "No especificado",
-   "requisitos": "Ver convocatoria.",
-   "cierre": "2027-01-15",
-   "cierreNota": "artículo",
-   "publicacion": "2027",
-   "envio": "Ver convocatoria",
-   "url": "https://profession.mla.org/cfps/",
-   "fuente": "buscador",
-   "alta": "2026-12-09",
-   "resumen": "Artículo en inglés sobre computación y humanidades. Condiciones a confirmar en la convocatoria."
+   "resumen": "Artículo inédito en español, con evaluación por pares. Revista en Scopus y A&HCI. Normas en las directrices del OJS.",
+   "lengua": "es"
   },
   {
    "id": "castilla-18",
@@ -209,7 +81,8 @@
    "url": "https://revistas.uva.es/index.php/castilla/en/announcement",
    "fuente": "pagina",
    "alta": "2026-12-09",
-   "resumen": "Artículos en español solo el 15 y 16 de enero de 2027, con sistema Harvard. Se envía por OJS."
+   "resumen": "Artículos en español solo el 15 y 16 de enero de 2027, con sistema Harvard. Se envía por OJS.",
+   "lengua": "es"
   },
   {
    "id": "asparkia-gotico",
@@ -235,136 +108,8 @@
    "url": "https://www.e-revistes.uji.es/index.php/asparkia/announcement/view/275",
    "fuente": "pagina",
    "alta": "2026-12-09",
-   "resumen": "Artículo en español, inglés o catalán sobre gótico, género y cuidados; prioriza literaturas de las Américas. Por la plataforma."
-  },
-  {
-   "id": "bfs-30",
-   "tipo": "dossier",
-   "region": "En inglés",
-   "revista": "BFS Journal",
-   "institucion": "British Fantasy Society",
-   "pais": "Reino Unido",
-   "titulo": "#30: «Cosy Fantasy»",
-   "desc": "La fantasía «cozy»: lo doméstico, el género y los cuidados. Editan C. Fawcett y A. Braithwaite.",
-   "areas": [
-    "Terror y fantástico"
-   ],
-   "idiomas": "Inglés",
-   "referato": "Revisión de pares de los artículos encargados",
-   "indexacion": "No especificado",
-   "requisitos": "Resumen de 250 palabras; artículo de 2.000 a 8.000 palabras.",
-   "cierre": "2027-01-31",
-   "cierreNota": "resúmenes",
-   "publicacion": "Verano boreal de 2027",
-   "envio": "Correo a las editoras",
-   "url": "https://call-for-papers.sas.upenn.edu/node/109162",
-   "fuente": "pagina",
-   "alta": "2026-12-09",
-   "resumen": "Resumen de 250 palabras; artículo de 2.000 a 8.000 palabras en inglés, con revisión de pares. Por correo a las editoras."
-  },
-  {
-   "id": "femspec-27",
-   "tipo": "dossier",
-   "region": "En inglés",
-   "revista": "Femspec",
-   "institucion": "Revista feminista interdisciplinaria",
-   "pais": "EE. UU.",
-   "titulo": "Número 27.1 (general)",
-   "desc": "Ciencia ficción, fantasía, realismo mágico, mito, folclore y géneros sobrenaturales desde perspectivas feministas.",
-   "areas": [
-    "Terror y fantástico",
-    "Género y feminismos"
-   ],
-   "idiomas": "Inglés",
-   "referato": "Con referato",
-   "indexacion": "No especificado",
-   "requisitos": "Pautas en su sitio. Si te aceptan, hay que suscribirse.",
-   "cierre": "2027-02-01",
-   "cierreNota": "artículo",
-   "publicacion": "2027",
-   "envio": "Solo por correo (confirmar dirección)",
-   "url": "https://call-for-papers.sas.upenn.edu/node/108980",
-   "fuente": "pagina",
-   "alta": "2026-12-09",
-   "resumen": "Artículo en inglés con referato, desde perspectiva feminista. Si te aceptan, hay que suscribirse. Solo por correo."
-  },
-  {
-   "id": "jaclr-comm",
-   "tipo": "dossier",
-   "region": "España y Europa",
-   "revista": "JACLR – Journal of Artistic Creation and Literary Research",
-   "institucion": "Universidad de Oviedo (plataforma)",
-   "pais": "España",
-   "titulo": "«Literary and Cultural Perspectives on Communities in Fiction»",
-   "desc": "Comunidades en la ficción desde perspectivas literarias y culturales. Editan A. Arana-Armesto y P. García Santos. También acepta reseñas.",
-   "areas": [
-    "Comparada y poscolonial",
-    "Narrativa contemporánea"
-   ],
-   "idiomas": "Inglés",
-   "referato": "Doble ciego",
-   "indexacion": "No especificado",
-   "requisitos": "4.000 a 8.000 palabras, MLA 9.",
-   "cierre": "2027-02-15",
-   "cierreNota": "artículo",
-   "publicacion": "No especificado",
-   "envio": "Plataforma, indicando el número especial",
-   "url": "https://reunido.uniovi.es/index.php/jaclr/announcement/view/226",
-   "fuente": "pagina",
-   "alta": "2026-12-09",
-   "resumen": "Artículo en inglés de 4.000 a 8.000 palabras, MLA 9, doble ciego. Se envía por la plataforma indicando el número especial."
-  },
-  {
-   "id": "mdpi-war",
-   "tipo": "dossier",
-   "region": "En inglés",
-   "revista": "Humanities (MDPI)",
-   "institucion": "MDPI",
-   "pais": "Suiza",
-   "titulo": "Special Issue: «War Literature Today: Ecology, Violence, and the Novel»",
-   "desc": "La novela de guerra contemporánea frente a la ecología y la violencia.",
-   "areas": [
-    "Narrativa contemporánea",
-    "Ecocrítica"
-   ],
-   "idiomas": "Inglés",
-   "referato": "Revisión de pares",
-   "indexacion": "No especificado",
-   "requisitos": "Acceso abierto con cargo por publicación (APC): ver monto en su sitio.",
-   "cierre": "2027-02-28",
-   "cierreNota": "artículo",
-   "publicacion": "No especificado",
-   "envio": "Plataforma MDPI",
-   "url": "https://call-for-papers.sas.upenn.edu/cfp/2026/04/14/war-literature-today-ecology-violence-and-the-novel-special-issue",
-   "fuente": "buscador",
-   "alta": "2026-12-09",
-   "resumen": "Artículo en inglés con revisión de pares. Acceso abierto con cargo por publicación (APC). Se envía por la plataforma MDPI."
-  },
-  {
-   "id": "gothic-digital",
-   "tipo": "dossier",
-   "region": "En inglés",
-   "revista": "Gothic Studies",
-   "institucion": "Editorial no especificada en la convocatoria",
-   "pais": "Reino Unido",
-   "titulo": "Vol. 30: «Digital Gothic: Hoax Horror, Collaborative Storytelling, Internet Folklore»",
-   "desc": "Creepypasta, ficción colaborativa en línea, horror analógico, podcasts y folclore digital como continuación del gótico. Editan E. Romea y E. Kvistad.",
-   "areas": [
-    "Terror y fantástico",
-    "Humanidades digitales"
-   ],
-   "idiomas": "Inglés",
-   "referato": "No especificado en la convocatoria",
-   "indexacion": "No especificado",
-   "requisitos": "Propuesta de ~500 palabras + bio; artículo de 5.000 a 7.000 palabras.",
-   "cierre": "2027-03-01",
-   "cierreNota": "propuestas (la ficha también dice 6/3)",
-   "publicacion": "No especificado",
-   "envio": "Correo a las editoras, «Gothic Studies» en el asunto",
-   "url": "https://call-for-papers.sas.upenn.edu/node/109488",
-   "fuente": "pagina",
-   "alta": "2026-12-09",
-   "resumen": "Propuesta de ~500 palabras con bio; artículo de 5.000 a 7.000 palabras en inglés. Por correo, «Gothic Studies» en el asunto."
+   "resumen": "Artículo en español, inglés o catalán sobre gótico, género y cuidados; prioriza literaturas de las Américas. Por la plataforma.",
+   "lengua": "es"
   },
   {
    "id": "ale-regenta",
@@ -389,7 +134,8 @@
    "url": "https://ale.ua.es/index",
    "fuente": "buscador",
    "alta": "2026-12-09",
-   "resumen": "Propuestas para un número sobre La Regenta, en español. Condiciones a confirmar en la convocatoria."
+   "resumen": "Propuestas para un número sobre La Regenta, en español. Condiciones a confirmar en la convocatoria.",
+   "lengua": "es"
   },
   {
    "id": "letras-2027-3",
@@ -414,7 +160,8 @@
    "url": "https://revistaletras.unmsm.edu.pe/index.php/le/en/convocatoria-2027-3/index",
    "fuente": "buscador",
    "alta": "2026-12-09",
-   "resumen": "Artículo en español sobre contactos entre lo andino y lo amazónico. Se envía por OJS."
+   "resumen": "Artículo en español sobre contactos entre lo andino y lo amazónico. Se envía por OJS.",
+   "lengua": "es"
   },
   {
    "id": "studia-27",
@@ -440,7 +187,8 @@
    "url": "https://asphs.net/convocatoria-de-articulos-numero-monografico-sobre-la-generacion-del-27-studia-neophilologica/",
    "fuente": "buscador",
    "alta": "2026-12-09",
-   "resumen": "Artículo completo en español sobre la Generación del 27 fuera del canon. Condiciones a confirmar."
+   "resumen": "Artículo completo en español sobre la Generación del 27 fuera del canon. Condiciones a confirmar.",
+   "lengua": "es"
   },
   {
    "id": "etl-40",
@@ -466,7 +214,8 @@
    "url": "https://fh.mdp.edu.ar/revistas/index.php/etl/index",
    "fuente": "pagina",
    "alta": "2026-12-09",
-   "resumen": "Artículo inédito en español, con evaluación por pares. Revista en Scopus y A&HCI. Se envía por OJS."
+   "resumen": "Artículo inédito en español, con evaluación por pares. Revista en Scopus y A&HCI. Se envía por OJS.",
+   "lengua": "es"
   },
   {
    "id": "452f-37",
@@ -493,7 +242,8 @@
    "url": "https://revistes.ub.edu/index.php/452f",
    "fuente": "buscador",
    "alta": "2026-12-09",
-   "resumen": "Artículo sobre temporalidad en la poesía moderna. Revista de teoría y comparada. Se envía por OJS; condiciones a confirmar."
+   "resumen": "Artículo sobre temporalidad en la poesía moderna. Revista de teoría y comparada. Se envía por OJS; condiciones a confirmar.",
+   "lengua": "es"
   },
   {
    "id": "cdl-libro",
@@ -515,10 +265,11 @@
    "cierreNota": "artículo",
    "publicacion": "No especificado",
    "envio": "OJS (consultas: cuadernosdeliteratura@hum.unne.edu.ar)",
-   "url": "https://revistas.unne.edu.ar/index.php/clt",
+   "url": "https://revistas.unne.edu.ar/index.php/clt/announcement/view/54",
    "fuente": "pagina",
    "alta": "2026-12-09",
-   "resumen": "Artículo en español sobre edición, revistas y circulación del libro. Indexada en Núcleo Básico CAICYT y ERIH PLUS. Por OJS."
+   "resumen": "Artículo en español sobre edición, revistas y circulación del libro. Indexada en Núcleo Básico CAICYT y ERIH PLUS. Por OJS.",
+   "lengua": "es"
   },
   {
    "id": "cdl-francesa",
@@ -540,10 +291,11 @@
    "cierreNota": "artículo",
    "publicacion": "No especificado",
    "envio": "OJS",
-   "url": "https://revistas.unne.edu.ar/index.php/clt",
+   "url": "https://revistas.unne.edu.ar/index.php/clt/announcement/view/55",
    "fuente": "pagina",
    "alta": "2026-12-09",
-   "resumen": "Artículo en español sobre literatura francesa, de lo medieval a lo contemporáneo. Núcleo Básico CAICYT. Por OJS."
+   "resumen": "Artículo en español sobre literatura francesa, de lo medieval a lo contemporáneo. Núcleo Básico CAICYT. Por OJS.",
+   "lengua": "es"
   },
   {
    "id": "coherencia-48",
@@ -568,7 +320,8 @@
    "url": "https://publicaciones.eafit.edu.co/index.php/co-herencia/announcement/view/156",
    "fuente": "buscador",
    "alta": "2026-12-09",
-   "resumen": "Artículos para el dossier hasta el 31/5/2027; propuestas de tema hasta el 10/1/2027. Se envía por OJS."
+   "resumen": "Artículos para el dossier hasta el 31/5/2027; propuestas de tema hasta el 10/1/2027. Se envía por OJS.",
+   "lengua": "es"
   },
   {
    "id": "etl-41",
@@ -593,7 +346,8 @@
    "url": "https://fh.mdp.edu.ar/revistas/index.php/etl/index",
    "fuente": "pagina",
    "alta": "2026-12-09",
-   "resumen": "Artículo inédito en español, con evaluación por pares. Revista en Scopus y A&HCI. Se envía por OJS."
+   "resumen": "Artículo inédito en español, con evaluación por pares. Revista en Scopus y A&HCI. Se envía por OJS.",
+   "lengua": "es"
   },
   {
    "id": "anclajes",
@@ -619,7 +373,8 @@
    "url": "https://cerac.unlpam.edu.ar/index.php/anclajes/about/submissions",
    "fuente": "pagina",
    "alta": "2026-12-09",
-   "resumen": "Artículo inédito en español de 30.000 a 40.000 caracteres, MLA 9. Doble ciego y sin cargos. Por OJS."
+   "resumen": "Artículo inédito en español de 30.000 a 40.000 caracteres, MLA 9. Doble ciego y sin cargos. Por OJS.",
+   "lengua": "es"
   },
   {
    "id": "cdl-general",
@@ -644,7 +399,8 @@
    "url": "https://revistas.unne.edu.ar/index.php/clt",
    "fuente": "pagina",
    "alta": "2026-12-09",
-   "resumen": "Artículos de lingüística y literatura en español todo el año. Núcleo Básico CAICYT. Se envía por OJS."
+   "resumen": "Artículos de lingüística y literatura en español todo el año. Núcleo Básico CAICYT. Se envía por OJS.",
+   "lengua": "es"
   },
   {
    "id": "matadero",
@@ -669,7 +425,8 @@
    "url": "https://ilar.institutos.filo.uba.ar/evento/recepci%C3%B3n-de-dossiers-y-art%C3%ADculos",
    "fuente": "pagina",
    "alta": "2026-12-09",
-   "resumen": "Artículos y propuestas de dossier sobre literatura argentina, en español. Se envía por el OJS de Filo:UBA."
+   "resumen": "Artículos y propuestas de dossier sobre literatura argentina, en español. Se envía por el OJS de Filo:UBA.",
+   "lengua": "es"
   },
   {
    "id": "miscelanea",
@@ -694,108 +451,8 @@
    "url": "https://papiro.unizar.es/ojs/index.php/misc/en/about/submissions",
    "fuente": "pagina",
    "alta": "2026-12-09",
-   "resumen": "Artículo en inglés o español de 6.000 a 8.000 palabras, Chicago autor-fecha. Dos revisores anónimos. Por OJS."
-  },
-  {
-   "id": "ren",
-   "tipo": "permanente",
-   "region": "España y Europa",
-   "revista": "Revista de Estudios Norteamericanos (REN)",
-   "institucion": "Universidad de Sevilla / SAAS",
-   "pais": "España",
-   "titulo": "Recepción todo el año",
-   "desc": "Estudios norteamericanos: literatura y cultura de EE. UU. El volumen anual cierra en diciembre.",
-   "areas": [
-    "Inglesa y norteamericana"
-   ],
-   "idiomas": "Inglés",
-   "referato": "Doble ciego",
-   "indexacion": "Scopus, ERIH PLUS, MLA, Latindex, MIAR, Dialnet, sello FECYT; Q2 JCR (2024)",
-   "requisitos": "Extensión según directrices.",
-   "cierre": null,
-   "cierreNota": "todo el año",
-   "publicacion": "Anual",
-   "envio": "OJS (contacto ren@us.es)",
-   "url": "https://call-for-papers.sas.upenn.edu/cfp/2026/01/28/cfp-journal-of-american-studiesrevista-de-estudios-norteamericanos",
-   "fuente": "pagina",
-   "alta": "2026-12-09",
-   "resumen": "Artículo en inglés sobre estudios norteamericanos. Doble ciego; Scopus y Q2 JCR. Se envía por OJS."
-  },
-  {
-   "id": "supernatural",
-   "tipo": "permanente",
-   "region": "En inglés",
-   "revista": "Supernatural Studies",
-   "institucion": "Revista independiente",
-   "pais": "EE. UU.",
-   "titulo": "Recepción continua",
-   "desc": "Lo sobrenatural, lo especulativo, lo siniestro y lo weird en cualquier período y medio.",
-   "areas": [
-    "Terror y fantástico"
-   ],
-   "idiomas": "Inglés",
-   "referato": "Revisión ciega (al menos dos lectores)",
-   "indexacion": "No especificado",
-   "requisitos": "5.000 a 8.000 palabras, MLA 8, manuscrito anonimizado.",
-   "cierre": null,
-   "cierreNota": "continua",
-   "publicacion": "Continua",
-   "envio": "Correo: supernaturalstudies@gmail.com",
-   "url": "https://www.supernaturalstudies.com/calls-for-papers",
-   "fuente": "pagina",
-   "alta": "2026-12-09",
-   "resumen": "Artículo en inglés de 5.000 a 8.000 palabras, MLA 8, anonimizado. Revisión ciega. Por correo."
-  },
-  {
-   "id": "sitf",
-   "tipo": "permanente",
-   "region": "En inglés",
-   "revista": "Studies in the Fantastic",
-   "institucion": "University of Tampa Press",
-   "pais": "EE. UU.",
-   "titulo": "Recepción todo el año",
-   "desc": "Ensayos sobre lo fantástico, con mención explícita de la weird fiction.",
-   "areas": [
-    "Terror y fantástico"
-   ],
-   "idiomas": "Inglés",
-   "referato": "Revisión ciega",
-   "indexacion": "Project MUSE",
-   "requisitos": "6.000 a 12.000 palabras; MLA tras la aceptación; portada separada.",
-   "cierre": null,
-   "cierreNota": "todo el año",
-   "publicacion": "Semestral",
-   "envio": "Correo: fantastic@ut.edu",
-   "url": "https://muse.jhu.edu/journal/692/doc/guidelines.html",
-   "fuente": "pagina",
-   "alta": "2026-12-09",
-   "resumen": "Ensayo en inglés de 6.000 a 12.000 palabras sobre lo fantástico. Revisión ciega. Por correo."
-  },
-  {
-   "id": "lovecraft-annual",
-   "tipo": "permanente",
-   "region": "En inglés",
-   "revista": "Lovecraft Annual",
-   "institucion": "Hippocampus Press",
-   "pais": "EE. UU.",
-   "titulo": "Recepción abierta (anual)",
-   "desc": "Estudios sobre H. P. Lovecraft. Edita S. T. Joshi. Selección editorial; no declara revisión de pares.",
-   "areas": [
-    "Terror y fantástico",
-    "Inglesa y norteamericana"
-   ],
-   "idiomas": "Inglés",
-   "referato": "Sin referato formal declarado",
-   "indexacion": "No especificado (remite a JSTOR)",
-   "requisitos": "No especificado.",
-   "cierre": null,
-   "cierreNota": "anual",
-   "publicacion": "Anual",
-   "envio": "Correo postal a Hippocampus Press (ver página)",
-   "url": "https://hippocampuspress.com/journals/lovecraft-annual",
-   "fuente": "pagina",
-   "alta": "2026-12-09",
-   "resumen": "Artículos en inglés sobre Lovecraft. Selección editorial sin referato formal declarado. Envío postal."
+   "resumen": "Artículo en inglés o español de 6.000 a 8.000 palabras, Chicago autor-fecha. Dos revisores anónimos. Por OJS.",
+   "lengua": "es"
   },
   {
    "id": "anclajes-res",
@@ -820,7 +477,8 @@
    "url": "https://cerac.unlpam.edu.ar/index.php/anclajes/about/submissions",
    "fuente": "pagina",
    "alta": "2026-12-09",
-   "resumen": "Reseña en español de 5.000 a 8.000 caracteres sobre libros de los últimos tres años, sin notas. Por OJS."
+   "resumen": "Reseña en español de 5.000 a 8.000 caracteres sobre libros de los últimos tres años, sin notas. Por OJS.",
+   "lengua": "es"
   },
   {
    "id": "castilla-res",
@@ -845,7 +503,8 @@
    "url": "https://revistas.uva.es/index.php/castilla/en/announcement",
    "fuente": "pagina",
    "alta": "2026-12-09",
-   "resumen": "Reseñas en español entre el 15/1 y el 31/3/2027, con sistema Harvard. Se envía por OJS."
+   "resumen": "Reseñas en español entre el 15/1 y el 31/3/2027, con sistema Harvard. Se envía por OJS.",
+   "lengua": "es"
   },
   {
    "id": "miscelanea-res",
@@ -870,32 +529,8 @@
    "url": "https://papiro.unizar.es/ojs/index.php/misc/en/about/submissions",
    "fuente": "pagina",
    "alta": "2026-12-09",
-   "resumen": "Reseña en inglés o español de ~1.500 palabras sobre libros de los últimos cuatro años. Por OJS."
-  },
-  {
-   "id": "jfa-res",
-   "tipo": "resenas",
-   "region": "En inglés",
-   "revista": "Journal of the Fantastic in the Arts",
-   "institucion": "IAFA",
-   "pais": "EE. UU.",
-   "titulo": "Reseñas de libros todo el año",
-   "desc": "Reseñas sobre lo fantástico en literatura y artes. La ventana de artículos generales cerró en junio.",
-   "areas": [
-    "Terror y fantástico"
-   ],
-   "idiomas": "Inglés",
-   "referato": "No especificado",
-   "indexacion": "No especificado",
-   "requisitos": "Consultas con el asunto «Book Review».",
-   "cierre": null,
-   "cierreNota": "todo el año",
-   "publicacion": "Continua",
-   "envio": "Correo: journal@fantastic-arts.org",
-   "url": "https://call-for-papers.sas.upenn.edu/cfp/2026/04/06/journal-of-the-fantastic-in-the-arts-general-submission-window",
-   "fuente": "pagina",
-   "alta": "2026-12-09",
-   "resumen": "Reseñas de libros en inglés sobre lo fantástico, todo el año. Consultas por correo con asunto «Book Review»."
+   "resumen": "Reseña en inglés o español de ~1.500 palabras sobre libros de los últimos cuatro años. Por OJS.",
+   "lengua": "es"
   },
   {
    "institucion": "Universidade Federal de Santa Maria",
@@ -921,7 +556,8 @@
    "titulo": "Vol. 75: «Literatura e Filosofia» (niilismo e existencialismo)",
    "cierre": "2027-03-31",
    "url": "https://periodicos.ufsm.br/letras/announcement/view/907",
-   "resumen": "Artículo, principalmente en portugués, sobre literatura y filosofía (nihilismo, existencialismo). Se envía por OJS."
+   "resumen": "Artículo, principalmente en portugués, sobre literatura y filosofía (nihilismo, existencialismo). Se envía por OJS.",
+   "lengua": "pt"
   },
   {
    "institucion": "Universidade Federal Fluminense",
@@ -947,7 +583,8 @@
    "titulo": "Vol. 32, n.º 73: «Do Livro ao Palco: Prosa, Poesia e Teatralidade»",
    "cierre": "2027-01-31",
    "url": "https://www.fredericolima.com.br/2026/12/chamada-artigos-revista-gragoata-teatro.html",
-   "resumen": "Artículo sobre literatura y teatralidad (prosa y poesía en escena). Se envía por OJS; condiciones a confirmar."
+   "resumen": "Artículo sobre literatura y teatralidad (prosa y poesía en escena). Se envía por OJS; condiciones a confirmar.",
+   "lengua": "pt"
   },
   {
    "institucion": "Universidade de Brasília",
@@ -972,7 +609,8 @@
    "titulo": "N.º 73: 60 años de «Tutameia» y de la muerte de Guimarães Rosa",
    "cierre": "2027-07-31",
    "url": "https://www.fredericolima.com.br/2026/12/dossie-60-anos-tutameia-guimaraes-rosa.html",
-   "resumen": "Artículo sobre Guimarães Rosa y «Tutameia». Se envía por OJS; condiciones a confirmar."
+   "resumen": "Artículo sobre Guimarães Rosa y «Tutameia». Se envía por OJS; condiciones a confirmar.",
+   "lengua": "pt"
   },
   {
    "institucion": "Unesp Araraquara",
@@ -997,7 +635,8 @@
    "titulo": "N.º 65: estudios literarios, análisis del discurso materialista y psicoanálisis",
    "cierre": "2027-05-31",
    "url": "https://www.fredericolima.com.br/2026/10/chamada-artigos-revista-itinerarios-unesp.html",
-   "resumen": "Artículo sobre literatura, análisis del discurso y psicoanálisis. Se envía por OJS; condiciones a confirmar."
+   "resumen": "Artículo sobre literatura, análisis del discurso y psicoanálisis. Se envía por OJS; condiciones a confirmar.",
+   "lengua": "pt"
   },
   {
    "institucion": "s/d",
@@ -1023,7 +662,8 @@
    "titulo": "N.º 35: literatura de investigación y periodismo literario en América Latina, España y Portugal",
    "cierre": "2027-07-31",
    "url": "https://www.fredericolima.com.br/2026/09/revista-amerika-jornalismo-literario.html",
-   "resumen": "Propuesta sobre crónica y periodismo literario iberoamericano. Condiciones a confirmar en la convocatoria."
+   "resumen": "Propuesta sobre crónica y periodismo literario iberoamericano. Condiciones a confirmar en la convocatoria.",
+   "lengua": "es"
   },
   {
    "institucion": "Universidade do Estado de Mato Grosso (UNEMAT)",
@@ -1048,7 +688,8 @@
    "titulo": "N.º 35 (2027/1): teorías y prácticas de traducción y adaptación literaria",
    "cierre": "2027-05-30",
    "url": "https://periodicos.unemat.br/alere/announcement/view/194",
-   "resumen": "Artículo sobre traducción y adaptación literaria. Se envía por OJS; condiciones a confirmar."
+   "resumen": "Artículo sobre traducción y adaptación literaria. Se envía por OJS; condiciones a confirmar.",
+   "lengua": "pt"
   },
   {
    "institucion": "Universidade do Minho",
@@ -1074,7 +715,8 @@
    "titulo": "Dossier «A edição de literatura experimental: encruzilhadas, experiências e processos»",
    "cierre": "2027-04-30",
    "url": "https://plataforma9.com/publicacoes/chamada-de-artigos-para-a-revista-diacritica-dossie-a-edicao-de-literatura-experimental-encruzilhadas-experiencias-e-processos.htm",
-   "resumen": "Artículo en portugués o inglés sobre edición de literatura experimental. Condiciones a confirmar."
+   "resumen": "Artículo en portugués o inglés sobre edición de literatura experimental. Condiciones a confirmar.",
+   "lengua": "pt"
   },
   {
    "institucion": "Universidade de Caxias do Sul",
@@ -1099,7 +741,8 @@
    "titulo": "Dossier «Literatura e Inteligência Artificial»",
    "cierre": "2027-06-30",
    "url": "https://ppgletras.furg.br/chamadas-de-revistas-e-eventos",
-   "resumen": "Artículo sobre literatura e inteligencia artificial. Condiciones a confirmar en la convocatoria."
+   "resumen": "Artículo sobre literatura e inteligencia artificial. Condiciones a confirmar en la convocatoria.",
+   "lengua": "pt"
   },
   {
    "institucion": "Universidade de Santa Cruz do Sul (UNISC)",
@@ -1124,7 +767,8 @@
    "titulo": "Vol. 52, n.º 104: literatura infantil y juvenil y el legado de Bartolomeu Campos de Queirós",
    "cierre": "2027-02-01",
    "url": "https://ppgletras.furg.br/chamadas-de-revistas-e-eventos",
-   "resumen": "Artículo sobre literatura infantil y juvenil y Bartolomeu Campos de Queirós. Recepción del 1/12/2026 al 1/2/2027."
+   "resumen": "Artículo sobre literatura infantil y juvenil y Bartolomeu Campos de Queirós. Recepción del 1/12/2026 al 1/2/2027.",
+   "lengua": "pt"
   },
   {
    "institucion": "Universidad de Montevideo",
@@ -1150,57 +794,61 @@
    "titulo": "N.º 22 (diciembre de 2027): ética, estética y trascendencia en la literatura universal",
    "cierre": "2027-04-30",
    "url": "https://hispanismo.cervantes.es/convocatorias-y-empleo/humanidades-revista-universidad-montevideo-num-22",
-   "resumen": "Artículo en español, inglés o portugués sobre ética y estética en la literatura universal. Se envía por OJS."
+   "resumen": "Artículo en español, inglés o portugués sobre ética y estética en la literatura universal. Se envía por OJS.",
+   "lengua": "es"
   },
   {
    "institucion": "Centro de Estudios de Teoría y Crítica Literaria, IdIHCS (UNLP-CONICET)",
    "pais": "Argentina (La Plata)",
-   "desc": "Congreso internacional de teoría y crítica literaria en la FaHCE-UNLP.",
+   "desc": "Congreso internacional de teoría y crítica literaria del CTCL (IdIHCS, UNLP-CONICET), con 58 simposios temáticos.",
    "areas": [
     "Teoría y crítica"
    ],
-   "idiomas": "No especificado",
+   "idiomas": "Español o portugués",
    "referato": "No especificado",
    "indexacion": "No especificado",
-   "requisitos": "Ver convocatoria.",
-   "cierreNota": "plazo de resúmenes a confirmar",
+   "requisitos": "Resumen de hasta 300 palabras con título, autores y filiación, enviado a uno de los 58 simposios. Ponencia presencial de 15 minutos.",
+   "cierreNota": "resúmenes, solo a simposios",
    "publicacion": "5 al 7 de mayo de 2027",
-   "envio": "Ver convocatoria",
-   "fuente": "buscador",
+   "envio": "Sistema de envío de resúmenes del congreso (validar correo primero)",
+   "fuente": "pagina",
    "alta": "2026-12-10",
    "id": "cong-orbis-xii",
    "tipo": "congreso",
    "region": "Argentina",
    "revista": "XII Congreso Internacional Orbis Tertius",
    "titulo": "«Literatura en guerra» · 5 al 7 de mayo de 2027",
-   "cierre": null,
-   "url": "https://idihcs.fahce.unlp.edu.ar/ctcl/congreso-internacional-orbis-tertius-2027/",
-   "resumen": "Congreso presencial en La Plata, 5 al 7 de mayo de 2027. Plazo y formato de resúmenes a confirmar."
+   "cierre": "2027-02-15",
+   "url": "https://congresos.fahce.unlp.edu.ar/citclot/xii-congreso/participacion",
+   "resumen": "Resumen de hasta 300 palabras, en español o portugués, para uno de los 58 simposios. Ponencia presencial de 15 minutos; se paga inscripción tras la aceptación.",
+   "lengua": "es"
   },
   {
    "institucion": "AALFF · FaHCE-UNLP",
    "pais": "Argentina (La Plata)",
    "desc": "Congreso de la Asociación Argentina de Literatura Francesa y Francófona.",
    "areas": [
-    "Francesa"
+    "Francesa",
+    "Traducción"
    ],
-   "idiomas": "No especificado",
+   "idiomas": "Español o francés",
    "referato": "No especificado",
    "indexacion": "No especificado",
-   "requisitos": "Ver convocatoria.",
-   "cierreNota": "plazo de resúmenes a confirmar",
+   "requisitos": "Resumen de hasta 400 palabras; hasta dos trabajos por autor y tres autores por trabajo. Arancel menor hasta el 31/12/2026.",
+   "cierreNota": "resúmenes",
    "publicacion": "20 al 22 de mayo de 2027",
-   "envio": "Ver convocatoria",
-   "fuente": "buscador",
+   "envio": "Correo: congresoaalff2027@gmail.com",
+   "fuente": "pagina",
    "alta": "2026-12-10",
    "id": "cong-aalff-ix",
    "tipo": "congreso",
    "region": "Argentina",
    "revista": "IX Congreso Internacional de Literatura Francesa y Francófona",
    "titulo": "XXXVIII Jornadas Nacionales · 20 al 22 de mayo de 2027",
-   "cierre": null,
+   "cierre": "2027-02-15",
    "url": "https://congresos.fahce.unlp.edu.ar/aalff/ix-congreso",
-   "resumen": "Congreso en La Plata, 20 al 22 de mayo de 2027. Plazo y formato de resúmenes a confirmar."
+   "resumen": "Resumen de hasta 400 palabras, en español o francés, por correo. Hasta dos trabajos por autor. Congreso del 20 al 22 de mayo de 2027.",
+   "lengua": "es"
   },
   {
    "institucion": "Academia Argentina de Letras / Instituto de Artes del Espectáculo (UBA)",
@@ -1216,8 +864,8 @@
    "requisitos": "Resumen de hasta 250 palabras en el formulario.",
    "cierreNota": "resúmenes",
    "publicacion": "19 al 26 de julio de 2027",
-   "envio": "Ver convocatoria",
-   "fuente": "buscador",
+   "envio": "Formulario en línea (consultas: congresoaal2027@gmail.com)",
+   "fuente": "pagina",
    "alta": "2026-12-10",
    "id": "cong-vinas-castillo",
    "tipo": "congreso",
@@ -1226,7 +874,8 @@
    "titulo": "La dramaturgia y sus relaciones con el cuento, la novela y el ensayo",
    "cierre": "2027-03-15",
    "url": "https://iae.institutos.filo.uba.ar/evento/congreso-internacional-david-vi%C3%B1as-y-abelardo-castillo-la-dramaturgia-y-sus-relaciones-con-el",
-   "resumen": "Resumen de hasta 250 palabras, en español, portugués o inglés. También paneles, proyecciones y libros. Congreso del 19 al 26 de julio de 2027."
+   "resumen": "Resumen de hasta 250 palabras, en español, portugués o inglés. También paneles, proyecciones y libros. Congreso del 19 al 26 de julio de 2027.",
+   "lengua": "es"
   },
   {
    "institucion": "Universidad de Costa Rica",
@@ -1252,7 +901,8 @@
    "titulo": "Centenario del Grupo del 27: diálogos interdisciplinarios, transoceánicos e interartísticos",
    "cierre": "2027-02-28",
    "url": "https://hispanismo.cervantes.es/convocatorias-y-empleo/v-congreso-internacional-literatura-comparada-centenario-del-grupo-del-27",
-   "resumen": "Propuestas de ponencia sobre literatura comparada y el Grupo del 27. Sesiones en agosto de 2027."
+   "resumen": "Propuestas de ponencia sobre literatura comparada y el Grupo del 27. Sesiones en agosto de 2027.",
+   "lengua": "es"
   },
   {
    "institucion": "California State University, Dominguez Hills",
@@ -1262,7 +912,7 @@
     "Literatura y otras artes",
     "Latinoamericana"
    ],
-   "idiomas": "No especificado",
+   "idiomas": "Español",
    "referato": "No especificado",
    "indexacion": "No especificado",
    "requisitos": "Ver convocatoria.",
@@ -1273,12 +923,13 @@
    "alta": "2026-12-10",
    "id": "cong-litcine",
    "tipo": "congreso",
-   "region": "En inglés",
+   "region": "Hispanismo internacional",
    "revista": "IX Congreso Internacional de Literatura y Cine en Español",
    "titulo": "25 al 27 de marzo de 2027",
    "cierre": "2027-01-11",
    "url": "https://hispanismo.cervantes.es/convocatorias-y-empleo/ix-congreso-internacional-literatura-cine-espanol",
-   "resumen": "Propuestas de ponencia sobre literatura y cine hispánicos. Congreso del 25 al 27 de marzo de 2027."
+   "resumen": "Resumen de hasta 250 palabras sobre literatura y cine en español (España, América Latina, el Caribe, EE. UU.). Congreso del 25 al 27 de marzo de 2027.",
+   "lengua": "es"
   },
   {
    "institucion": "Asociación de Jóvenes Investigadores en Literatura Hispánica · Universidad de Valladolid",
@@ -1301,10 +952,11 @@
    "tipo": "congreso",
    "region": "España y Europa",
    "revista": "XXIII Congreso ALEPH",
-   "titulo": "14 al 16 de abril de 2027",
+   "titulo": "«En los umbrales. Límites, fronteras y lindes en las literaturas y culturas hispánicas»",
    "cierre": "2026-12-13",
-   "url": "https://www.ucm.es/literaturashispanicas/informacion-sobre-congresos-y-seminarios-1",
-   "resumen": "Propuestas de jóvenes investigadores en literatura hispánica. Congreso del 14 al 16 de abril de 2027."
+   "url": "https://www.asociacionaleph.com/index.php/congresos/proximo-congreso",
+   "resumen": "Propuestas de jóvenes investigadores en literatura hispánica. Congreso del 14 al 16 de abril de 2027.",
+   "lengua": "es"
   },
   {
    "institucion": "CONICET",
@@ -1329,7 +981,8 @@
    "titulo": "Convocatoria febrero 2027",
    "cierre": "2027-03-05",
    "url": "https://convocatorias.conicet.gov.ar/becas/cit/",
-   "resumen": "Beca posdoctoral de hasta 36 meses. Requiere tesis entregada o defendida. Postulación del 18/2 al 5/3/2027 por SIGEVA."
+   "resumen": "Beca posdoctoral de hasta 36 meses. Requiere tesis entregada o defendida. Postulación del 18/2 al 5/3/2027 por SIGEVA.",
+   "lengua": "es"
   },
   {
    "institucion": "No especificado",
@@ -1355,7 +1008,8 @@
    "titulo": "«Gender and Fragmentation in the Fin de Siècle»",
    "cierre": "2027-01-05",
    "resumen": "Artículo en inglés sobre género y fragmentación en el fin de siglo XIX. Publicación en verano boreal de 2027. Condiciones a confirmar.",
-   "url": "https://call-for-papers.sas.upenn.edu/category/victorian"
+   "url": "https://call-for-papers.sas.upenn.edu/category/victorian",
+   "lengua": "en"
   },
   {
    "institucion": "Universidade Federal de Pernambuco",
@@ -1381,7 +1035,8 @@
    "titulo": "Número especial 2027: «Emergências comparatistas do Sul global literário»",
    "cierre": "2026-12-20",
    "resumen": "Artículo de literatura comparada sobre el Sur global literario. Decisiones en mayo y publicación en junio de 2027.",
-   "url": "https://www.ailc-icla.org/events/investigacoes-journal-special-issue-2027-comparative-emergencies-of-the-literary-global-south/"
+   "url": "https://www.ailc-icla.org/events/investigacoes-journal-special-issue-2027-comparative-emergencies-of-the-literary-global-south/",
+   "lengua": "pt"
   },
   {
    "institucion": "Université Laval",
@@ -1407,7 +1062,8 @@
    "titulo": "Dossier de tema libre",
    "cierre": "2027-01-31",
    "resumen": "Artículo completo en francés, de tema libre, sobre estudios literarios. Publicación en otoño boreal de 2027.",
-   "url": "https://www.usherbrooke.ca/grelq/actualites/nouvelles-de-la-recherche/details/59502"
+   "url": "https://www.usherbrooke.ca/grelq/actualites/nouvelles-de-la-recherche/details/59502",
+   "lengua": "fr"
   },
   {
    "institucion": "No especificado",
@@ -1433,7 +1089,8 @@
    "titulo": "2027: «Proust et les écrans II»",
    "cierre": "2027-03-30",
    "resumen": "Artículo definitivo sobre Proust y las pantallas (cine, medios). Evaluación doble ciego.",
-   "url": "https://www.fabula.org/actualites/134787/proust-et-les-ecrans-iirevue-quaderni-proustiani-2027.html"
+   "url": "https://www.fabula.org/actualites/134787/proust-et-les-ecrans-iirevue-quaderni-proustiani-2027.html",
+   "lengua": "fr"
   },
   {
    "institucion": "No especificado",
@@ -1459,7 +1116,8 @@
    "titulo": "«Jardins d'enfance»",
    "cierre": "2027-02-15",
    "resumen": "Propuesta en francés sobre naturaleza e infancia en la literatura infantil y juvenil. Condiciones a confirmar.",
-   "url": "https://foro3d.com/2026/noviembre/jardines-de-infancia-la-literatura-juvenil-entra-en-el-catalogo-academ.html"
+   "url": "https://foro3d.com/2026/noviembre/jardines-de-infancia-la-literatura-juvenil-entra-en-el-catalogo-academ.html",
+   "lengua": "fr"
   },
   {
    "institucion": "Folger Shakespeare Library",
@@ -1485,7 +1143,8 @@
    "titulo": "Becas cortas de investigación (presenciales o virtuales)",
    "cierre": "2027-01-15",
    "resumen": "Beca corta para investigar en la Folger Library. USD 5.000 por mes presencial o 4.000 virtual. Modalidad presencial, virtual o mixta.",
-   "url": "https://networks.h-net.org/group/discussions/20169586/folger-institute-short-term-fellowships-2027-2028"
+   "url": "https://networks.h-net.org/group/discussions/20169586/folger-institute-short-term-fellowships-2027-2028",
+   "lengua": "en"
   },
   {
    "institucion": "No especificado",
@@ -1512,7 +1171,8 @@
    "titulo": "«Imagining Decolonial Ecologies»",
    "cierre": "2027-01-31",
    "resumen": "Artículo en inglés de 5.000 a 7.000 palabras sobre ecologías decoloniales en la literatura y el arte.",
-   "url": "https://call-for-papers.sas.upenn.edu/category/ecocriticism-and-environmental-studies?page=1"
+   "url": "https://call-for-papers.sas.upenn.edu/category/ecocriticism-and-environmental-studies?page=1",
+   "lengua": "en"
   },
   {
    "institucion": "Duke University Press",
@@ -1539,7 +1199,8 @@
    "titulo": "«Queer Times, Queer Ecologies»",
    "cierre": "2027-01-07",
    "resumen": "Artículo en inglés sobre temporalidades y ecologías queer en la literatura estadounidense. Condiciones a confirmar.",
-   "url": "https://call-for-papers.sas.upenn.edu/category/ecocriticism-and-environmental-studies?page=1"
+   "url": "https://call-for-papers.sas.upenn.edu/category/ecocriticism-and-environmental-studies?page=1",
+   "lengua": "en"
   },
   {
    "institucion": "Universidad Nacional de Mar del Plata",
@@ -1554,8 +1215,8 @@
    "requisitos": "Ver convocatoria.",
    "cierreNota": "artículo",
    "publicacion": "Junio de 2027",
-   "envio": "OJS",
-   "fuente": "buscador",
+   "envio": "OJS (si el registro está cerrado: revistacatalejos@gmail.com)",
+   "fuente": "pagina",
    "alta": "2026-12-10",
    "id": "catalejos-24",
    "tipo": "dossier",
@@ -1564,7 +1225,8 @@
    "titulo": "Dossier n.º 24: la poética de Gianni Rodari",
    "cierre": "2027-03-10",
    "resumen": "Artículo sobre la poética de Gianni Rodari, para el número de junio de 2027. Se envía por OJS.",
-   "url": "https://fh.mdp.edu.ar/revistas/index.php/catalejos/announcement"
+   "url": "https://fh.mdp.edu.ar/revistas/index.php/catalejos/announcement/view/173",
+   "lengua": "es"
   },
   {
    "institucion": "Universidad Nacional de Mar del Plata",
@@ -1590,7 +1252,8 @@
    "titulo": "Dossier n.º 25: editoriales independientes y literatura infantil y juvenil",
    "cierre": "2027-08-15",
    "resumen": "Artículo sobre editoriales independientes y literatura infantil y juvenil, para diciembre de 2027. Se envía por OJS.",
-   "url": "https://fh.mdp.edu.ar/revistas/index.php/catalejos/announcement"
+   "url": "https://fh.mdp.edu.ar/revistas/index.php/catalejos/announcement",
+   "lengua": "es"
   },
   {
    "institucion": "Facultad de Filosofía y Letras, Universidad Nacional de Cuyo",
@@ -1617,7 +1280,8 @@
    "titulo": "Poética, traducción y diálogo intercultural · 8 al 10 de septiembre de 2027",
    "cierre": "2027-06-01",
    "resumen": "Resumen de hasta 250 palabras. Jornadas híbridas en Mendoza, del 8 al 10 de septiembre de 2027.",
-   "url": "https://ffyl.uncuyo.edu.ar/se-convoca-a-las-v-jornadas-en-homenaje-a-thomas-merton-en-la-ffyl-poetica-traduccion-y-dialogo-intercultural"
+   "url": "https://ffyl.uncuyo.edu.ar/se-convoca-a-las-v-jornadas-en-homenaje-a-thomas-merton-en-la-ffyl-poetica-traduccion-y-dialogo-intercultural",
+   "lengua": "es"
   },
   {
    "institucion": "No especificado",
@@ -1644,7 +1308,8 @@
    "titulo": "Recepción abierta de artículos",
    "cierre": null,
    "resumen": "Artículos inéditos en español o inglés sobre literatura y cultura hispánicas. Recepción abierta por OJS.",
-   "url": "https://www.humanistica.mx/index.php/humanistica/announcement/view/3"
+   "url": "https://www.humanistica.mx/index.php/humanistica/announcement/view/3",
+   "lengua": "es"
   },
   {
    "institucion": "No especificado",
@@ -1669,7 +1334,8 @@
    "titulo": "Convocatoria permanente de ensayos",
    "cierre": null,
    "resumen": "Ensayos académicos, originales e inéditos, producto de investigación sobre literatura infantil y juvenil. Recepción permanente.",
-   "url": "https://www.escritores.org/recursos-para-escritores/41348-convocatoria-ensayo-lij-ibero-revista-de-literatura-infantil-y-juvenil-contemporanea"
+   "url": "https://www.escritores.org/recursos-para-escritores/41348-convocatoria-ensayo-lij-ibero-revista-de-literatura-infantil-y-juvenil-contemporanea",
+   "lengua": "es"
   },
   {
    "institucion": "Universidade de Vigo",
@@ -1694,7 +1360,8 @@
    "titulo": "N.º 25 (2027): artículos y reseñas",
    "cierre": null,
    "resumen": "Artículos y reseñas sobre literatura infantil y juvenil para el n.º 25. La recepción abre en enero de 2027.",
-   "url": "https://revistas.uvigo.es/index.php/AILIJ/index"
+   "url": "https://revistas.uvigo.es/index.php/AILIJ/index",
+   "lengua": "es"
   },
   {
    "institucion": "No especificado",
@@ -1721,7 +1388,8 @@
    "titulo": "Monográfico con las ponencias seleccionadas",
    "cierre": "2027-09-30",
    "resumen": "Propuestas de publicación de ponencias del congreso. Monográfico de FemCrítica. Confirmá la fecha de resúmenes del congreso.",
-   "url": "https://hispanismo.cervantes.es/convocatorias-y-empleo/ii-congreso-internacional-hispanistas-sobre-estudios-literarios-femeninos"
+   "url": "https://hispanismo.cervantes.es/convocatorias-y-empleo/ii-congreso-internacional-hispanistas-sobre-estudios-literarios-femeninos",
+   "lengua": "es"
   },
   {
    "institucion": "GRISO, Universidad de Navarra",
@@ -1747,7 +1415,8 @@
    "titulo": "Centenario de la Generación del 27 · 26 al 28 de mayo de 2027",
    "cierre": null,
    "resumen": "Congreso híbrido (presencial y virtual) en Pamplona sobre el Siglo de Oro y la Generación del 27. Plazo a confirmar.",
-   "url": "https://grisounav.wordpress.com/2026/09/14/convocado-el-congreso-internacional-del-siglo-de-oro-a-la-edad-de-plata-en-el-centenario-de-la-generacion-del-27-pamplona-universidad-de-navarra-26-28-de-mayo-de-2027-en-modalidad-hi/"
+   "url": "https://grisounav.wordpress.com/2026/09/14/convocado-el-congreso-internacional-del-siglo-de-oro-a-la-edad-de-plata-en-el-centenario-de-la-generacion-del-27-pamplona-universidad-de-navarra-26-28-de-mayo-de-2027-en-modalidad-hi/",
+   "lengua": "es"
   },
   {
    "institucion": "No especificado",
@@ -1773,7 +1442,8 @@
    "titulo": "Dossier «Literatura, oralitura e territórios»",
    "cierre": "2027-06-01",
    "resumen": "Artículo inédito sobre literatura, oralitura y territorios. Recepción del 1 de enero al 1 de junio de 2027.",
-   "url": "https://www.fredericolima.com.br/2026/10/revista-decifrar-literatura-oralitura.html"
+   "url": "https://www.fredericolima.com.br/2026/10/revista-decifrar-literatura-oralitura.html",
+   "lengua": "pt"
   },
   {
    "institucion": "No especificado",
@@ -1799,7 +1469,8 @@
    "titulo": "Vol. 23, n.º 52: ecopoética y literatura contemporánea",
    "cierre": "2027-05-31",
    "resumen": "Artículo sobre ecopoética y literatura contemporánea. Recepción del 1 de enero al 31 de mayo de 2027.",
-   "url": "https://www.fredericolima.com.br/2026/11/revista-texto-poetico-dossie-natureza.html"
+   "url": "https://www.fredericolima.com.br/2026/11/revista-texto-poetico-dossie-natureza.html",
+   "lengua": "pt"
   },
   {
    "institucion": "No especificado",
@@ -1825,7 +1496,8 @@
    "titulo": "N.º 31: exilio, desplazamientos humanos y literatura en los siglos XX y XXI",
    "cierre": "2027-04-30",
    "resumen": "Artículo sobre exilio y desplazamientos en la literatura de los siglos XX y XXI. Publicación en julio de 2027.",
-   "url": "https://www.fredericolima.com.br/2026/11/chamada-artigos-exilio-literatura.html"
+   "url": "https://www.fredericolima.com.br/2026/11/chamada-artigos-exilio-literatura.html",
+   "lengua": "pt"
   },
   {
    "institucion": "No especificado",
@@ -1850,7 +1522,8 @@
    "titulo": "Dossier sobre lengua portuguesa, lingüística y literatura en los países lusófonos",
    "cierre": "2027-02-28",
    "resumen": "Artículo sobre lengua y literatura en países lusófonos. Cierra en febrero de 2027; publicación en abril.",
-   "url": "https://www.fredericolima.com.br/2026/10/revista-leitura-dossie-lingua-portuguesa.html"
+   "url": "https://www.fredericolima.com.br/2026/10/revista-leitura-dossie-lingua-portuguesa.html",
+   "lengua": "pt"
   },
   {
    "institucion": "Sociedad Española de Estudios Clásicos",
@@ -1876,7 +1549,8 @@
    "titulo": "Tesis y TFM defendidos en 2026",
    "cierre": "2027-05-31",
    "resumen": "Dos premios a tesis doctorales y premios a TFM en estudios clásicos defendidos en 2026. Solo para socios de la SEEC.",
-   "url": "https://www.estudiosclasicos.org/ayudas-concursos-y-premios/convocatoria-de-premios-de-la-seec-de-tesis-tfm-de-investigacion-y-tfm-de-formacion-del-profesorado-defendidos-en-2026/"
+   "url": "https://www.estudiosclasicos.org/ayudas-concursos-y-premios/convocatoria-de-premios-de-la-seec-de-tesis-tfm-de-investigacion-y-tfm-de-formacion-del-profesorado-defendidos-en-2026/",
+   "lengua": "es"
   },
   {
    "institucion": "Universidad Nacional de Mar del Plata",
@@ -1901,7 +1575,8 @@
    "titulo": "Misceláneas, reseñas y entrevistas",
    "cierre": null,
    "resumen": "Artículos misceláneos, reseñas y entrevistas en español todo el año. Evaluación por pares; revista en Scopus. Por OJS.",
-   "url": "https://fh.mdp.edu.ar/revistas/index.php/etl/announcement"
+   "url": "https://fh.mdp.edu.ar/revistas/index.php/etl/announcement",
+   "lengua": "es"
   },
   {
    "institucion": "Laboratorio de Estudios del Futuro",
@@ -1928,40 +1603,15 @@
    "titulo": "«Tensiones ontológicas y epistemológicas en la narrativa prospectiva latinoamericana reciente»",
    "cierre": "2027-10-31",
    "resumen": "Artículo sobre narrativa prospectiva latinoamericana reciente; acepta también cómic, cine y videojuegos. Publicación en noviembre de 2028.",
-   "url": "https://www.labestudiosdelfuturo.com/post/call-for-papers-para-el-monogr%C3%A1fico-tensiones-ontol%C3%B3gicas-y-epistemol%C3%B3gicas-en-la-narrativa-prospe"
+   "url": "https://www.labestudiosdelfuturo.com/post/call-for-papers-para-el-monogr%C3%A1fico-tensiones-ontol%C3%B3gicas-y-epistemol%C3%B3gicas-en-la-narrativa-prospe",
+   "lengua": "es"
   },
   {
-   "institucion": "No especificado",
-   "pais": "No especificado",
-   "desc": "Monstruos en la narrativa y los medios.",
-   "areas": [
-    "Literatura y otras artes",
-    "Narrativa contemporánea"
-   ],
-   "idiomas": "Inglés",
-   "referato": "No especificado",
-   "indexacion": "No especificado",
-   "requisitos": "Ver convocatoria.",
-   "cierreNota": "propuestas",
-   "publicacion": "No especificado",
-   "envio": "Ver convocatoria",
-   "fuente": "buscador",
-   "alta": "2026-12-10",
-   "id": "monsters-volume",
-   "tipo": "volumen",
-   "region": "En inglés",
-   "revista": "Monsters across Narratives and Media",
-   "titulo": "Volumen colectivo: llamado a capítulos",
-   "cierre": "2027-01-04",
-   "resumen": "Propuesta de capítulo en inglés sobre monstruos en narrativas y medios. Condiciones a confirmar.",
-   "url": "https://call-for-papers.sas.upenn.edu/category/all"
-  },
-  {
-   "institucion": "No especificado",
-   "pais": "España",
+   "institucion": "El Colegio de San Luis",
+   "pais": "México (San Luis Potosí)",
    "desc": "Romancero y poesía tradicional hispánica.",
    "areas": [
-    "Española",
+    "Latinoamericana",
     "Poesía"
    ],
    "idiomas": "No especificado",
@@ -1969,68 +1619,19 @@
    "indexacion": "No especificado",
    "requisitos": "Ver convocatoria.",
    "cierreNota": "comunicaciones (plazo ampliado)",
-   "publicacion": "No especificado",
+   "publicacion": "27 al 29 de octubre de 2027",
    "envio": "Ver convocatoria",
    "fuente": "buscador",
    "alta": "2026-12-10",
    "id": "cong-romancero",
    "tipo": "congreso",
-   "region": "España y Europa",
+   "region": "América Latina",
    "revista": "VIII Congreso Internacional de Romancero",
-   "titulo": "Llamado a comunicaciones (plazo ampliado)",
+   "titulo": "«El romancero viaja a América» · 27 al 29 de octubre de 2027",
    "cierre": "2027-01-08",
-   "resumen": "Propuestas de comunicación sobre el romancero hispánico. El plazo se amplió hasta el 8 de enero de 2027.",
-   "url": "https://www.ucm.es/literaturashispanicas/informacion-sobre-congresos-y-seminarios-1"
-  },
-  {
-   "institucion": "American Literature Association",
-   "pais": "EE. UU. (Boston)",
-   "desc": "Congreso anual de literatura estadounidense; las sociedades de autor tienen convocatorias propias con plazos anteriores.",
-   "areas": [
-    "Inglesa y norteamericana"
-   ],
-   "idiomas": "Inglés",
-   "referato": "No especificado",
-   "indexacion": "No especificado",
-   "requisitos": "Ver convocatoria.",
-   "cierreNota": "propuestas (desde el 1/12/2026)",
-   "publicacion": "26 al 29 de mayo de 2027",
-   "envio": "Ver convocatoria",
-   "fuente": "buscador",
-   "alta": "2026-12-10",
-   "id": "cong-ala-2027",
-   "tipo": "congreso",
-   "region": "En inglés",
-   "revista": "38th American Literature Association Conference",
-   "titulo": "26 al 29 de mayo de 2027",
-   "cierre": "2027-01-30",
-   "resumen": "Propuesta de ponencia, panel o mesa redonda en inglés al director del congreso. Algunas sociedades de autor cierran antes, el 8 o 15 de enero.",
-   "url": "https://americanliteratureassociation.org/ala-conferences/ala-annual-conference/"
-  },
-  {
-   "institucion": "Queen's University",
-   "pais": "Canadá (Kingston y en línea)",
-   "desc": "Congreso de posgrado sobre literatura y trabajo.",
-   "areas": [
-    "Teoría y crítica"
-   ],
-   "idiomas": "Inglés",
-   "referato": "No especificado",
-   "indexacion": "No especificado",
-   "requisitos": "Ver convocatoria.",
-   "cierreNota": "resúmenes",
-   "publicacion": "No especificado",
-   "envio": "Ver convocatoria",
-   "fuente": "buscador",
-   "alta": "2026-12-10",
-   "id": "cong-queens-grad",
-   "tipo": "congreso",
-   "region": "En inglés",
-   "revista": "Queen's Graduate Conference in Literature",
-   "titulo": "«Literary Work(s): Labour Entanglements in Literature»",
-   "cierre": "2027-01-08",
-   "resumen": "Resúmenes académicos (o piezas creativas) en inglés sobre literatura y trabajo. Congreso de posgrado, presencial y en línea.",
-   "url": "https://call-for-papers.sas.upenn.edu/category/twentieth-century-and-beyond"
+   "resumen": "Propuestas de comunicación sobre el romancero y su llegada a América. Plazo ampliado al 8 de enero de 2027. Congreso en San Luis Potosí.",
+   "url": "https://congresoromancero2027.colsan.edu.mx/",
+   "lengua": "es"
   },
   {
    "institucion": "No especificado",
@@ -2056,32 +1657,8 @@
    "titulo": "Paneles preorganizados · julio de 2027",
    "cierre": "2027-01-31",
    "resumen": "Propuestas de paneles preorganizados sobre teatro y drama comparado, en inglés. Congreso en Londres en julio de 2027.",
-   "url": "https://www.cfplist.com/call-for-papers/literature/"
-  },
-  {
-   "institucion": "Dickens Society",
-   "pais": "No especificado",
-   "desc": "Simposio anual sobre Dickens y la literatura victoriana.",
-   "areas": [
-    "Inglesa y norteamericana"
-   ],
-   "idiomas": "Inglés",
-   "referato": "No especificado",
-   "indexacion": "No especificado",
-   "requisitos": "Ver convocatoria.",
-   "cierreNota": "propuestas",
-   "publicacion": "12 al 15 de julio de 2027",
-   "envio": "Ver convocatoria",
-   "fuente": "buscador",
-   "alta": "2026-12-10",
-   "id": "cong-dickens-2027",
-   "tipo": "congreso",
-   "region": "En inglés",
-   "revista": "Dickens Society Symposium 2027",
-   "titulo": "En línea · 12 al 15 de julio de 2027",
-   "cierre": "2027-01-31",
-   "resumen": "Propuestas en inglés sobre Dickens y su época. Simposio en línea del 12 al 15 de julio de 2027.",
-   "url": "https://call-for-papers.sas.upenn.edu/category/victorian"
+   "url": "https://www.cfplist.com/call-for-papers/literature/",
+   "lengua": "en"
   },
   {
    "institucion": "No especificado",
@@ -2106,7 +1683,8 @@
    "titulo": "N.º 59",
    "cierre": "2027-03-31",
    "resumen": "Resumen de propuesta sobre literatura italiana. Respuesta del comité antes del 15 de abril de 2027.",
-   "url": "https://www.italianisti.it/news/call-for-papers/cfp-rivista-studi-e-testi-italiani"
+   "url": "https://www.italianisti.it/news/call-for-papers/cfp-rivista-studi-e-testi-italiani",
+   "lengua": "it"
   },
   {
    "institucion": "No especificado",
@@ -2132,7 +1710,8 @@
    "titulo": "N.º 30",
    "cierre": "2027-02-28",
    "resumen": "Contribución con resumen en italiano y en inglés sobre literatura y visualidad. Se envía por correo a la dirección de la convocatoria.",
-   "url": "https://arabeschi.it/call-for-papers/"
+   "url": "https://arabeschi.it/call-for-papers/",
+   "lengua": "it"
   },
   {
    "institucion": "No especificado",
@@ -2157,7 +1736,8 @@
    "titulo": "Fascículo monográfico sobre Ugo Foscolo",
    "cierre": "2027-06-15",
    "resumen": "Ensayo de hasta 25.000 caracteres sobre Ugo Foscolo. Publicación el 25 de agosto de 2027.",
-   "url": "https://diacritica.it/call-for-papers"
+   "url": "https://diacritica.it/call-for-papers",
+   "lengua": "it"
   },
   {
    "institucion": "Associazione Italiana di Germanistica",
@@ -2182,7 +1762,8 @@
    "titulo": "Inserto 2027 sobre la transformación (Wandel)",
    "cierre": "2027-01-10",
    "resumen": "Propuesta sobre la transformación (Wandel) en la literatura alemana. Solo socios de la AIG al día con la cuota.",
-   "url": "https://www.associazioneitalianagermanistica.it/docs/notizie/Call%20For%20Papers%20-%20Inserto%20AIG%202027%20-%20Studi%20Germanici_IT.pdf"
+   "url": "https://www.associazioneitalianagermanistica.it/docs/notizie/Call%20For%20Papers%20-%20Inserto%20AIG%202027%20-%20Studi%20Germanici_IT.pdf",
+   "lengua": "it"
   },
   {
    "institucion": "Universidade de São Paulo",
@@ -2208,7 +1789,519 @@
    "titulo": "N.º 32: literatura rusa escrita por mujeres",
    "cierre": "2027-02-28",
    "resumen": "Artículo sobre literatura rusa escrita por mujeres; acepta varias lenguas, incluido el italiano. Se envía por OJS.",
-   "url": "https://revistas.usp.br/rus/en/announcement/view/2191"
+   "url": "https://revistas.usp.br/rus/en/announcement/view/2191",
+   "lengua": "pt"
+  },
+  {
+   "areas": [
+    "Española",
+    "Latinoamericana",
+    "Teoría y crítica"
+   ],
+   "idiomas": "Español",
+   "referato": "No especificado",
+   "indexacion": "No especificado",
+   "requisitos": "Ver convocatoria.",
+   "cierreNota": "permanente",
+   "publicacion": "Semestral",
+   "envio": "OJS de Filo:UBA",
+   "fuente": "pagina",
+   "alta": "2026-12-10",
+   "region": "Argentina",
+   "pais": "Argentina",
+   "id": "filologia-perm",
+   "tipo": "permanente",
+   "revista": "Filología",
+   "institucion": "Instituto de Filología y Literaturas Hispánicas «Dr. Amado Alonso», UBA",
+   "titulo": "Recepción permanente de artículos y reseñas",
+   "desc": "Revista del IFLH: lingüística, filología y literaturas hispánicas. Los dossiers tienen fechas propias.",
+   "cierre": null,
+   "url": "https://revistascientificas.filo.uba.ar/index.php/filologia/announcement",
+   "resumen": "Artículos de investigación y reseñas sobre literaturas hispánicas y filología, todo el año. Se envía por el OJS de Filo:UBA.",
+   "lengua": "es"
+  },
+  {
+   "areas": [
+    "Clásica"
+   ],
+   "idiomas": "Español",
+   "referato": "No especificado",
+   "indexacion": "No especificado",
+   "requisitos": "Ver convocatoria.",
+   "cierreNota": "permanente",
+   "publicacion": "Continua",
+   "envio": "Correo: afc@filo.uba.ar",
+   "fuente": "pagina",
+   "alta": "2026-12-10",
+   "region": "Argentina",
+   "pais": "Argentina",
+   "id": "afc-perm",
+   "tipo": "permanente",
+   "revista": "Anales de Filología Clásica",
+   "institucion": "Instituto de Filología Clásica, UBA",
+   "titulo": "Convocatoria permanente de artículos y reseñas",
+   "desc": "Filología y literatura griega y latina. Los números salen al reunir colaboraciones suficientes.",
+   "cierre": null,
+   "url": "https://ifc.institutos.filo.uba.ar/evento/convocatoria-permanente-de-colaboraciones-para-anales-de-filolog%C3%ADa-cl%C3%A1sica",
+   "resumen": "Artículos y reseñas de filología clásica, por correo a afc@filo.uba.ar con datos y filiación del autor. Estudiantes, con aval docente.",
+   "lengua": "es"
+  },
+  {
+   "areas": [
+    "Española",
+    "Latinoamericana",
+    "Teoría y crítica"
+   ],
+   "idiomas": "Español",
+   "referato": "No especificado",
+   "indexacion": "No especificado",
+   "requisitos": "Ver convocatoria.",
+   "cierreNota": "las fechas de envío se anunciarán",
+   "publicacion": "19 al 22 de octubre de 2027",
+   "envio": "Ver convocatoria",
+   "fuente": "pagina",
+   "alta": "2026-12-10",
+   "region": "Argentina",
+   "pais": "Argentina",
+   "id": "cong-iflh-iii",
+   "tipo": "congreso",
+   "revista": "III Jornadas del IFLH",
+   "institucion": "Instituto de Filología y Literaturas Hispánicas «Dr. Amado Alonso», UBA",
+   "titulo": "Simposios de literaturas hispánicas, teoría literaria y literaturas en lenguas extranjeras · 19 al 22 de octubre de 2027",
+   "desc": "Jornadas del IFLH en la sede 25 de Mayo (CABA), organizadas en simposios temáticos.",
+   "cierre": null,
+   "url": "https://iflh.institutos.filo.uba.ar/evento/iii-jornadas-del-iflh",
+   "resumen": "Primera circular: propuestas para simposios de literatura, teoría y lingüística. Las fechas de envío se anunciarán en próximas circulares.",
+   "lengua": "es"
+  },
+  {
+   "areas": [
+    "Teoría y crítica",
+    "Humanidades digitales"
+   ],
+   "idiomas": "Español, inglés o portugués",
+   "referato": "No especificado",
+   "indexacion": "No especificado",
+   "requisitos": "2000 a 4000 palabras con notas y bibliografía, .docx, APA.",
+   "cierreNota": "artículo",
+   "publicacion": "Mayo de 2027",
+   "envio": "Correo: revistaluthor@gmail.com",
+   "fuente": "pagina",
+   "alta": "2026-12-10",
+   "region": "Argentina",
+   "pais": "Argentina",
+   "id": "luthor-64",
+   "tipo": "dossier",
+   "revista": "Luthor",
+   "institucion": "Grupo Luthor (Buenos Aires)",
+   "titulo": "n.º 64: «Teoría artificial: la crítica y la literatura ante la IA»",
+   "desc": "Crítica literaria ensayística ante la inteligencia artificial: escritura, lectura, traducción y teoría.",
+   "cierre": "2027-04-15",
+   "url": "https://www.revistaluthor.com.ar/ojs/index.php/luthor/llamado_a_articulos",
+   "resumen": "Ensayo crítico de 2000 a 4000 palabras, en .docx con normas APA, por correo. Español, inglés o portugués. No publica ficción ni reseñas.",
+   "lengua": "es"
+  },
+  {
+   "areas": [
+    "Narrativa contemporánea",
+    "Edición y circulación"
+   ],
+   "idiomas": "Español",
+   "referato": "Doble ciego",
+   "indexacion": "No especificado",
+   "requisitos": "Ver convocatoria.",
+   "cierreNota": "artículo",
+   "publicacion": "Febrero de 2028",
+   "envio": "OJS o correo a la revista",
+   "fuente": "pagina",
+   "alta": "2026-12-10",
+   "region": "Hispanismo internacional",
+   "pais": "Hungría",
+   "id": "lejana-21",
+   "tipo": "dossier",
+   "revista": "Lejana. Revista Crítica de Narrativa Breve",
+   "institucion": "Universidad Eötvös Loránd (Budapest)",
+   "titulo": "n.º 21: «Antologías que hacen historia: canon, propuestas estéticas y mediación editorial en la narrativa breve hispánica (siglos XX-XXI)»",
+   "desc": "Antologías de cuento y microrrelato que moldearon la narrativa breve hispánica. Coordinan J. L. Nogales Baena y L. E. Vizcaíno Mosqueda.",
+   "cierre": "2027-08-31",
+   "url": "https://ojs.elte.hu/lejana/announcement/view/99",
+   "resumen": "Artículo sobre antologías de narrativa breve hispánica, con revisión doble ciego. Se envía por OJS o por correo. Número de febrero de 2028.",
+   "lengua": "es"
+  },
+  {
+   "areas": [
+    "Española",
+    "Narrativa contemporánea"
+   ],
+   "idiomas": "Español o inglés",
+   "referato": "No especificado",
+   "indexacion": "No especificado",
+   "requisitos": "Ver convocatoria.",
+   "cierreNota": "artículo; recepción desde el 1/1/2027",
+   "publicacion": "2027",
+   "envio": "OJS",
+   "fuente": "pagina",
+   "alta": "2026-12-10",
+   "region": "España y Europa",
+   "pais": "España",
+   "id": "sigloxxi-25",
+   "tipo": "dossier",
+   "revista": "Siglo XXI. Literatura y Cultura Españolas",
+   "institucion": "Cátedra Miguel Delibes, Universidad de Valladolid",
+   "titulo": "n.º 25: «Entre ecos y palimpsestos: tradición, transformación y reciclaje en la literatura española del siglo XXI»",
+   "desc": "Reescritura e intertextualidad en la literatura española de los últimos cincuenta años. Coordina Gaetano Vigna.",
+   "cierre": "2027-05-31",
+   "url": "https://revistas.uva.es/index.php/sigloxxi/es/announcement/view/168",
+   "resumen": "Artículo inédito sobre reescritura en literatura española reciente. Se recibe del 1 de enero al 31 de mayo de 2027 por OJS. Sin costo.",
+   "lengua": "es"
+  },
+  {
+   "areas": [
+    "Latinoamericana",
+    "Comparada y poscolonial"
+   ],
+   "idiomas": "Español",
+   "referato": "No especificado",
+   "indexacion": "No especificado",
+   "requisitos": "2500 a 6000 palabras con notas y bibliografía.",
+   "cierreNota": "artículo",
+   "publicacion": "Julio de 2027",
+   "envio": "OJS de la Universidad de Cagliari",
+   "fuente": "buscador",
+   "alta": "2026-12-10",
+   "region": "Hispanismo internacional",
+   "pais": "Italia",
+   "id": "america-critica-11",
+   "tipo": "dossier",
+   "revista": "América Crítica",
+   "institucion": "Università di Cagliari",
+   "titulo": "vol. 11, n.º 1: «Entre negación y resistencia: afrodescendencia, invisibilización y producción cultural en América Latina (siglos XIX a XXI)»",
+   "desc": "Invisibilización y autorrepresentación afrodescendiente en la cultura latinoamericana.",
+   "cierre": "2027-01-15",
+   "url": "https://ojs.unica.it/index.php/criticn/announcement",
+   "resumen": "Artículo de 2500 a 6000 palabras sobre cultura afrodescendiente en América Latina. Se envía por el OJS de Cagliari. Número de julio de 2027.",
+   "lengua": "es"
+  },
+  {
+   "areas": [
+    "Latinoamericana",
+    "Española"
+   ],
+   "idiomas": "Español (algunas sesiones también inglés o francés)",
+   "referato": "No especificado",
+   "indexacion": "No especificado",
+   "requisitos": "Ponencia de 15 a 20 minutos; hay que ser socio de la ACH.",
+   "cierreNota": "propuestas",
+   "publicacion": "21 al 23 de junio de 2027",
+   "envio": "Formularios en línea; sesiones temáticas por correo a sus coordinadores",
+   "fuente": "pagina",
+   "alta": "2026-12-10",
+   "region": "América Latina",
+   "pais": "México (Cholula)",
+   "id": "cong-ach-2027",
+   "tipo": "congreso",
+   "revista": "Congreso de la Asociación Canadiense de Hispanistas 2027",
+   "institucion": "Asociación Canadiense de Hispanistas · Universidad de las Américas Puebla",
+   "titulo": "Convocatoria general · 21 al 23 de junio de 2027",
+   "desc": "Congreso anual de hispanismo; incluye sesiones sobre literatura centroamericana, medieval, gótico latinoamericano y poesía e IA (estas cierran el 10 de enero).",
+   "cierre": "2027-01-15",
+   "url": "https://www.hispanistas.ca/congreso-2027",
+   "resumen": "Ponencias individuales o sesiones por formulario hasta el 15 de enero; sesiones temáticas, 250 palabras hasta el 10 de enero. Requiere ser socio.",
+   "lengua": "es"
+  },
+  {
+   "areas": [
+    "Narrativa contemporánea",
+    "Literatura y otras artes"
+   ],
+   "idiomas": "Español, portugués o inglés",
+   "referato": "No especificado",
+   "indexacion": "No especificado",
+   "requisitos": "Ver convocatoria.",
+   "cierreNota": "propuestas",
+   "publicacion": "2 al 4 de junio de 2027",
+   "envio": "Formulario en línea",
+   "fuente": "buscador",
+   "alta": "2026-12-10",
+   "region": "Hispanismo internacional",
+   "pais": "Irlanda",
+   "id": "cong-cork-2027",
+   "tipo": "congreso",
+   "revista": "(Re)Making the (Art) World",
+   "institucion": "University College Cork",
+   "titulo": "Ficción contemporánea y creatividad cultural en español, portugués y otras lenguas · 2 al 4 de junio de 2027",
+   "desc": "Narrativa contemporánea y campo cultural en el mundo hispánico y lusófono.",
+   "cierre": "2027-02-28",
+   "url": "https://call-for-papers.sas.upenn.edu/category/world-literatures-and-indigenous-studies",
+   "resumen": "Propuesta de ponencia sobre narrativa contemporánea en español o portugués, por formulario en línea. Congreso del 2 al 4 de junio de 2027.",
+   "lengua": "es"
+  },
+  {
+   "areas": [
+    "Latinoamericana",
+    "Argentina"
+   ],
+   "idiomas": "Español",
+   "referato": "No especificado",
+   "indexacion": "No especificado",
+   "requisitos": "Ver convocatoria.",
+   "cierreNota": "propuestas",
+   "publicacion": "18 al 22 de octubre de 2027",
+   "envio": "Ver convocatoria",
+   "fuente": "buscador",
+   "alta": "2026-12-10",
+   "region": "España y Europa",
+   "pais": "España",
+   "id": "cong-aeelh-borges",
+   "tipo": "congreso",
+   "revista": "XVII Congreso de la AEELH",
+   "institucion": "Asociación Española de Estudios Literarios Hispánicos · Universidad de Córdoba",
+   "titulo": "«La invención proteica: el estatuto borgiano en la literatura hispanoamericana de los siglos XX y XXI» · 18 al 22 de octubre de 2027",
+   "desc": "XVII Congreso de la AEELH.",
+   "cierre": "2027-05-31",
+   "url": "https://www.uco.es/congresos/congreso-aeelh/",
+   "resumen": "Propuestas sobre Borges y su legado en la literatura hispanoamericana. Congreso en Córdoba (España), 18 al 22 de octubre de 2027.",
+   "lengua": "es"
+  },
+  {
+   "areas": [
+    "Española"
+   ],
+   "idiomas": "Español",
+   "referato": "No especificado",
+   "indexacion": "No especificado",
+   "requisitos": "Ver convocatoria.",
+   "cierreNota": "propuestas",
+   "publicacion": "28 al 30 de abril de 2027",
+   "envio": "Ver convocatoria",
+   "fuente": "buscador",
+   "alta": "2026-12-10",
+   "region": "España y Europa",
+   "pais": "España",
+   "id": "cong-mar-palma",
+   "tipo": "congreso",
+   "revista": "III Congreso «Lengua, Literatura e Historia del mar y de la navegación»",
+   "institucion": "La Palma (Canarias)",
+   "titulo": "28 al 30 de abril de 2027",
+   "desc": "III Congreso «Lengua, Literatura e Historia del mar y de la navegación».",
+   "cierre": "2026-12-31",
+   "url": "https://lengualiteraturaehistoriadelmar.es/",
+   "resumen": "Propuestas de comunicación sobre el mar y la navegación en la lengua, la literatura y la historia. Congreso en La Palma.",
+   "lengua": "es"
+  },
+  {
+   "areas": [
+    "Española"
+   ],
+   "idiomas": "Español",
+   "referato": "No especificado",
+   "indexacion": "No especificado",
+   "requisitos": "Ver convocatoria.",
+   "cierreNota": "propuestas",
+   "publicacion": "26 al 28 de mayo de 2027",
+   "envio": "Ver convocatoria",
+   "fuente": "buscador",
+   "alta": "2026-12-10",
+   "region": "España y Europa",
+   "pais": "España",
+   "id": "cong-travesias-80",
+   "tipo": "congreso",
+   "revista": "II Congreso Travesías intelectuales",
+   "institucion": "Universitat de Lleida",
+   "titulo": "«Cultura y poder en la España de los 80» · 26 al 28 de mayo de 2027",
+   "desc": "II Congreso Travesías intelectuales.",
+   "cierre": "2027-01-31",
+   "url": "https://www.ucm.es/literaturashispanicas/file/congreso-travesias-intelectuales-ii?ver",
+   "resumen": "Propuestas sobre cultura, literatura y poder en la España de los años ochenta. Congreso en Lleida.",
+   "lengua": "es"
+  },
+  {
+   "areas": [
+    "Española",
+    "Poesía"
+   ],
+   "idiomas": "Español",
+   "referato": "No especificado",
+   "indexacion": "No especificado",
+   "requisitos": "Ver convocatoria.",
+   "cierreNota": "propuestas",
+   "publicacion": "20 al 22 de octubre de 2027",
+   "envio": "Ver convocatoria",
+   "fuente": "buscador",
+   "alta": "2026-12-10",
+   "region": "España y Europa",
+   "pais": "España",
+   "id": "cong-27-deporte",
+   "tipo": "congreso",
+   "revista": "La generación del 27 y el deporte",
+   "institucion": "Sociedad Menéndez Pelayo (Santander)",
+   "titulo": "20 al 22 de octubre de 2027",
+   "desc": "La generación del 27 y el deporte.",
+   "cierre": "2027-03-31",
+   "url": "https://www.ucm.es/literaturashispanicas/file/congreso-la-generacion-del-27-y-el-deporte?ver",
+   "resumen": "Propuestas de comunicación sobre el deporte en la Generación del 27. Congreso en Santander.",
+   "lengua": "es"
+  },
+  {
+   "areas": [
+    "Narrativa contemporánea",
+    "Literatura y otras artes"
+   ],
+   "idiomas": "Español",
+   "referato": "No especificado",
+   "indexacion": "No especificado",
+   "requisitos": "Ver convocatoria.",
+   "cierreNota": "propuestas",
+   "publicacion": "9 de abril de 2027",
+   "envio": "Ver convocatoria",
+   "fuente": "buscador",
+   "alta": "2026-12-10",
+   "region": "España y Europa",
+   "pais": "España",
+   "id": "cong-ucm-popular",
+   "tipo": "congreso",
+   "revista": "Literatura y cultura popular del siglo XXI",
+   "institucion": "Universidad Complutense de Madrid",
+   "titulo": "Jornada · 9 de abril de 2027",
+   "desc": "Literatura y cultura popular del siglo XXI.",
+   "cierre": "2027-02-01",
+   "url": "https://www.ucm.es/alaestecreacion/congreso-2027",
+   "resumen": "Propuestas sobre literatura y cultura popular del siglo XXI. Jornada en la UCM el 9 de abril de 2027.",
+   "lengua": "es"
+  },
+  {
+   "areas": [
+    "Teatro",
+    "Española"
+   ],
+   "idiomas": "Español",
+   "referato": "No especificado",
+   "indexacion": "No especificado",
+   "requisitos": "Ver convocatoria.",
+   "cierreNota": "propuestas",
+   "publicacion": "18 al 20 de octubre de 2027",
+   "envio": "Ver convocatoria",
+   "fuente": "buscador",
+   "alta": "2026-12-10",
+   "region": "España y Europa",
+   "pais": "España",
+   "id": "cong-escena-27",
+   "tipo": "congreso",
+   "revista": "Escena y vanguardia: el teatro en la Generación del 27",
+   "institucion": "Universidad Complutense de Madrid",
+   "titulo": "18 al 20 de octubre de 2027",
+   "desc": "Escena y vanguardia: el teatro en la Generación del 27.",
+   "cierre": "2027-02-28",
+   "url": "https://www.ucm.es/literaturashispanicas/file/generación-27-item?ver",
+   "resumen": "Propuestas sobre el teatro de la Generación del 27 y las vanguardias. Congreso en Madrid.",
+   "lengua": "es"
+  },
+  {
+   "areas": [
+    "Española",
+    "Teoría y crítica"
+   ],
+   "idiomas": "Español",
+   "referato": "No especificado",
+   "indexacion": "No especificado",
+   "requisitos": "Ver convocatoria.",
+   "cierreNota": "propuestas",
+   "publicacion": "27 y 28 de mayo de 2027",
+   "envio": "Ver convocatoria",
+   "fuente": "buscador",
+   "alta": "2026-12-10",
+   "region": "España y Europa",
+   "pais": "España",
+   "id": "cong-ortega-27",
+   "tipo": "congreso",
+   "revista": "Ortega en el 27",
+   "institucion": "UCM · Fundación Ortega-Marañón",
+   "titulo": "27 y 28 de mayo de 2027",
+   "desc": "Ortega en el 27.",
+   "cierre": "2027-02-26",
+   "url": "https://www.ucm.es/literaturashispanicas/file/convocatoria-comunicaciones-ortega-en-el-27?ver",
+   "resumen": "Propuestas de comunicación sobre Ortega y Gasset y la Generación del 27. Congreso en Madrid.",
+   "lengua": "es"
+  },
+  {
+   "areas": [
+    "Teoría y crítica"
+   ],
+   "idiomas": "Español",
+   "referato": "No especificado",
+   "indexacion": "No especificado",
+   "requisitos": "Ver convocatoria.",
+   "cierreNota": "propuestas",
+   "publicacion": "5 al 7 de julio de 2027",
+   "envio": "Ver convocatoria",
+   "fuente": "buscador",
+   "alta": "2026-12-10",
+   "region": "España y Europa",
+   "pais": "España",
+   "id": "cong-generos-ucm",
+   "tipo": "congreso",
+   "revista": "Actualidad de la teoría de los géneros literarios",
+   "institucion": "Universidad Complutense de Madrid",
+   "titulo": "5 al 7 de julio de 2027",
+   "desc": "Actualidad de la teoría de los géneros literarios.",
+   "cierre": "2026-12-15",
+   "url": "https://www.ucm.es/trficcion/noticias/82308",
+   "resumen": "Propuestas sobre teoría de los géneros literarios. Congreso en Madrid del 5 al 7 de julio de 2027.",
+   "lengua": "es"
+  },
+  {
+   "areas": [
+    "Española",
+    "Poesía"
+   ],
+   "idiomas": "Español",
+   "referato": "No especificado",
+   "indexacion": "No especificado",
+   "requisitos": "Ver convocatoria.",
+   "cierreNota": "propuestas",
+   "publicacion": "10 al 12 de noviembre de 2027",
+   "envio": "Ver convocatoria",
+   "fuente": "buscador",
+   "alta": "2026-12-10",
+   "region": "España y Europa",
+   "pais": "España",
+   "id": "cong-fray-luis",
+   "tipo": "congreso",
+   "revista": "V centenario de Fray Luis de León (1527-2027)",
+   "institucion": "Belmonte (Cuenca)",
+   "titulo": "10 al 12 de noviembre de 2027",
+   "desc": "V centenario de Fray Luis de León (1527-2027).",
+   "cierre": "2026-12-18",
+   "url": "https://www.ucm.es/literaturashispanicas/file/v-centenario-fray-luis-de-leoin-1527-2027-call-for-papers?ver",
+   "resumen": "Propuestas sobre la obra y la recepción de Fray Luis de León. Congreso en Belmonte, noviembre de 2027.",
+   "lengua": "es"
+  },
+  {
+   "id": "jornadas-unpsjb-ix",
+   "tipo": "congreso",
+   "region": "Argentina",
+   "pais": "Argentina (Chubut)",
+   "lengua": "es",
+   "revista": "IX Jornadas Nacionales de Investigación en Ciencias Sociales y Humanidades",
+   "institucion": "Facultad de Humanidades y Ciencias Sociales, UNPSJB",
+   "titulo": "28 de septiembre al 1 de octubre de 2027",
+   "desc": "Jornadas multidisciplinarias de humanidades con mesas temáticas abiertas a los estudios literarios.",
+   "areas": [
+    "Argentina",
+    "Teoría y crítica"
+   ],
+   "idiomas": "Español",
+   "referato": "No especificado",
+   "indexacion": "No especificado",
+   "requisitos": "Propuestas de mesa temática hasta el 9/4/2027; resúmenes hasta el 28/5/2027.",
+   "cierre": "2027-05-28",
+   "cierreNota": "resúmenes (mesas: 9/4/2027)",
+   "publicacion": "28 de septiembre al 1 de octubre de 2027",
+   "envio": "Ver convocatoria",
+   "url": "https://www.fhcs.unp.edu.ar/convocatoria-ix-jornadas-nacionales-de-investigacion-en-ciencias-sociales-y-humanidades-fhcs-unpsjb/",
+   "fuente": "pagina",
+   "alta": "2026-12-10",
+   "resumen": "Propuestas de mesa temática hasta el 9 de abril y resúmenes hasta el 28 de mayo de 2027. Jornadas multidisciplinarias en la Patagonia."
   }
  ]
 }
