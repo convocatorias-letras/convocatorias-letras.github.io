@@ -45,7 +45,7 @@ function hero() {
   const cells = [...document.querySelectorAll('#cd b')];
   const tick = () => {
     let s = Math.floor((target - Date.now()) / 1000);
-    if (s <= 0) { $('#cd').outerHTML = '<p class="clock-h" style="font-size:22px">Actualizando… volvé en un rato.</p>'; clearInterval(tick.h); return; }
+    if (s <= 0) { $('#cd').outerHTML = '<p style="margin:0;color:#fff">Actualizando… volvé en un rato.</p>'; clearInterval(tick.h); return; }
     const vals = [Math.floor(s/86400), Math.floor(s%86400/3600), Math.floor(s%3600/60), s%60];
     cells.forEach((c,k) => c.textContent = String(vals[k]).padStart(2,'0'));
   };
@@ -59,12 +59,12 @@ function timeline() {
   let h = '';
   for (let m = 1; m < 8; m++) { const d = new Date(today.getFullYear(), today.getMonth() + m, 1); h += `<div class="mo" style="left:${x(d)}%">${MES[d.getMonth()]}${d.getMonth() === 0 && !narrow ? ' ' + d.getFullYear() : ''}</div>`; }
   h += '<div class="now" style="left:0"><span>hoy</span></div><div class="tip" id="tip"></div>';
-  const placed = [], gap = 1600 / Math.max(tl.clientWidth, 300); // min distance in % between dots on one lane
+  const placed = [], gap = 1100 / Math.max(tl.clientWidth, 300); // min distance in % between dots on one lane
   vivos().filter(i => i.cierre && pd(i.cierre) < end).sort((a,b) => a.cierre < b.cierre ? -1 : 1).forEach((i, k) => {
     const px = x(pd(i.cierre));
     let lane = 0; while (placed.some(p => p.l === lane && Math.abs(p.x - px) < gap)) lane++;
     placed.push({x: px, l: lane});
-    const top = 30 + (lane % 5) * 19;
+    const top = 26 + (lane % 5) * 15;
     h += `<button class="dot${days(i.cierre) <= 30 ? ' soon' : ''}" style="left:${x(pd(i.cierre))}%;top:${top}px;--c:${col(i.tipo)};--i:${k}" data-id="${esc(i.id)}" aria-label="${esc(i.revista)}: cierra el ${esc(fmt(i.cierre))}"></button>`;
   });
   tl.innerHTML = h;
@@ -138,8 +138,8 @@ function card(i) {
     <dt>Idiomas</dt><dd>${esc(i.idiomas)}</dd><dt>Requisitos</dt><dd>${esc(i.requisitos)}</dd>
     <dt>${i.tipo === 'congreso' ? 'Fechas' : 'Publicación'}</dt><dd>${esc(i.publicacion)}</dd><dt>Envío</dt><dd>${esc(i.envio)}</dd>
   </dl></details>
-  <div class="acts"><a class="btn" href="${esc(i.url)}" target="_blank" rel="noopener">Ver convocatoria ↗</a>
-  ${i.cierre ? `<button class="ab" data-ics="${esc(i.id)}">+ Calendario</button><a class="ab" target="_blank" rel="noopener" href="${esc(gcal(i))}">Google Calendar</a>` : ''}
+  <div class="acts"><a class="btn" href="${esc(i.url)}" target="_blank" rel="noopener" title="Ver la convocatoria original">Abrir ↗</a>
+  ${i.cierre ? `<button class="ab" data-ics="${esc(i.id)}">+ Calendario</button><a class="ab" target="_blank" rel="noopener" href="${esc(gcal(i))}" title="Agregar a Google Calendar">Google</a>` : ''}
   <button class="ab" data-share="${esc(i.id)}">Compartir</button></div>
 </article>`;
 }
@@ -198,17 +198,18 @@ $('#grid').addEventListener('click', e => {
 
 /* ---------- newsletter + suggest ---------- */
 function extras() {
-  const box = $('#subbox');
-  if (cfg.buttondown) {
-    box.innerHTML = `<form action="https://buttondown.com/api/emails/embed-subscribe/${encodeURIComponent(cfg.buttondown)}" method="post" target="_blank">
-      <label class="vh" for="sus-mail">Tu email</label>
-      <input id="sus-mail" type="email" name="email" placeholder="tu@mail.com" required autocomplete="email">
-      <input type="hidden" name="embed" value="1">
-      <button class="btn" type="submit">Suscribirme</button>
-      <p class="fine">Te llega un correo para confirmar. Un envío por semana, los lunes.</p></form>`;
-  } else {
-    box.innerHTML = `<div class="ph"><strong>La suscripción por email abre en breve.</strong><p style="color:#5f5a66;margin:.4em 0 0">Mientras tanto, guardá esta página o seguila por <a style="color:#b3123f" href="feed.xml">RSS</a>.</p></div>`;
-  }
+  const feed = (cfg.sitio || (location.origin + location.pathname)).replace(/\/?$/, '/') + 'ediciones.xml';
+  const svc = cfg.emailServicio || 'https://blogtrottr.com/';
+  $('#subbox').innerHTML = `<ol>
+      <li>Copiá la dirección de las ediciones semanales.</li>
+      <li>En Blogtrottr pegala, escribí tu email y elegí cualquier frecuencia: hay un solo envío por semana.</li>
+      <li>Confirmá desde el correo que te llega. Listo: un mail por semana.</li></ol>
+    <div class="feedrow"><label class="vh" for="feedurl">Dirección de las ediciones</label><input id="feedurl" readonly value="${esc(feed)}"><button class="ab" id="copyfeed">Copiar</button></div>
+    <button class="btn" id="gosub">Copiar y abrir Blogtrottr ↗</button>
+    <p class="alt">Otras formas: <a href="https://feedly.com/i/subscription/feed/${encodeURIComponent(feed)}" target="_blank" rel="noopener">Feedly</a> · <a href="https://www.inoreader.com/?add_feed=${encodeURIComponent(feed)}" target="_blank" rel="noopener">Inoreader</a> · <a href="ediciones.xml">RSS</a>${cfg.repo ? ` · <a href="https://github.com/${esc(cfg.repo)}/releases" target="_blank" rel="noopener">avisos de GitHub</a> (Watch → Custom → Releases)` : ''}</p>`;
+  const copy = async () => { try { await navigator.clipboard.writeText(feed); toast('Dirección copiada'); } catch(e) { $('#feedurl').select(); toast('Seleccionada: copiala con Ctrl+C'); } };
+  $('#copyfeed').onclick = copy;
+  $('#gosub').onclick = async () => { await copy(); window.open(svc, '_blank', 'noopener'); };
   const sg = $('#suggest');
   if (cfg.sugerir) sg.href = cfg.sugerir; else sg.style.display = 'none';
 }

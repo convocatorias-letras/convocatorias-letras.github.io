@@ -1,14 +1,14 @@
 # Convocatorias de Letras
 
-Tablón semanal de convocatorias **académicas** abiertas en literatura y estudios literarios: dossiers de revistas, recepción permanente, reseñas, libros y capítulos, congresos, becas y premios académicos. No incluye concursos literarios de creación. Foco en Argentina y América Latina.
+Tablón semanal de convocatorias **académicas** abiertas en letras y estudios literarios: dossiers de revistas, recepción permanente, reseñas, libros y capítulos, congresos, becas y premios académicos. No incluye concursos literarios de creación. Foco en Argentina y América Latina.
 
-**Sitio:** https://tschonfeld.github.io/convocatorias-letras/
+**Sitio:** https://convocatorias-letras.github.io/
 
 ## Cómo funciona
 
 - `data/convocatorias.json`: la lista. Es la única fuente de datos de la página.
-- `data/config.json`: URL del sitio, del Substack (para el formulario de suscripción) y del formulario de sugerencias.
-- `scripts/build.py`: genera `feed.xml` (RSS) y el borrador del newsletter en `newsletter/` (Markdown para pegar en Buttondown).
+- `data/config.json`: URL del sitio, repo, servicio RSS→email y formulario de sugerencias.
+- `scripts/build.py`: genera `feed.xml` (una entrada por convocatoria), `ediciones.xml` (una entrada por edición semanal) y la edición en `newsletter/`.
 - `scripts/validate.py`: comprueba el JSON. Corre en GitHub Actions en cada cambio de `data/`.
 - Cada lunes una tarea programada de Claude revisa las convocatorias, actualiza el JSON, corre `build.py` y hace push. GitHub Pages publica solo.
 
@@ -21,3 +21,10 @@ Tablón semanal de convocatorias **académicas** abiertas en literatura y estudi
 ## Sugerir una convocatoria
 
 Abrí un issue con la plantilla «Sugerir una convocatoria».
+
+## Suscripción por email
+
+No hay servicio de newsletter con cuenta propia. Todo sale de los archivos del repo:
+
+- **Email vía RSS:** `ediciones.xml` publica una entrada por semana con la edición completa. Quien quiera recibirla por correo la carga en [Blogtrottr](https://blogtrottr.com/) (gratis, sin cuenta) u otro servicio RSS→email. La página guía el paso a paso.
+- **Avisos de GitHub:** `.github/workflows/edicion.yml` publica cada edición como Release. Quien siga el repo con *Watch → Custom → Releases* recibe el email de GitHub.

@@ -1,9 +1,14 @@
 #!/usr/bin/env python3
-"""Genera feed.xml (RSS) y el borrador semanal del newsletter a partir de data/convocatorias.json.
+"""Genera los feeds y la edición semanal a partir de data/convocatorias.json.
 
 Uso: python3 scripts/build.py
-El .md se pega tal cual en Buttondown (acepta Markdown).
-Salidas: feed.xml, newsletter/AAAA-MM-DD.md, newsletter/AAAA-MM-DD.html, newsletter/ultimo.html
+Salidas:
+  feed.xml          RSS con una entrada por convocatoria
+  ediciones.xml     RSS con una entrada por edición semanal (es el que usan los
+                    suscriptores por email vía Blogtrottr u otro servicio RSS→email)
+  newsletter/AAAA-MM-DD.md|.html, newsletter/ultimo.html
+El workflow .github/workflows/edicion.yml publica además cada edición como
+Release de GitHub, que avisa por email a quien siga el repo (Watch → Releases).
 """
 import json, html, datetime as dt
 from pathlib import Path
@@ -35,12 +40,12 @@ for i in sorted(vivos, key=lambda i: (i.get("alta", ""), i["id"]), reverse=True)
     items.append(f"""<item><title>{e(i['revista'])}: {e(i['titulo'])}</title><link>{e(link(i))}</link><guid isPermaLink="false">{e(i['id'])}</guid><pubDate>{format_datetime(pub)}</pubDate><category>{e(TIPOS.get(i['tipo'], i['tipo']))}</category><description>{e(cierre + i.get('resumen', '') + ' ' + i.get('desc', ''))}</description></item>""")
 now = format_datetime(dt.datetime.combine(hoy, dt.time(12), dt.timezone.utc))
 (ROOT / "feed.xml").write_text(f"""<?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0"><channel><title>Convocatorias de Letras</title><link>{SITE}</link><description>Convocatorias abiertas en literatura y estudios literarios. Se actualiza cada lunes.</description><language>es</language><lastBuildDate>{now}</lastBuildDate>
+<rss version="2.0"><channel><title>Convocatorias de Letras</title><link>{SITE}</link><description>Convocatorias académicas abiertas en letras y estudios literarios. Se actualiza cada lunes.</description><language>es</language><lastBuildDate>{now}</lastBuildDate>
 {chr(10).join(items)}
 </channel></rss>
 """, encoding="utf-8")
 
-# ---------- Newsletter draft (Markdown + HTML to paste into Substack) ----------
+# ---------- Weekly edition (Markdown + HTML) ----------
 def linea_md(i):
     c = f"**cierra el {larga(i['cierre'])}**" if i.get("cierre") else i.get("cierreNota") or "sin fecha de cierre"
     conf = " _(a confirmar)_" if i.get("fuente") == "buscador" else ""
@@ -71,4 +76,18 @@ out = ROOT / "newsletter"; out.mkdir(exist_ok=True)
 (out / f"{data['actualizado']}.md").write_text("\n".join(md) + "\n", encoding="utf-8")
 (out / f"{data['actualizado']}.html").write_text("\n".join(ht) + "\n", encoding="utf-8")
 (out / "ultimo.html").write_text("\n".join(ht) + "\n", encoding="utf-8")
+
+# ---------- ediciones.xml: one item per weekly edition (for RSS-to-email) ----------
+eds = []
+for f in sorted(out.glob("????-??-??.html"), reverse=True)[:26]:
+    fecha = f.stem
+    cuerpo = f.read_text(encoding="utf-8")
+    pub = format_datetime(dt.datetime.combine(d(fecha), dt.time(12), dt.timezone.utc))
+    url = SITE + "newsletter/" + f.name
+    eds.append(f"""<item><title>Convocatorias de Letras · semana del {e(larga(fecha))}</title><link>{e(url)}</link><guid isPermaLink="true">{e(url)}</guid><pubDate>{pub}</pubDate><description>{e(cuerpo)}</description></item>""")
+(ROOT / "ediciones.xml").write_text(f"""<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"><channel><title>Convocatorias de Letras · edición semanal</title><link>{SITE}</link><description>Una edición por semana con las convocatorias académicas nuevas y las que cierran pronto, en letras y estudios literarios.</description><language>es</language><lastBuildDate>{now}</lastBuildDate>
+{chr(10).join(eds)}
+</channel></rss>
+""", encoding="utf-8")
 print(f"{len(vivos)} abiertas · {len(nuevas)} nuevas · {len(pronto)} cierran en 30 días")

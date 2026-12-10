@@ -1,5 +1,6 @@
 {
-  "sitio": "https://tschonfeld.github.io/convocatorias-letras/",
-  "buttondown": "convocatoriasletras",
-  "sugerir": "https://github.com/tschonfeld/convocatorias-letras/issues/new?template=convocatoria.yml"
+  "sitio": "https://convocatorias-letras.github.io/",
+  "repo": "convocatorias-letras/convocatorias-letras.github.io",
+  "emailServicio": "https://blogtrottr.com/",
+  "sugerir": "https://github.com/convocatorias-letras/convocatorias-letras.github.io/issues/new?template=convocatoria.yml"
 }
