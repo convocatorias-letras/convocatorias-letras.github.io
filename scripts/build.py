@@ -7,8 +7,6 @@ Salidas:
   ediciones.xml     RSS con una entrada por edición semanal (es el que usan los
                     suscriptores por email vía Blogtrottr u otro servicio RSS→email)
   newsletter/AAAA-MM-DD.md|.html, newsletter/ultimo.html
-El workflow .github/workflows/edicion.yml publica además cada edición como
-Release de GitHub, que avisa por email a quien siga el repo (Watch → Releases).
 """
 import json, html, datetime as dt
 from pathlib import Path

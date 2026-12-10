@@ -206,7 +206,7 @@ function extras() {
       <li>Confirmá desde el correo que te llega. Listo: un mail por semana.</li></ol>
     <div class="feedrow"><label class="vh" for="feedurl">Dirección de las ediciones</label><input id="feedurl" readonly value="${esc(feed)}"><button class="ab" id="copyfeed">Copiar</button></div>
     <button class="btn" id="gosub">Copiar y abrir Blogtrottr ↗</button>
-    <p class="alt">Otras formas: <a href="https://feedly.com/i/subscription/feed/${encodeURIComponent(feed)}" target="_blank" rel="noopener">Feedly</a> · <a href="https://www.inoreader.com/?add_feed=${encodeURIComponent(feed)}" target="_blank" rel="noopener">Inoreader</a> · <a href="ediciones.xml">RSS</a>${cfg.repo ? ` · <a href="https://github.com/${esc(cfg.repo)}/releases" target="_blank" rel="noopener">avisos de GitHub</a> (Watch → Custom → Releases)` : ''}</p>`;
+    <p class="alt">Otras formas: <a href="https://feedly.com/i/subscription/feed/${encodeURIComponent(feed)}" target="_blank" rel="noopener">Feedly</a> · <a href="https://www.inoreader.com/?add_feed=${encodeURIComponent(feed)}" target="_blank" rel="noopener">Inoreader</a> · <a href="ediciones.xml">RSS</a></p>`;
   const copy = async () => { try { await navigator.clipboard.writeText(feed); toast('Dirección copiada'); } catch(e) { $('#feedurl').select(); toast('Seleccionada: copiala con Ctrl+C'); } };
   $('#copyfeed').onclick = copy;
   $('#gosub').onclick = async () => { await copy(); window.open(svc, '_blank', 'noopener'); };

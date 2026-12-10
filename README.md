@@ -24,7 +24,6 @@ Abrí un issue con la plantilla «Sugerir una convocatoria».
 
 ## Suscripción por email
 
-No hay servicio de newsletter con cuenta propia. Todo sale de los archivos del repo:
+No hay servicio de newsletter con cuenta propia: la suscripción es por RSS→email.
 
 - **Email vía RSS:** `ediciones.xml` publica una entrada por semana con la edición completa. Quien quiera recibirla por correo la carga en [Blogtrottr](https://blogtrottr.com/) (gratis, sin cuenta) u otro servicio RSS→email. La página guía el paso a paso.
-- **Avisos de GitHub:** `.github/workflows/edicion.yml` publica cada edición como Release. Quien siga el repo con *Watch → Custom → Releases* recibe el email de GitHub.
