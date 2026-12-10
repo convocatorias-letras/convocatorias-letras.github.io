@@ -68,11 +68,48 @@ Privadas con revistas de letras: USAL, UCA, UB y UCU (Saga y Crisis).
 
 ## 6. Concursos y selecciones docentes (búsqueda de los martes)
 
-- **Qué buscar:** llamados, concursos ordinarios e interinos, selección de antecedentes, cobertura de cátedras u horas cátedra, adscripciones y ayudantías en Lengua y Literatura y áreas afines, en educación superior (institutos de formación docente, profesorados y universidades).
-- **CABA:** buenosaires.gob.ar, Educación Superior («llamados activos» o cobertura de cátedras). Institutos: Joaquín V. González, Lenguas Vivas, Mariano Acosta, ENS n.º 1 a 10 y otros.
-- **Provincia de Buenos Aires:** abc.gob.ar, Dirección de Educación Superior (convocatorias de los ISFD y «propuestas pedagógicas»), más las páginas de cada ISFD.
-- **Universidades** con secciones de concursos o novedades legibles: letras.filo.uba.ar/novedades (adscripciones, selecciones), filo.unt.edu.ar/novedades, fhu.unse.edu.ar, untdf.edu.ar/convocatorias, unlu.edu.ar, ungs.edu.ar, unahur.edu.ar, unpaz.edu.ar, unaj.edu.ar/convocatorias-abiertas, unla.edu.ar y unipe.edu.ar.
-- **Datos que hay que registrar:** institución, jurisdicción, cargo o cátedra y horas, nivel, requisitos, cierre de la inscripción, cómo postularse y el enlace.
+Ámbito: CABA y Provincia de Buenos Aires. Área: Lengua y Literatura y afines (literatura, lengua, teoría literaria, talleres de lectura y escritura, alfabetización académica, didáctica de la lengua y la literatura, oralidad), con dictado en español. Se excluyen los niveles primario y secundario.
+
+**Qué cuenta como convocatoria:** llamados, concursos ordinarios e interinos, selección de antecedentes, cobertura de cátedras u horas cátedra, propuestas pedagógicas, suplencias, adscripciones, ayudantías y docencia de posgrado.
+
+### 6.1 Nivel superior no universitario (terciario)
+- **Institutos superiores:** institutos de formación docente (ISFD), institutos superiores de profesorado y otros institutos superiores con espacios de lengua o literatura, por ejemplo tecnicaturas o carreras artísticas.
+- **CABA:** buenosaires.gob.ar, Educación Superior («llamados activos» o cobertura de cátedras). Instituciones:
+  - ISP Joaquín V. González;
+  - ENS en Lenguas Vivas Sofía B. de Spangenberg;
+  - IES en Lenguas Vivas Juan R. Fernández;
+  - ENS n.º 1 a 11, incluida la Mariano Acosta;
+  - ISP Dr. Alberto Bracht y otros institutos de gestión estatal.
+- **Provincia de Buenos Aires:** abc.gob.ar, Dirección de Educación Superior (convocatorias y «propuestas pedagógicas» de los ISFD, por distrito). También las páginas y redes de cada ISFD, que publican ahí sus llamados.
+- **Registrar:** el tipo de designación (interina, suplente o provisional) y si se pide propuesta pedagógica o entrevista.
+
+### 6.2 Profesorados
+- **Profesorados terciarios:** profesorado en Lengua y Literatura y en Letras de los ISFD e institutos de CABA y PBA (ver 6.1).
+- **Profesorados universitarios:** profesorado en Letras de la UBA y de la UNLP, profesorados de UNAHUR, UNPAZ, UNIPE, UNSAM, UNQ, UNGS y UNTREF, entre otros.
+- **Espacios que entran:** las materias de la formación general (alfabetización académica, lectura y escritura) en cualquier profesorado, aunque no sea de Letras.
+
+### 6.3 Grado universitario
+- **Cargos:** concursos ordinarios y llamados interinos de profesor titular, asociado o adjunto, jefe de trabajos prácticos (JTP) y ayudante de primera o de segunda. También adscripciones y ayudantías estudiantiles.
+- **Dónde buscar:**
+  - las secretarías académicas y las secciones «Concursos docentes» de cada facultad o departamento;
+  - las novedades de las carreras de Letras;
+  - algunas universidades publican además los llamados en diarios o en su boletín oficial.
+- **Páginas legibles ya verificadas:** letras.filo.uba.ar/novedades (adscripciones, selecciones), unlu.edu.ar, ungs.edu.ar, unahur.edu.ar, unpaz.edu.ar, unaj.edu.ar/convocatorias-abiertas, unla.edu.ar y unipe.edu.ar.
+- **Páginas a probar:** filo.uba.ar (Secretaría Académica, concursos), fahce.unlp.edu.ar (concursos docentes), unsam.edu.ar (puede bloquear), unq.edu.ar, untref.edu.ar, unm.edu.ar, unaj.edu.ar, unlam.edu.ar, undav.edu.ar, uno.edu.ar, una.edu.ar, unsada.edu.ar, unnoba.edu.ar, uns.edu.ar, unicen.edu.ar y mdp.edu.ar.
+- **Registrar:** el cargo y la dedicación (simple, semiexclusiva o exclusiva), la asignatura, el carácter (ordinario o interino) y la fecha de inscripción. Si hay jurado y temario, anotarlos también.
+
+### 6.4 Posgrado universitario
+- **Qué buscar:** convocatorias a docentes para seminarios de maestrías y doctorados, llamados a propuestas de cursos o seminarios de posgrado, y convocatorias a dirección o codirección cuando sean abiertas.
+- **Dónde buscar:**
+  - las secretarías de posgrado (por ejemplo, filo.uba.ar/posgrado y la de FaHCE-UNLP);
+  - las maestrías en Literaturas Comparadas, Estudios Literarios, Traducción y Escritura;
+  - los doctorados en Letras.
+- **Registrar:** el programa, si es seminario o curso, la carga horaria, el período, la modalidad, los honorarios si están informados, la documentación pedida y el cierre.
+
+### 6.5 Datos y reglas
+- **Datos de cada llamado:** institución, jurisdicción, nivel (superior no universitario, profesorado, grado o posgrado), cargo o cátedra y horas, requisitos, cierre de la inscripción, cómo postularse y el enlace a la fuente.
+- **Vigencia:** solo entran llamados con la inscripción abierta o por abrir. Cada llamado se confirma en la página oficial.
+- **Sitios bloqueados:** se anotan y se pasa al siguiente sin intentar esquivar el bloqueo (ver la sección 3).
 
 ## 7. Reglas generales
 
