@@ -1,0 +1,33 @@
+name: Sugerir una convocatoria
+description: Contanos de un dossier, congreso, beca o premio de literatura que falte en la lista.
+title: "[Convocatoria] "
+labels: ["sugerencia"]
+body:
+  - type: input
+    id: nombre
+    attributes:
+      label: Revista, congreso, beca o premio
+    validations:
+      required: true
+  - type: dropdown
+    id: tipo
+    attributes:
+      label: Tipo
+      options: [Dossier de revista, Recepción permanente, Reseñas, Libro o capítulo, Congreso o jornada, Beca, Premio]
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Enlace a la convocatoria oficial
+    validations:
+      required: true
+  - type: input
+    id: cierre
+    attributes:
+      label: Fecha de cierre
+      placeholder: "AAAA-MM-DD o «permanente»"
+  - type: textarea
+    id: notas
+    attributes:
+      label: Algo más que convenga saber

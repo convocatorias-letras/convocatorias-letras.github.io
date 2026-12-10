@@ -1,0 +1,12 @@
+name: Validar datos
+on:
+  push:
+    paths: ["data/**"]
+  pull_request:
+    paths: ["data/**"]
+jobs:
+  validar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/validate.py

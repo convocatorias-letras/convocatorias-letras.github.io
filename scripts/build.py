@@ -1,0 +1,74 @@
+#!/usr/bin/env python3
+"""Genera feed.xml (RSS) y el borrador semanal del newsletter a partir de data/convocatorias.json.
+
+Uso: python3 scripts/build.py
+El .md se pega tal cual en Buttondown (acepta Markdown).
+Salidas: feed.xml, newsletter/AAAA-MM-DD.md, newsletter/AAAA-MM-DD.html, newsletter/ultimo.html
+"""
+import json, html, datetime as dt
+from pathlib import Path
+from email.utils import format_datetime
+
+ROOT = Path(__file__).resolve().parent.parent
+data = json.loads((ROOT / "data/convocatorias.json").read_text(encoding="utf-8"))
+cfg = json.loads((ROOT / "data/config.json").read_text(encoding="utf-8"))
+SITE = cfg["sitio"].rstrip("/") + "/"
+TIPOS = {"dossier": "Dossiers", "permanente": "Recepción permanente", "resenas": "Reseñas",
+         "volumen": "Libros y capítulos", "congreso": "Congresos y jornadas", "beca": "Becas", "premio": "Premios académicos"}
+MESL = "enero febrero marzo abril mayo junio julio agosto septiembre octubre noviembre diciembre".split()
+
+hoy = dt.date.fromisoformat(data["actualizado"])
+def d(s): return dt.date.fromisoformat(s)
+def larga(s): x = d(s); return f"{x.day} de {MESL[x.month-1]} de {x.year}"
+vivos = [i for i in data["items"] if not i.get("cierre") or d(i["cierre"]) >= hoy]
+key = lambda i: (i.get("cierre") or "9999", i["revista"])
+nuevas = sorted([i for i in vivos if i.get("alta") == data["actualizado"]], key=key)
+pronto = sorted([i for i in vivos if i.get("cierre") and (d(i["cierre"]) - hoy).days <= 30], key=key)
+link = lambda i: SITE + "#c-" + i["id"]
+e = html.escape
+
+# ---------- RSS: one item per call, newest first ----------
+items = []
+for i in sorted(vivos, key=lambda i: (i.get("alta", ""), i["id"]), reverse=True)[:60]:
+    pub = dt.datetime.combine(d(i.get("alta", data["actualizado"])), dt.time(12), dt.timezone.utc)
+    cierre = f"Cierre: {larga(i['cierre'])}. " if i.get("cierre") else "Sin fecha de cierre. "
+    items.append(f"""<item><title>{e(i['revista'])}: {e(i['titulo'])}</title><link>{e(link(i))}</link><guid isPermaLink="false">{e(i['id'])}</guid><pubDate>{format_datetime(pub)}</pubDate><category>{e(TIPOS.get(i['tipo'], i['tipo']))}</category><description>{e(cierre + i.get('resumen', '') + ' ' + i.get('desc', ''))}</description></item>""")
+now = format_datetime(dt.datetime.combine(hoy, dt.time(12), dt.timezone.utc))
+(ROOT / "feed.xml").write_text(f"""<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"><channel><title>Convocatorias de Letras</title><link>{SITE}</link><description>Convocatorias abiertas en literatura y estudios literarios. Se actualiza cada lunes.</description><language>es</language><lastBuildDate>{now}</lastBuildDate>
+{chr(10).join(items)}
+</channel></rss>
+""", encoding="utf-8")
+
+# ---------- Newsletter draft (Markdown + HTML to paste into Substack) ----------
+def linea_md(i):
+    c = f"**cierra el {larga(i['cierre'])}**" if i.get("cierre") else i.get("cierreNota") or "sin fecha de cierre"
+    conf = " _(a confirmar)_" if i.get("fuente") == "buscador" else ""
+    return f"- **{i['revista']}** — {i['titulo']}. {c}.{conf} {i.get('resumen', '')} [Ver]({link(i)})"
+def linea_html(i):
+    c = f"<b>cierra el {larga(i['cierre'])}</b>" if i.get("cierre") else e(i.get("cierreNota") or "sin fecha de cierre")
+    conf = " <i>(a confirmar)</i>" if i.get("fuente") == "buscador" else ""
+    return f"<li><b>{e(i['revista'])}</b>: {e(i['titulo'])}. {c}.{conf} {e(i.get('resumen', ''))} <a href=\"{e(link(i))}\">Ver</a></li>"
+
+titulo = f"Convocatorias de Letras · semana del {larga(data['actualizado'])}"
+intro = (f"Esta semana hay {len(vivos)} convocatorias abiertas: {len(nuevas)} nuevas y {len(pronto)} que cierran en los próximos 30 días. "
+         f"La lista completa, con filtros y calendario, está en {SITE}")
+md = [f"# {titulo}", "", intro, ""]
+ht = [f"<h1>{e(titulo)}</h1>", f"<p>{e(intro).replace(e(SITE), f'<a href=\"{SITE}\">{SITE}</a>')}</p>"]
+if pronto:
+    md += ["## Cierran pronto", ""] + [linea_md(i) for i in pronto] + [""]
+    ht += ["<h2>Cierran pronto</h2><ul>"] + [linea_html(i) for i in pronto] + ["</ul>"]
+if nuevas:
+    md += ["## Nuevas esta semana", ""]; ht += ["<h2>Nuevas esta semana</h2>"]
+    for t, nombre in TIPOS.items():
+        g = [i for i in nuevas if i["tipo"] == t]
+        if g:
+            md += [f"### {nombre}", ""] + [linea_md(i) for i in g] + [""]
+            ht += [f"<h3>{e(nombre)}</h3><ul>"] + [linea_html(i) for i in g] + ["</ul>"]
+md += ["---", f"Próxima actualización: {larga(data['proxima'])}. Fechas según cada convocatoria: confirmá siempre en la fuente."]
+ht += ["<hr>", f"<p>Próxima actualización: {larga(data['proxima'])}. Fechas según cada convocatoria: confirmá siempre en la fuente.</p>"]
+out = ROOT / "newsletter"; out.mkdir(exist_ok=True)
+(out / f"{data['actualizado']}.md").write_text("\n".join(md) + "\n", encoding="utf-8")
+(out / f"{data['actualizado']}.html").write_text("\n".join(ht) + "\n", encoding="utf-8")
+(out / "ultimo.html").write_text("\n".join(ht) + "\n", encoding="utf-8")
+print(f"{len(vivos)} abiertas · {len(nuevas)} nuevas · {len(pronto)} cierran en 30 días")

@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Convocatorias de Letras</title>
+<meta name="description" content="Tablón semanal de convocatorias académicas abiertas en literatura y estudios literarios: dossiers de revistas, recepción permanente, reseñas, libros, congresos, becas y premios académicos, con foco en Argentina y América Latina. Se actualiza todos los lunes.">
+<meta property="og:title" content="Convocatorias de Letras">
+<meta property="og:description" content="Dossiers, congresos, becas y premios de literatura abiertos ahora. Actualizado cada lunes.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#14101a">
+<link rel="alternate" type="application/rss+xml" title="Convocatorias de Letras" href="feed.xml">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23b3123f'/%3E%3Ccircle cx='9' cy='16' r='3' fill='%23ffd35a'/%3E%3Ccircle cx='17' cy='12' r='3' fill='%23fff'/%3E%3Ccircle cx='24' cy='19' r='3' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500;6..72,700;6..72,800&family=Public+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<a class="skip" href="#lista">Ir a las convocatorias</a>
+
+<header class="hero">
+  <div class="glow g1"></div><div class="glow g2"></div><div class="glow g3"></div>
+  <nav class="top wrap">
+    <a class="brand" href="./"><span class="mark" aria-hidden="true"><i></i><i></i><i></i></span>Convocatorias de Letras</a>
+    <div class="navlinks"><a href="#lista">Convocatorias</a><a href="#suscribite">Newsletter</a><a href="#sugerir">Sugerir</a><a href="#acerca">Acerca</a></div>
+  </nav>
+  <div class="wrap herogrid">
+    <div>
+      <h1>Todo lo que está abierto para <em>publicar, presentar y postular</em> en literatura</h1>
+      <p class="lede">Convocatorias académicas: dossiers de revistas, recepción permanente, reseñas, libros y capítulos, congresos, becas y premios académicos. Con foco en universidades de Argentina y América Latina, y lo mejor de España, Brasil y el mundo anglófono.</p>
+      <div class="stats" id="stats"></div>
+    </div>
+    <aside class="clock" aria-live="polite">
+      <p class="clock-h">Próxima actualización</p>
+      <div class="cd" id="cd"><span><b>–</b>días</span><span><b>–</b>horas</span><span><b>–</b>min</span><span><b>–</b>seg</span></div>
+      <p class="clock-f" id="upd">Se actualiza todos los lunes a las 9 (hora de Argentina).</p>
+      <a class="btn btn-hl" href="#suscribite">Recibir el aviso por email</a>
+    </aside>
+  </div>
+  <section class="wrap tlwrap" aria-label="Calendario de cierres">
+    <div class="tlhead"><h2>Calendario de cierres</h2><p>Cada punto es una convocatoria: pasá el cursor para ver sus condiciones y tocalo para ir a ella.</p></div>
+    <div class="tl" id="tl"></div>
+    <div class="legend" id="legend"></div>
+  </section>
+</header>
+
+<section class="soonsec wrap" aria-labelledby="soon-h">
+  <div class="sechead"><h2 id="soon-h">Cierran en los próximos 30 días</h2><div class="arrows"><button class="arr" data-dir="-1" aria-label="Anterior">‹</button><button class="arr" data-dir="1" aria-label="Siguiente">›</button></div></div>
+  <div class="rail" id="rail"></div>
+</section>
+
+<div class="bar" id="bar"><div class="wrap barin">
+  <div class="chips" id="tipos" role="group" aria-label="Tipo de convocatoria"></div>
+  <div class="row">
+    <input id="q" type="search" placeholder="Buscar: revista, tema, universidad, país…" aria-label="Buscar">
+    <select id="reg" aria-label="Región"></select>
+    <select id="area" aria-label="Área"></select>
+    <select id="orden" aria-label="Orden"><option value="cierre">Cierre más próximo</option><option value="nuevas">Más recientes</option><option value="az">A–Z</option></select>
+    <button class="tog" id="saved" aria-pressed="false">★ Guardadas <span id="savedn"></span></button>
+  </div>
+</div></div>
+
+<main class="wrap" id="lista">
+  <p class="count" id="count"></p>
+  <div class="grid" id="grid"></div>
+</main>
+
+<section class="band sub" id="suscribite">
+  <div class="wrap subgrid">
+    <div>
+      <h2>Recibí el resumen cada lunes</h2>
+      <p>Un email por semana con las convocatorias nuevas, las que cierran pronto y las que se agregaron a la lista. Sin spam; te das de baja cuando quieras.</p>
+      <p class="small">También podés seguirlo por <a href="feed.xml">RSS</a>.</p>
+    </div>
+    <div id="subbox" class="subbox"></div>
+  </div>
+</section>
+
+<section class="band wrap two" id="sugerir">
+  <div>
+    <h2>¿Falta una convocatoria?</h2>
+    <p>Si organizás un dossier, un congreso o un premio, o viste uno que no está acá, mandalo. Se revisa y se suma en la actualización del lunes.</p>
+    <a class="btn" id="suggest" href="#" target="_blank" rel="noopener">Sugerir una convocatoria</a>
+  </div>
+  <div id="acerca">
+    <h2>Cómo se arma</h2>
+    <p>Cada lunes se recorren los sitios de revistas universitarias (OJS), portales como CAICYT, Latindex, SciELO, Redalyc, Hispanismo del Instituto Cervantes, AEDEAN y el agregador de la Universidad de Pensilvania, y se dan de baja las convocatorias vencidas.</p>
+    <p>Las marcadas <span class="pill chk">a confirmar</span> se vieron en un agregador pero todavía no en la página oficial. Revisá siempre la fuente antes de enviar.</p>
+  </div>
+</section>
+
+<footer class="foot"><div class="wrap">
+  <p id="foot"></p>
+  <p>Hecho con datos públicos. Las fechas y requisitos son los publicados por cada convocatoria.</p>
+</div></footer>
+
+<div class="toast" id="toast" role="status"></div>
+<script src="assets/app.js" defer></script>
+</body>
+</html>
