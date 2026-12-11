@@ -160,6 +160,7 @@ function render() {
   $('#grid').innerHTML = v.length ? v.map(card).join('') : `<div class="none">${st.saved ? 'Todavía no guardaste convocatorias. Tocá ☆ en una tarjeta.' : 'No hay convocatorias con estos filtros.'}<br><br><button class="ab" id="clear">Limpiar filtros</button></div>`;
   const c = $('#clear'); if (c) c.onclick = () => { st = {...st, tipo:'todos', q:'', reg:'', area:'', leng:'', saved:false}; sync(); render(); };
 }
+window.clJump = id => jump(id);
 function jump(id) {
   let el = document.getElementById('c-' + id);
   if (!el) { st = {...st, tipo:'todos', q:'', reg:'', area:'', leng:'', saved:false}; sync(); render(); el = document.getElementById('c-' + id); }

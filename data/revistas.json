@@ -1,0 +1,926 @@
+{
+ "nota": "Catálogo de revistas académicas de estudios literarios verificado en sus páginas oficiales. Lo usa el asistente Folio.",
+ "verificado": "2026-12-11",
+ "revistas": [
+  {
+   "id": "filologia",
+   "nombre": "Filología",
+   "institucion": "Instituto de Filología y Literaturas Hispánicas «Dr. Amado Alonso», FFyL, UBA",
+   "pais": "Argentina",
+   "region": "Argentina",
+   "areas": [
+    "Española",
+    "Latinoamericana",
+    "Teoría y crítica",
+    "Comparada y poscolonial"
+   ],
+   "temas": [
+    "estudios literarios y filológicos",
+    "teoría y crítica literaria",
+    "literatura española e hispanoamericana",
+    "literaturas extranjeras",
+    "estudios comparados",
+    "crítica textual",
+    "lingüística",
+    "historia de la lengua"
+   ],
+   "lenguas": "No especificado",
+   "recepcion": "permanente",
+   "lengua": "es",
+   "url": "https://revistascientificas.filo.uba.ar/index.php/filologia",
+   "envios": "https://revistascientificas.filo.uba.ar/index.php/filologia/about/submissions"
+  },
+  {
+   "id": "zama",
+   "nombre": "Zama",
+   "institucion": "Instituto de Literatura Hispanoamericana, FFyL, UBA",
+   "pais": "Argentina",
+   "region": "Argentina",
+   "areas": [
+    "Latinoamericana"
+   ],
+   "temas": [
+    "literatura latinoamericana",
+    "crítica literaria",
+    "poéticas",
+    "traducciones",
+    "entrevistas a escritores",
+    "reseñas"
+   ],
+   "lenguas": "No especificado",
+   "recepcion": "No especificado",
+   "lengua": "es",
+   "url": "https://revistascientificas.filo.uba.ar/index.php/zama",
+   "envios": "https://revistascientificas.filo.uba.ar/index.php/zama/about/submissions"
+  },
+  {
+   "id": "telondefondo",
+   "nombre": "telondefondo. Revista de Teoría y Crítica Teatral",
+   "institucion": "Instituto de Historia del Arte Argentino y Latinoamericano «Luis Ordaz», FFyL, UBA",
+   "pais": "Argentina",
+   "region": "Argentina",
+   "areas": [
+    "Teatro"
+   ],
+   "temas": [
+    "teatro",
+    "teoría teatral",
+    "crítica teatral",
+    "artes escénicas",
+    "escena argentina",
+    "dramaturgia",
+    "reseñas",
+    "traducciones"
+   ],
+   "lenguas": "Español; otras lenguas a criterio del Consejo Editorial",
+   "recepcion": "permanente",
+   "lengua": "es",
+   "url": "https://revistascientificas.filo.uba.ar/index.php/telondefondo",
+   "envios": "https://revistascientificas.filo.uba.ar/index.php/telondefondo/about/submissions"
+  },
+  {
+   "id": "matadero",
+   "nombre": "El Matadero. Revista Crítica de Literatura Argentina",
+   "institucion": "Instituto de Literatura Argentina «Ricardo Rojas», FFyL, UBA",
+   "pais": "Argentina",
+   "region": "Argentina",
+   "areas": [
+    "Argentina"
+   ],
+   "temas": [
+    "literatura argentina",
+    "cultura argentina",
+    "crítica literaria",
+    "siglo XIX",
+    "dossiers",
+    "reseñas"
+   ],
+   "lenguas": "No especificado",
+   "recepcion": "permanente",
+   "lengua": "es",
+   "url": "https://revistascientificas.filo.uba.ar/index.php/matadero",
+   "envios": "https://revistascientificas.filo.uba.ar/index.php/matadero/about/submissions"
+  },
+  {
+   "id": "mora",
+   "nombre": "Mora",
+   "institucion": "Instituto de Investigaciones de Estudios de Género, FFyL, UBA",
+   "pais": "Argentina",
+   "region": "Argentina",
+   "areas": [
+    "Género y feminismos"
+   ],
+   "temas": [
+    "estudios de género",
+    "feminismos",
+    "historia de las mujeres",
+    "representaciones de género",
+    "sexualidades",
+    "interdisciplina"
+   ],
+   "lenguas": "No especificado",
+   "recepcion": "permanente",
+   "lengua": "es",
+   "url": "https://revistascientificas.filo.uba.ar/index.php/mora",
+   "envios": "https://revistascientificas.filo.uba.ar/index.php/mora/about/submissions"
+  },
+  {
+   "id": "afc",
+   "nombre": "Anales de Filología Clásica",
+   "institucion": "Instituto de Filología Clásica, FFyL, UBA",
+   "pais": "Argentina",
+   "region": "Argentina",
+   "areas": [
+    "Clásica"
+   ],
+   "temas": [
+    "filología clásica",
+    "literatura griega y latina",
+    "mundo grecolatino",
+    "retórica",
+    "filosofía antigua",
+    "recepción de la Antigüedad",
+    "medieval"
+   ],
+   "lenguas": "Español, inglés, francés, italiano, portugués y alemán",
+   "recepcion": "permanente",
+   "lengua": "es",
+   "url": "https://revistascientificas.filo.uba.ar/index.php/afc",
+   "envios": "https://revistascientificas.filo.uba.ar/index.php/afc/about/submissions"
+  },
+  {
+   "id": "orbis",
+   "nombre": "Orbis Tertius",
+   "institucion": "Centro de Estudios de Teoría y Crítica Literaria, IdIHCS (UNLP-CONICET)",
+   "pais": "Argentina",
+   "region": "Argentina",
+   "areas": [
+    "Teoría y crítica",
+    "Argentina",
+    "Latinoamericana"
+   ],
+   "temas": [
+    "teoría literaria",
+    "crítica literaria",
+    "literatura argentina",
+    "literatura latinoamericana",
+    "procesos culturales",
+    "reseñas"
+   ],
+   "lenguas": "Español y portugués",
+   "recepcion": "por convocatoria",
+   "lengua": "es",
+   "url": "https://www.orbistertius.unlp.edu.ar",
+   "envios": "https://www.orbistertius.unlp.edu.ar/about/submissions"
+  },
+  {
+   "id": "olivar",
+   "nombre": "Olivar. Revista de Literatura y Cultura Españolas",
+   "institucion": "Centro de Estudios de Teoría y Crítica Literaria, IdIHCS (UNLP-CONICET)",
+   "pais": "Argentina",
+   "region": "Argentina",
+   "areas": [
+    "Española"
+   ],
+   "temas": [
+    "literatura española",
+    "cultura española",
+    "Siglo de Oro",
+    "medieval",
+    "relaciones con América",
+    "traducciones",
+    "reseñas"
+   ],
+   "lenguas": "Español",
+   "recepcion": "por convocatoria",
+   "lengua": "es",
+   "url": "https://www.olivar.fahce.unlp.edu.ar",
+   "envios": "https://www.olivar.fahce.unlp.edu.ar/about/submissions"
+  },
+  {
+   "id": "anclajes",
+   "nombre": "Anclajes",
+   "institucion": "Instituto de Investigaciones Literarias y Discursivas, Universidad Nacional de La Pampa",
+   "pais": "Argentina",
+   "region": "Argentina",
+   "areas": [
+    "Latinoamericana",
+    "Teoría y crítica"
+   ],
+   "temas": [
+    "estudios literarios",
+    "estudios discursivos",
+    "literatura hispanoamericana",
+    "cultura",
+    "crítica literaria",
+    "reseñas"
+   ],
+   "lenguas": "Español",
+   "recepcion": "permanente",
+   "lengua": "es",
+   "url": "https://cerac.unlpam.edu.ar/index.php/anclajes/es/about",
+   "envios": "https://cerac.unlpam.edu.ar/index.php/anclajes/es/about/submissions"
+  },
+  {
+   "id": "etl",
+   "nombre": "Estudios de Teoría Literaria",
+   "institucion": "CELEHIS, Facultad de Humanidades, Universidad Nacional de Mar del Plata",
+   "pais": "Argentina",
+   "region": "Argentina",
+   "areas": [
+    "Teoría y crítica",
+    "Argentina"
+   ],
+   "temas": [
+    "teoría literaria",
+    "crítica literaria",
+    "estudios culturales",
+    "estética",
+    "literatura argentina",
+    "interdisciplina"
+   ],
+   "lenguas": "Español, portugués o inglés",
+   "recepcion": "permanente",
+   "lengua": "es",
+   "url": "https://fh.mdp.edu.ar/revistas/index.php/etl",
+   "envios": "https://fh.mdp.edu.ar/revistas/index.php/etl/about/submissions"
+  },
+  {
+   "id": "celehis",
+   "nombre": "CELEHIS. Revista del Centro de Letras Hispanoamericanas",
+   "institucion": "CELEHIS, Facultad de Humanidades, Universidad Nacional de Mar del Plata",
+   "pais": "Argentina",
+   "region": "Argentina",
+   "areas": [
+    "Latinoamericana",
+    "Argentina",
+    "Española"
+   ],
+   "temas": [
+    "literatura latinoamericana",
+    "literatura argentina",
+    "literatura española",
+    "estudios culturales",
+    "crítica literaria"
+   ],
+   "lenguas": "Español, portugués e inglés",
+   "recepcion": "No especificado",
+   "lengua": "es",
+   "url": "https://fh.mdp.edu.ar/revistas/index.php/celehis",
+   "envios": "https://fh.mdp.edu.ar/revistas/index.php/celehis/about/submissions"
+  },
+  {
+   "id": "catalejos",
+   "nombre": "Catalejos. Revista sobre lectura, formación de lectores y literatura para niños",
+   "institucion": "Grupo de Investigaciones en Educación y Lenguaje, Universidad Nacional de Mar del Plata",
+   "pais": "Argentina",
+   "region": "Argentina",
+   "areas": [
+    "Infantil y juvenil"
+   ],
+   "temas": [
+    "literatura infantil",
+    "literatura juvenil",
+    "lectura",
+    "formación de lectores",
+    "didáctica de la literatura",
+    "formación docente"
+   ],
+   "lenguas": "No especificado",
+   "recepcion": "por convocatoria",
+   "lengua": "es",
+   "url": "https://fh.mdp.edu.ar/revistas/index.php/catalejos",
+   "envios": "https://fh.mdp.edu.ar/revistas/index.php/catalejos/about/submissions"
+  },
+  {
+   "id": "clt",
+   "nombre": "Cuadernos de Literatura",
+   "institucion": "Instituto de Letras «Alfredo Veiravé», Facultad de Humanidades, UNNE",
+   "pais": "Argentina",
+   "region": "Argentina",
+   "areas": [
+    "Teoría y crítica"
+   ],
+   "temas": [
+    "estudios literarios",
+    "estudios lingüísticos",
+    "literatura regional",
+    "ensayo",
+    "reseñas",
+    "interdisciplina"
+   ],
+   "lenguas": "Español, portugués e inglés",
+   "recepcion": "permanente",
+   "lengua": "es",
+   "url": "https://revistas.unne.edu.ar/index.php/clt",
+   "envios": "https://revistas.unne.edu.ar/index.php/clt/about/submissions"
+  },
+  {
+   "id": "rlm",
+   "nombre": "Revista de Literaturas Modernas",
+   "institucion": "Instituto de Literaturas Modernas, FFyL, Universidad Nacional de Cuyo",
+   "pais": "Argentina",
+   "region": "Argentina",
+   "areas": [
+    "Teoría y crítica",
+    "Comparada y poscolonial"
+   ],
+   "temas": [
+    "teoría de la literatura",
+    "literatura comparada",
+    "crítica literaria",
+    "literaturas extranjeras",
+    "literatura y otras disciplinas",
+    "siglo XXI"
+   ],
+   "lenguas": "Español e inglés",
+   "recepcion": "No especificado",
+   "lengua": "es",
+   "url": "https://revistas.uncu.edu.ar/ojs3/index.php/literaturasmodernas",
+   "envios": "https://revistas.uncu.edu.ar/ojs3/index.php/literaturasmodernas/about/submissions"
+  },
+  {
+   "id": "cilha",
+   "nombre": "Cuadernos del CILHA",
+   "institucion": "Centro Interdisciplinario de Literatura Hispanoamericana, FFyL, Universidad Nacional de Cuyo",
+   "pais": "Argentina",
+   "region": "Argentina",
+   "areas": [
+    "Latinoamericana"
+   ],
+   "temas": [
+    "literatura latinoamericana",
+    "cultura latinoamericana",
+    "cultura argentina",
+    "estudios culturales",
+    "ensayo"
+   ],
+   "lenguas": "Español",
+   "recepcion": "No especificado",
+   "lengua": "es",
+   "url": "https://revistas.uncu.edu.ar/ojs3/index.php/cilha",
+   "envios": "https://revistas.uncu.edu.ar/ojs3/index.php/cilha/about/submissions"
+  },
+  {
+   "id": "gramma",
+   "nombre": "Gramma",
+   "institucion": "Instituto de Investigaciones, Facultad de Filosofía, Historia, Letras y Estudios Orientales, Universidad del Salvador",
+   "pais": "Argentina",
+   "region": "Argentina",
+   "areas": [
+    "Teoría y crítica"
+   ],
+   "temas": [
+    "literatura",
+    "lingüística",
+    "estudios culturales",
+    "investigación literaria",
+    "reseñas"
+   ],
+   "lenguas": "Español",
+   "recepcion": "No especificado",
+   "lengua": "es",
+   "url": "https://p3.usal.edu.ar/index.php/gramma",
+   "envios": "https://p3.usal.edu.ar/index.php/gramma/about/submissions"
+  },
+  {
+   "id": "chuy",
+   "nombre": "Chuy. Revista de Estudios Literarios Latinoamericanos",
+   "institucion": "Universidad Nacional de Tres de Febrero",
+   "pais": "Argentina",
+   "region": "Argentina",
+   "areas": [
+    "Latinoamericana"
+   ],
+   "temas": [
+    "estudios literarios latinoamericanos",
+    "literatura latinoamericana",
+    "crítica literaria",
+    "dossiers",
+    "reseñas",
+    "entrevistas"
+   ],
+   "lenguas": "No especificado",
+   "recepcion": "permanente",
+   "lengua": "es",
+   "url": "https://revistas.untref.edu.ar/index.php/chuy",
+   "envios": "https://revistas.untref.edu.ar/index.php/chuy/about/submissions"
+  },
+  {
+   "id": "luthor",
+   "nombre": "Luthor",
+   "institucion": "Grupo Luthor",
+   "pais": "Argentina",
+   "region": "Argentina",
+   "areas": [
+    "Teoría y crítica"
+   ],
+   "temas": [
+    "teoría literaria",
+    "teoría cultural",
+    "estética",
+    "crítica literaria",
+    "metacrítica",
+    "ensayo"
+   ],
+   "lenguas": "Español, inglés y portugués",
+   "recepcion": "por convocatoria",
+   "lengua": "es",
+   "url": "https://www.revistaluthor.com.ar",
+   "envios": "https://www.revistaluthor.com.ar/ojs/index.php/luthor/llamado_a_articulos"
+  },
+  {
+   "id": "letras-uca",
+   "nombre": "Letras",
+   "institucion": "Departamento de Letras, Facultad de Filosofía y Letras, Universidad Católica Argentina",
+   "pais": "Argentina",
+   "region": "Argentina",
+   "areas": [
+    "Teoría y crítica",
+    "Comparada y poscolonial",
+    "Española"
+   ],
+   "temas": [
+    "filología",
+    "literatura comparada",
+    "teoría y crítica literaria",
+    "literaturas hispánicas",
+    "análisis del discurso"
+   ],
+   "lenguas": "Castellano; otras lenguas por excepción",
+   "recepcion": "No especificado",
+   "lengua": "es",
+   "url": "https://erevistas.uca.edu.ar/index.php/LET",
+   "envios": "https://erevistas.uca.edu.ar/index.php/LET/es/about/submissions"
+  },
+  {
+   "id": "lthc",
+   "nombre": "Literatura: teoría, historia, crítica",
+   "institucion": "Departamento de Literatura, Universidad Nacional de Colombia",
+   "pais": "Colombia",
+   "region": "América Latina",
+   "areas": [
+    "Teoría y crítica",
+    "Latinoamericana"
+   ],
+   "temas": [
+    "teoría literaria",
+    "historia literaria",
+    "crítica literaria",
+    "formación de lectores",
+    "traducción literaria",
+    "clásicos"
+   ],
+   "lenguas": "Español, inglés y portugués",
+   "recepcion": "No especificado",
+   "lengua": "es",
+   "url": "https://revistas.unal.edu.co/index.php/lthc/about",
+   "envios": "https://revistas.unal.edu.co/index.php/lthc/about/submissions"
+  },
+  {
+   "id": "litmex",
+   "nombre": "Literatura Mexicana",
+   "institucion": "Instituto de Investigaciones Filológicas, UNAM",
+   "pais": "México",
+   "region": "América Latina",
+   "areas": [
+    "Latinoamericana"
+   ],
+   "temas": [
+    "literatura mexicana",
+    "cultura literaria mexicana",
+    "géneros",
+    "recuperación de textos",
+    "redes intelectuales",
+    "lectores y recepción",
+    "reseñas"
+   ],
+   "lenguas": "Español, inglés o francés",
+   "recepcion": "No especificado",
+   "lengua": "es",
+   "url": "https://revistas-filologicas.unam.mx/literatura-mexicana/index.php/lm/about",
+   "envios": "https://revistas-filologicas.unam.mx/literatura-mexicana/index.php/lm/about/submissions"
+  },
+  {
+   "id": "humanistica",
+   "nombre": "Humanística. Revista de estudios críticos y literarios",
+   "institucion": "Tecnológico de Monterrey",
+   "pais": "México",
+   "region": "América Latina",
+   "areas": [
+    "Latinoamericana",
+    "Española",
+    "Teoría y crítica"
+   ],
+   "temas": [
+    "literatura hispánica",
+    "cultura hispánica",
+    "estudios críticos",
+    "circulación y recepción",
+    "poéticas",
+    "interdisciplina"
+   ],
+   "lenguas": "Español o inglés",
+   "recepcion": "No especificado",
+   "lengua": "es",
+   "url": "https://www.humanistica.mx/index.php/humanistica/sobre_la_revista",
+   "envios": "https://www.humanistica.mx/index.php/humanistica/about/submissions"
+  },
+  {
+   "id": "elbc",
+   "nombre": "Estudos de Literatura Brasileira Contemporânea",
+   "institucion": "Pós-Graduação em Literatura, Universidade de Brasília",
+   "pais": "Brasil",
+   "region": "Brasil y Portugal",
+   "areas": [
+    "Brasileña",
+    "Narrativa contemporánea"
+   ],
+   "temas": [
+    "literatura brasileña contemporánea",
+    "crítica literaria",
+    "teoría",
+    "narrativa",
+    "diálogos entre literaturas",
+    "artes"
+   ],
+   "lenguas": "No especificado",
+   "recepcion": "No especificado",
+   "lengua": "pt",
+   "url": "https://periodicos.unb.br/index.php/estudos",
+   "envios": "https://www.scielo.br/j/elbc/"
+  },
+  {
+   "id": "alhi",
+   "nombre": "Anales de Literatura Hispanoamericana",
+   "institucion": "Universidad Complutense de Madrid",
+   "pais": "España",
+   "region": "España y Europa",
+   "areas": [
+    "Latinoamericana"
+   ],
+   "temas": [
+    "literatura hispanoamericana",
+    "modernismo",
+    "crítica literaria",
+    "investigación literaria",
+    "reseñas"
+   ],
+   "lenguas": "Español",
+   "recepcion": "No especificado",
+   "lengua": "es",
+   "url": "https://revistas.ucm.es/index.php/ALHI",
+   "envios": "https://revistas.ucm.es/index.php/ALHI/es/about/submissions"
+  },
+  {
+   "id": "castilla",
+   "nombre": "Castilla. Estudios de Literatura",
+   "institucion": "Universidad de Valladolid",
+   "pais": "España",
+   "region": "España y Europa",
+   "areas": [
+    "Española",
+    "Teoría y crítica",
+    "Comparada y poscolonial"
+   ],
+   "temas": [
+    "literatura española",
+    "literatura hispanoamericana",
+    "teoría de la literatura",
+    "literatura comparada",
+    "reseñas"
+   ],
+   "lenguas": "Español o inglés",
+   "recepcion": "por convocatoria",
+   "lengua": "es",
+   "url": "https://revistas.uva.es/index.php/castilla",
+   "envios": "https://revistas.uva.es/index.php/castilla/es/about/submissions"
+  },
+  {
+   "id": "sigloxxi",
+   "nombre": "Siglo XXI. Literatura y Cultura Españolas",
+   "institucion": "Cátedra Miguel Delibes, Universidad de Valladolid",
+   "pais": "España",
+   "region": "España y Europa",
+   "areas": [
+    "Española",
+    "Narrativa contemporánea"
+   ],
+   "temas": [
+    "literatura española actual",
+    "literatura contemporánea",
+    "debate cultural",
+    "novela",
+    "poesía",
+    "reseñas"
+   ],
+   "lenguas": "Español o inglés",
+   "recepcion": "por convocatoria",
+   "lengua": "es",
+   "url": "https://revistas.uva.es/index.php/sigloxxi",
+   "envios": "https://revistas.uva.es/index.php/sigloxxi/es/about/submissions"
+  },
+  {
+   "id": "revlit",
+   "nombre": "Revista de Literatura",
+   "institucion": "Instituto de Lengua, Literatura y Antropología, CSIC",
+   "pais": "España",
+   "region": "España y Europa",
+   "areas": [
+    "Española",
+    "Teoría y crítica"
+   ],
+   "temas": [
+    "literatura española",
+    "historia literaria",
+    "teoría literaria",
+    "crítica literaria",
+    "erudición",
+    "documentación literaria"
+   ],
+   "lenguas": "Castellano; otras lenguas por excepción",
+   "recepcion": "No especificado",
+   "lengua": "es",
+   "url": "https://revistadeliteratura.revistas.csic.es",
+   "envios": "https://revistadeliteratura.revistas.csic.es/index.php/revistadeliteratura/about/submissions"
+  },
+  {
+   "id": "tropelias",
+   "nombre": "Tropelías. Revista de Teoría de la Literatura y Literatura Comparada",
+   "institucion": "Universidad de Zaragoza",
+   "pais": "España",
+   "region": "España y Europa",
+   "areas": [
+    "Teoría y crítica",
+    "Comparada y poscolonial"
+   ],
+   "temas": [
+    "teoría de la literatura",
+    "literatura comparada",
+    "crítica literaria",
+    "historia de la literatura",
+    "otros lenguajes artísticos",
+    "reseñas"
+   ],
+   "lenguas": "No especificado",
+   "recepcion": "por convocatoria",
+   "lengua": "es",
+   "url": "https://papiro.unizar.es/ojs/index.php/tropelias",
+   "envios": ""
+  },
+  {
+   "id": "1616",
+   "nombre": "1616: Anuario de Literatura Comparada",
+   "institucion": "Sociedad Española de Literatura General y Comparada / Universidad de Salamanca",
+   "pais": "España",
+   "region": "España y Europa",
+   "areas": [
+    "Comparada y poscolonial",
+    "Teoría y crítica"
+   ],
+   "temas": [
+    "literatura comparada",
+    "literatura general",
+    "teoría literaria",
+    "estudios comparatistas",
+    "reseñas"
+   ],
+   "lenguas": "Lenguas oficiales de España, inglés y francés",
+   "recepcion": "No especificado",
+   "lengua": "es",
+   "url": "https://revistas.usal.es/dos/index.php/1616_Anuario_Literatura_Comp",
+   "envios": ""
+  },
+  {
+   "id": "brumal",
+   "nombre": "Brumal. Revista de investigación sobre lo Fantástico",
+   "institucion": "Universitat Autònoma de Barcelona",
+   "pais": "España",
+   "region": "España y Europa",
+   "areas": [
+    "Terror y fantástico"
+   ],
+   "temas": [
+    "lo fantástico",
+    "terror",
+    "ciencia ficción",
+    "gótico",
+    "literatura",
+    "cine",
+    "cómic"
+   ],
+   "lenguas": "Español, catalán, gallego, inglés, francés, portugués e italiano",
+   "recepcion": "por convocatoria",
+   "lengua": "es",
+   "url": "https://revistes.uab.cat/brumal",
+   "envios": "https://revistes.uab.cat/brumal/about/submissions"
+  },
+  {
+   "id": "studia-aurea",
+   "nombre": "Studia Aurea",
+   "institucion": "Universitat Autònoma de Barcelona y Universitat de Girona",
+   "pais": "España",
+   "region": "España y Europa",
+   "areas": [
+    "Española",
+    "Teoría y crítica"
+   ],
+   "temas": [
+    "Siglo de Oro",
+    "Renacimiento",
+    "literatura española",
+    "teoría literaria",
+    "tradición clásica",
+    "letras europeas"
+   ],
+   "lenguas": "No especificado",
+   "recepcion": "por convocatoria",
+   "lengua": "es",
+   "url": "https://studiaaurea.com",
+   "envios": "https://studiaaurea.com/about/submissions"
+  },
+  {
+   "id": "hipogrifo",
+   "nombre": "Hipogrifo. Revista de literatura y cultura del Siglo de Oro",
+   "institucion": "Instituto de Estudios Auriseculares (IDEA)",
+   "pais": "España",
+   "region": "España y Europa",
+   "areas": [
+    "Española"
+   ],
+   "temas": [
+    "Siglo de Oro",
+    "literatura áurea",
+    "cultura del Siglo de Oro",
+    "teatro clásico",
+    "Cervantes"
+   ],
+   "lenguas": "Español, inglés, francés, italiano y portugués",
+   "recepcion": "No especificado",
+   "lengua": "es",
+   "url": "https://www.revistahipogrifo.com",
+   "envios": "https://www.revistahipogrifo.com/index.php/hipogrifo/about/submissions"
+  },
+  {
+   "id": "ailij",
+   "nombre": "AILIJ. Anuario de Investigación en Literatura Infantil y Juvenil",
+   "institucion": "ANILIJ, Universidade de Vigo",
+   "pais": "España",
+   "region": "España y Europa",
+   "areas": [
+    "Infantil y juvenil"
+   ],
+   "temas": [
+    "literatura infantil y juvenil",
+    "educación literaria",
+    "didáctica",
+    "ilustración",
+    "literatura comparada",
+    "políticas editoriales"
+   ],
+   "lenguas": "Español e inglés",
+   "recepcion": "por convocatoria",
+   "lengua": "es",
+   "url": "https://revistas.uvigo.es/index.php/AILIJ",
+   "envios": "https://revistas.uvigo.es/index.php/AILIJ/about/submissions"
+  },
+  {
+   "id": "miscelanea",
+   "nombre": "Miscelánea: A Journal of English and American Studies",
+   "institucion": "Universidad de Zaragoza",
+   "pais": "España",
+   "region": "España y Europa",
+   "areas": [
+    "Inglesa y norteamericana"
+   ],
+   "temas": [
+    "estudios ingleses",
+    "estudios norteamericanos",
+    "literatura inglesa",
+    "estudios culturales",
+    "cine"
+   ],
+   "lenguas": "No especificado",
+   "recepcion": "No especificado",
+   "lengua": "es",
+   "url": "https://papiro.unizar.es/ojs/index.php/misc",
+   "envios": "https://papiro.unizar.es/ojs/index.php/misc/es/about/submissions"
+  },
+  {
+   "id": "hikma",
+   "nombre": "Hikma. Revista de Traducción",
+   "institucion": "Universidad de Córdoba (UCOPress)",
+   "pais": "España",
+   "region": "España y Europa",
+   "areas": [
+    "Traducción"
+   ],
+   "temas": [
+    "traducción",
+    "traducción literaria",
+    "interpretación",
+    "traductología",
+    "estudios contrastivos",
+    "multiculturalidad"
+   ],
+   "lenguas": "Inglés y español",
+   "recepcion": "por convocatoria",
+   "lengua": "es",
+   "url": "https://journals.uco.es/index.php/hikma",
+   "envios": "https://journals.uco.es/hikma/about/submissions"
+  },
+  {
+   "id": "mitologias",
+   "nombre": "Mitologías hoy",
+   "institucion": "Universitat Autònoma de Barcelona",
+   "pais": "España",
+   "region": "España y Europa",
+   "areas": [
+    "Latinoamericana",
+    "Teoría y crítica"
+   ],
+   "temas": [
+    "pensamiento latinoamericano",
+    "estudios literarios latinoamericanos",
+    "crítica literaria",
+    "producción cultural",
+    "literatura contemporánea"
+   ],
+   "lenguas": "Castellano, catalán, inglés y portugués",
+   "recepcion": "por convocatoria",
+   "lengua": "es",
+   "url": "https://revistes.uab.cat/mitologias/",
+   "envios": "https://revistes.uab.cat/mitologias/about/submissions"
+  },
+  {
+   "id": "cir",
+   "nombre": "Cuadernos de Ilustración y Romanticismo",
+   "institucion": "Universidad de Cádiz",
+   "pais": "España",
+   "region": "España y Europa",
+   "areas": [
+    "Española"
+   ],
+   "temas": [
+    "siglo XVIII",
+    "Ilustración",
+    "Romanticismo",
+    "siglo XIX",
+    "prensa periódica",
+    "censura",
+    "literatura y arte"
+   ],
+   "lenguas": "Castellano, otras lenguas de España, inglés, francés, italiano y portugués",
+   "recepcion": "No especificado",
+   "lengua": "es",
+   "url": "https://revistas.uca.es/index.php/cir",
+   "envios": "https://revistas.uca.es/index.php/cir/es/about/submissions"
+  },
+  {
+   "id": "america-critica",
+   "nombre": "América Crítica",
+   "institucion": "CISAP, Università degli Studi di Cagliari",
+   "pais": "Italia",
+   "region": "Hispanismo internacional",
+   "areas": [
+    "Latinoamericana",
+    "Comparada y poscolonial"
+   ],
+   "temas": [
+    "estudios americanos",
+    "América Latina",
+    "identidades",
+    "decolonial",
+    "transdisciplina",
+    "pluriversalidad"
+   ],
+   "lenguas": "Español, portugués, francés, inglés e italiano",
+   "recepcion": "No especificado",
+   "lengua": "es",
+   "url": "https://ojs.unica.it/index.php/cisap",
+   "envios": "https://ojs.unica.it/index.php/cisap/about/submissions"
+  },
+  {
+   "id": "criticon",
+   "nombre": "Criticón",
+   "institucion": "Presses universitaires du Midi",
+   "pais": "Francia",
+   "region": "Hispanismo internacional",
+   "areas": [
+    "Española"
+   ],
+   "temas": [
+    "Siglo de Oro",
+    "literatura española",
+    "civilización española",
+    "filología",
+    "teatro clásico"
+   ],
+   "lenguas": "Castellano",
+   "recepcion": "No especificado",
+   "lengua": "es",
+   "url": "https://journals.openedition.org/criticon/",
+   "envios": ""
+  }
+ ]
+}

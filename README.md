@@ -29,3 +29,11 @@ Abrí un issue con la plantilla «Sugerir una convocatoria».
 No hay servicio de newsletter con cuenta propia: la suscripción es por RSS→email.
 
 - **Email vía RSS:** `ediciones.xml` publica una entrada por semana con la edición completa. Quien quiera recibirla por correo la carga en [Blogtrottr](https://blogtrottr.com/) (gratis, sin cuenta) u otro servicio RSS→email. La página guía el paso a paso.
+
+## Folio, el asistente
+
+Botón flotante (un librito-fantasma) que propone convocatorias abiertas, congresos y revistas según los temas que escribe cada visitante. Funciona solo en el navegador: busca coincidencias en `data/convocatorias.json` y `data/revistas.json`, sin IA ni servidor, y no envía a ningún lado lo que se escribe (solo recuerda la última búsqueda en el propio navegador).
+
+- Código: `assets/folio.js` y `assets/folio.css`.
+- Campos de interés y sinónimos: lista `CAMPOS` al principio de `assets/folio.js`.
+- `data/revistas.json`: catálogo de revistas verificado en sus páginas oficiales. Campos: `id`, `nombre`, `institucion`, `pais`, `region`, `areas` (las mismas etiquetas que las convocatorias), `temas`, `lenguas`, `recepcion` (`permanente`, `por convocatoria` o `No especificado`), `lengua`, `url`, `envios`. Solo se suman revistas cuya página oficial se pudo leer; `scripts/validate.py` revisa el formato.
