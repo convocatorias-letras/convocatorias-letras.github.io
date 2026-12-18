@@ -1,6 +1,6 @@
 # Guía de fuentes y método para relevar convocatorias académicas
 
-Contexto reutilizable para cualquier búsqueda en sitios académicos argentinos y de habla hispana: convocatorias a publicar y a congresos (letras y estudios literarios) y también concursos y selecciones docentes. Actualizada el 10/12/2026.
+Contexto reutilizable para cualquier búsqueda en sitios académicos argentinos y de habla hispana: convocatorias a publicar y a congresos (letras y estudios literarios) y también concursos y selecciones docentes. Actualizada el 18/12/2026.
 
 ## 1. Método que funciona
 
@@ -9,7 +9,7 @@ Contexto reutilizable para cualquier búsqueda en sitios académicos argentinos 
 3. **Congresos:** buscar la página «participación», «simposios» o «circulares». Las fechas suelen estar en la **segunda circular** en PDF. Si el lector web devuelve binario, descargar el PDF y extraer el texto con `pdftotext -layout`.
 4. **Confirmar siempre en la página oficial** la fecha de cierre, qué se envía, la extensión, la lengua y la vía de envío. Si algo no está, poner «No especificado» y no inventar.
 5. **Descartar** lo vencido, los concursos de creación literaria (salvo que la búsqueda sea justamente de eso), las inscripciones a cursos y las adscripciones internas.
-6. **Anotar qué sitios fallaron y por qué**, para revisarlos a mano o reintentar otro día.
+6. **Anotar qué sitios fallaron y por qué** en `docs/estado-fuentes.json` (ver la sección 9), para reintentar la semana siguiente o pasarlos a revisión manual.
 
 ## 2. Sitios que se pueden leer automáticamente (verificado)
 
@@ -25,7 +25,7 @@ Contexto reutilizable para cualquier búsqueda en sitios académicos argentinos 
 | UNC, Lenguas | lenguas.unc.edu.ar/jornadasycongresos |
 | UNTREF | revistas.untref.edu.ar (Chuy, Nueva Revista de Literaturas Populares) · untref.edu.ar/convocatorias |
 | UNPSJB | fhcs.unp.edu.ar |
-| UNT | filo.unt.edu.ar/novedades (incluye concursos docentes) |
+| UNT | filo.unt.edu.ar/novedades (incluye concursos docentes) · revistatelar.ct.unt.edu.ar/index.php/revistatelar/announcement (Telar, dominio nuevo desde 2026) |
 | UNJu | fhycs.unju.edu.ar (posgrado/convocatorias) |
 | UNSE | fhu.unse.edu.ar (concursos docentes, revista Cifra) |
 | UNTDF | untdf.edu.ar/convocatorias (incluye cargos docentes) |
@@ -47,8 +47,10 @@ Tienen barreras contra bots (Anubis, BunkerWeb), no resuelven la dirección o da
 - **UNCo:** revele.uncoma.edu.ar (Anubis; Pilquen).
 - **Error 403:** UNLaM, UNO, UNSAdA, UNNOBA y UNCAus.
 - **Error 503 o caídos:** humanidades.unsa.edu.ar, revista.fhycs.unju.edu.ar, revistas.unq.edu.ar, fhaycs.uader.edu.ar, unf.edu.ar, aal.edu.ar, iibicrit.conicet.gov.ar y aaea.com.ar.
-- **No resuelven:** ila.institutos.filo.uba.ar, traductorado.filo.uba.ar, revistas.unt.edu.ar (Telar), aalc.com.ar, aalitcomparada.org.ar, celehis.mdp.edu.ar, aadec.org.ar, fch.unsl.edu.ar, humanidades.uns.edu.ar, revistas.unrn.edu.ar, revistas.unp.edu.ar, revistas.unpaz.edu.ar y la revista científica de la FHyCS de la UNaM.
-- **Otros:** hispanismo.cervantes.es estaba en mantenimiento; iili.org es un dominio vencido; USAL Gramma y UCA Letras dieron 404 en la ruta de avisos.
+- **No resuelven:** traductorado.filo.uba.ar, aalc.com.ar, aalitcomparada.org.ar, aadec.org.ar, fch.unsl.edu.ar, humanidades.uns.edu.ar, revistas.unrn.edu.ar, revistas.unp.edu.ar, revistas.unpaz.edu.ar y la revista científica de la FHyCS de la UNaM.
+- **Otros:** hispanismo.cervantes.es estaba en mantenimiento; iili.org es un dominio vencido (la Revista Iberoamericana se mudó: falta confirmar el sitio nuevo); USAL Gramma y UCA Letras dieron 404 en la ruta de avisos (el sitio carga, hay que buscar la ruta nueva).
+- **Ya cubiertos por otra dirección (no reintentar):** ila.institutos.filo.uba.ar → ilar.institutos.filo.uba.ar; celehis.mdp.edu.ar → fh.mdp.edu.ar/revistas/index.php/celehis y humanidades.mdp.edu.ar; revistas.unt.edu.ar (Telar) → revistatelar.ct.unt.edu.ar.
+- **Fuentes secundarias para los bloqueados:** lenguas.unc.edu.ar (difunde jornadas de la UNC y de literatura comparada), unl.edu.ar/noticias (UNL) y noticias.unsam.edu.ar (UNSAM). Sirven para enterarse; el dato se confirma igual en la página oficial cuando se pueda.
 
 ## 4. Lista de universidades nacionales a recorrer
 
@@ -122,6 +124,16 @@ Privadas con revistas de letras: USAL, UCA, UB y UCU (Saga y Crisis).
 
 No entraron porque su página oficial no se pudo leer automáticamente el 11/12/2026. Sumarlas cuando se confirmen a mano o cuando el sitio deje de bloquear:
 
-- **Argentina:** Recial y Heterotopías (UNC), Badebec (UNR), El Taco en la Brea (UNL), exlibris (UBA, la página pide iniciar sesión) y Telar (UNT, falta confirmar la dirección).
+- **Argentina:** Recial y Heterotopías (UNC), Badebec (UNR), El Taco en la Brea (UNL) y exlibris (UBA, la página pide iniciar sesión). Telar (UNT) ya tiene dirección confirmada: revistatelar.ct.unt.edu.ar.
 - **América Latina:** Revista Iberoamericana (IILI, error 503), Revista Chilena de Literatura (Anubis), Taller de Letras y Acta Literaria (falta confirmar la dirección), Estudios de Literatura Colombiana y Mutatis Mutandis (UdeA, error 403), Nueva Revista de Filología Hispánica (error 403) y Remate de Males (falla de DNS).
 - **España y Europa:** Letral e Impossibilia (UGR, Anubis), Lejana (error 403), Kamchatka (error 403), Ocnos (error 403), Revista de Filología Española (falla de DNS), y Pasavento y Revista de Poética Medieval (falta confirmar la dirección).
+
+## 9. Estado de las fuentes (`docs/estado-fuentes.json`)
+
+Registro, por sitio, de la última vez que se pudo leer. Lo actualiza la tarea de los lunes en cada corrida.
+
+- **Campos:** `id`, `institucion`, `url`, `estado` (`ok`, `bloqueo`, `caido`, `no_resuelve`, `ruta_rota`, `otro`, `cubierto`), `error` (texto corto, por ejemplo «503» o «Anubis»), `ultimo_ok` (AAAA-MM-DD o null), `ultima_revision` (AAAA-MM-DD), `fallos_seguidos` (número) y `nota`.
+- **Reintentos:** cada sitio que no esté en `bloqueo` ni `cubierto` se prueba una vez por corrida. Si carga, `estado: ok`, `fallos_seguidos: 0` y se actualiza `ultimo_ok`. Si falla, se suma 1 a `fallos_seguidos`.
+- **Revisión manual:** los sitios en `bloqueo`, y los que llevan 3 o más fallos seguidos, se listan al final del resumen de la corrida para que Thomas los abra a mano. Los `bloqueo` no se reintentan ni se intenta esquivarlos.
+- **Dominio que no resuelve:** se busca una vez en la web si la revista o el sitio se mudó. Si aparece un dominio nuevo y carga, se anota en `nota` como propuesta y se avisa en el resumen; no se cambia la `url` sin confirmación.
+- **Sitios nuevos:** toda página que la tarea lea por primera vez se suma con su estado.
