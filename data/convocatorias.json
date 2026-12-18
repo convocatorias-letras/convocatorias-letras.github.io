@@ -1,63 +1,9 @@
 {
- "edicion": 2,
- "actualizado": "2026-12-10",
- "proxima": "2026-12-14",
+ "edicion": 3,
+ "actualizado": "2026-12-18",
+ "proxima": "2026-12-21",
  "notas": "Prioridad a convocatorias en español; las de otras lenguas se indican en cada ficha.",
  "items": [
-  {
-   "id": "brumal-agro",
-   "tipo": "dossier",
-   "region": "España y Europa",
-   "revista": "Brumal. Revista de investigación sobre lo Fantástico",
-   "institucion": "Universitat Autònoma de Barcelona",
-   "pais": "España",
-   "titulo": "Monográfico «Agrohorror: imaginarios fantásticos del terror rural contemporáneo»",
-   "desc": "Ficción inquietante desde lo rural: despoblación, extractivismo, crisis ecológica, folclore, violencia de género, memoria territorial. Literatura, cine, cómic, series y videojuegos. Coordina Raúl Molina Gil.",
-   "areas": [
-    "Terror y fantástico"
-   ],
-   "idiomas": "Español, catalán, inglés, francés, portugués, italiano",
-   "referato": "No especificado en el aviso",
-   "indexacion": "Scopus, ESCI, SCImago, sello FECYT",
-   "requisitos": "Según directrices del OJS. La sección Miscelánea está cerrada.",
-   "cierre": "2026-12-15",
-   "cierreNota": "artículo",
-   "publicacion": "No especificado",
-   "envio": "OJS",
-   "url": "https://revistes.uab.cat/brumal/announcement/view/18",
-   "fuente": "pagina",
-   "alta": "2026-12-09",
-   "resumen": "Artículo inédito en español, catalán, inglés, francés, portugués o italiano. Indexada en Scopus. Se envía por OJS.",
-   "lengua": "es"
-  },
-  {
-   "id": "etl-39",
-   "tipo": "dossier",
-   "region": "Argentina",
-   "revista": "Estudios de Teoría Literaria",
-   "institucion": "Universidad Nacional de Mar del Plata",
-   "pais": "Argentina",
-   "titulo": "Dossier 39: «Literatura y especulación. Teorías y poéticas mestizas en Latinoamérica»",
-   "desc": "Teorías y poéticas de la especulación (ciencia ficción, fantástico y formas afines) en la literatura latinoamericana. Coordinan M. L. Pérez Gras, J. Bracamonte y L. Feuillet.",
-   "areas": [
-    "Latinoamericana",
-    "Teoría y crítica",
-    "Terror y fantástico"
-   ],
-   "idiomas": "Español",
-   "referato": "Evaluación por pares",
-   "indexacion": "Scopus, ESCI, A&HCI, SJR, ERIH PLUS, DOAJ, Latindex Catálogo 2.0, MIAR, REDIB, MLA, Núcleo Básico CAICYT",
-   "requisitos": "Según directrices del OJS.",
-   "cierre": "2026-12-15",
-   "cierreNota": "artículo",
-   "publicacion": "2027",
-   "envio": "OJS",
-   "url": "https://fh.mdp.edu.ar/revistas/index.php/etl/index",
-   "fuente": "pagina",
-   "alta": "2026-12-09",
-   "resumen": "Artículo inédito en español, con evaluación por pares. Revista en Scopus y A&HCI. Normas en las directrices del OJS.",
-   "lengua": "es"
-  },
   {
    "id": "castilla-18",
    "tipo": "permanente",
@@ -929,33 +875,6 @@
    "cierre": "2027-01-11",
    "url": "https://hispanismo.cervantes.es/convocatorias-y-empleo/ix-congreso-internacional-literatura-cine-espanol",
    "resumen": "Resumen de hasta 250 palabras sobre literatura y cine en español (España, América Latina, el Caribe, EE. UU.). Congreso del 25 al 27 de marzo de 2027.",
-   "lengua": "es"
-  },
-  {
-   "institucion": "Asociación de Jóvenes Investigadores en Literatura Hispánica · Universidad de Valladolid",
-   "pais": "España",
-   "desc": "Congreso de jóvenes investigadores en literatura hispánica.",
-   "areas": [
-    "Española",
-    "Latinoamericana"
-   ],
-   "idiomas": "No especificado",
-   "referato": "No especificado",
-   "indexacion": "No especificado",
-   "requisitos": "Ver convocatoria.",
-   "cierreNota": "propuestas",
-   "publicacion": "14 al 16 de abril de 2027",
-   "envio": "Ver convocatoria",
-   "fuente": "buscador",
-   "alta": "2026-12-10",
-   "id": "cong-aleph",
-   "tipo": "congreso",
-   "region": "España y Europa",
-   "revista": "XXIII Congreso ALEPH",
-   "titulo": "«En los umbrales. Límites, fronteras y lindes en las literaturas y culturas hispánicas»",
-   "cierre": "2026-12-13",
-   "url": "https://www.asociacionaleph.com/index.php/congresos/proximo-congreso",
-   "resumen": "Propuestas de jóvenes investigadores en literatura hispánica. Congreso del 14 al 16 de abril de 2027.",
    "lengua": "es"
   },
   {
@@ -2225,32 +2144,6 @@
   },
   {
    "areas": [
-    "Teoría y crítica"
-   ],
-   "idiomas": "Español",
-   "referato": "No especificado",
-   "indexacion": "No especificado",
-   "requisitos": "Ver convocatoria.",
-   "cierreNota": "propuestas",
-   "publicacion": "5 al 7 de julio de 2027",
-   "envio": "Ver convocatoria",
-   "fuente": "buscador",
-   "alta": "2026-12-10",
-   "region": "España y Europa",
-   "pais": "España",
-   "id": "cong-generos-ucm",
-   "tipo": "congreso",
-   "revista": "Actualidad de la teoría de los géneros literarios",
-   "institucion": "Universidad Complutense de Madrid",
-   "titulo": "5 al 7 de julio de 2027",
-   "desc": "Actualidad de la teoría de los géneros literarios.",
-   "cierre": "2026-12-15",
-   "url": "https://www.ucm.es/trficcion/noticias/82308",
-   "resumen": "Propuestas sobre teoría de los géneros literarios. Congreso en Madrid del 5 al 7 de julio de 2027.",
-   "lengua": "es"
-  },
-  {
-   "areas": [
     "Española",
     "Poesía"
    ],
@@ -2302,6 +2195,33 @@
    "fuente": "pagina",
    "alta": "2026-12-10",
    "resumen": "Propuestas de mesa temática hasta el 9 de abril y resúmenes hasta el 28 de mayo de 2027. Jornadas multidisciplinarias en la Patagonia."
+  },
+  {
+   "id": "aielat-fantastico-grotesco",
+   "tipo": "dossier",
+   "region": "España y Europa",
+   "revista": "Anuario IELAT",
+   "institucion": "Universidad de Alcalá (Editorial Universidad de Alcalá)",
+   "pais": "España",
+   "titulo": "Monográfico «La hibridación de lo fantástico y lo grotesco en las ficciones latinoamericana y española actuales»",
+   "desc": "Lo fantástico y lo grotesco en la ficción latinoamericana y española del siglo XXI: narrativa, teatro, cine, cómic, series, artes visuales y videojuegos. Coordinan Alfons Gregori y Raquel Velázquez Velázquez.",
+   "areas": [
+    "Terror y fantástico",
+    "Literatura latinoamericana"
+   ],
+   "idiomas": "No especificado",
+   "referato": "No especificado en el aviso",
+   "indexacion": "No especificado en el aviso",
+   "requisitos": "Artículos originales según las directrices para autores de la revista.",
+   "cierre": "2027-12-15",
+   "cierreNota": "artículo",
+   "publicacion": "No especificado",
+   "envio": "OJS",
+   "url": "https://erevistas.publicaciones.uah.es/ojs/index.php/aielat/es/announcement/view/80",
+   "fuente": "pagina",
+   "alta": "2026-12-18",
+   "resumen": "Artículo original sobre lo fantástico y lo grotesco en ficciones latinoamericanas o españolas actuales. Se envía por el OJS de la revista. Lengua y extensión no especificadas.",
+   "lengua": "es"
   }
  ]
 }
