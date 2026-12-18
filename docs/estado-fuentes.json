@@ -572,7 +572,7 @@
       "ultimo_ok": null,
       "ultima_revision": "2026-12-10",
       "fallos_seguidos": 1,
-      "nota": null
+      "nota": "robots.txt prohíbe bots: no leer. Ver alternativas UNC."
     },
     {
       "id": "fhuc-unl-edu-ar",
@@ -583,7 +583,7 @@
       "ultimo_ok": null,
       "ultima_revision": "2026-12-10",
       "fallos_seguidos": 1,
-      "nota": "Fuente secundaria: unl.edu.ar/noticias"
+      "nota": "Alternativas: unl.edu.ar/noticias y unl.edu.ar/agendacultural."
     },
     {
       "id": "bibliotecavirtual-unl-edu-ar",
@@ -940,24 +940,24 @@
     {
       "id": "usal-edu-ar",
       "institucion": "USAL, Gramma",
-      "url": "usal.edu.ar",
-      "estado": "ruta_rota",
-      "error": "404",
-      "ultimo_ok": null,
-      "ultima_revision": "2026-12-10",
-      "fallos_seguidos": 1,
-      "nota": "Buscar la ruta nueva de avisos."
+      "url": "p3.usal.edu.ar/index.php/gramma",
+      "estado": "ok",
+      "error": null,
+      "ultimo_ok": "2026-12-18",
+      "ultima_revision": "2026-12-18",
+      "fallos_seguidos": 0,
+      "nota": "Portal nuevo de Gramma (18/12). Sin página de avisos: revisar portada y about/submissions."
     },
     {
       "id": "uca-edu-ar",
       "institucion": "UCA Letras",
-      "url": "uca.edu.ar",
-      "estado": "ruta_rota",
-      "error": "404",
-      "ultimo_ok": null,
-      "ultima_revision": "2026-12-10",
-      "fallos_seguidos": 1,
-      "nota": "Buscar la ruta nueva de avisos."
+      "url": "erevistas.uca.edu.ar/index.php/LET",
+      "estado": "ok",
+      "error": null,
+      "ultimo_ok": "2026-12-18",
+      "ultima_revision": "2026-12-18",
+      "fallos_seguidos": 0,
+      "nota": "Portal de Letras (UCA). Sin página de avisos: revisar about/submissions."
     },
     {
       "id": "unsam-edu-ar-escuelas-humanidades",
@@ -1013,6 +1013,127 @@
       "ultima_revision": "2026-12-10",
       "fallos_seguidos": 0,
       "nota": "Reemplazado por revistatelar.ct.unt.edu.ar."
+    },
+    {
+      "id": "unc-noticias",
+      "institucion": "UNC, rectorado",
+      "url": "www.unc.edu.ar/noticias",
+      "estado": "ok",
+      "error": null,
+      "ultimo_ok": "2026-12-18",
+      "ultima_revision": "2026-12-18",
+      "fallos_seguidos": 0,
+      "nota": "Alternativa a ffyh.unc.edu.ar. Buscador con tipo Convocatoria."
+    },
+    {
+      "id": "unc-agenda-concursos",
+      "institucion": "UNC, rectorado",
+      "url": "www.unc.edu.ar/agenda/agenda-concursos",
+      "estado": "ok",
+      "error": null,
+      "ultimo_ok": "2026-12-18",
+      "ultima_revision": "2026-12-18",
+      "fallos_seguidos": 0,
+      "nota": "Alternativa a ffyh.unc.edu.ar (concursos)."
+    },
+    {
+      "id": "unc-posgrado-becas",
+      "institucion": "UNC, posgrado",
+      "url": "www.unc.edu.ar/posgrado/becas",
+      "estado": "ok",
+      "error": null,
+      "ultimo_ok": "2026-12-18",
+      "ultima_revision": "2026-12-18",
+      "fallos_seguidos": 0,
+      "nota": null
+    },
+    {
+      "id": "unc-secyt-becas",
+      "institucion": "UNC, SECyT",
+      "url": "www.unc.edu.ar/ciencia-y-tecnologia/secyt-becas-convocatorias",
+      "estado": "ok",
+      "error": null,
+      "ultimo_ok": "2026-12-18",
+      "ultima_revision": "2026-12-18",
+      "fallos_seguidos": 0,
+      "nota": null
+    },
+    {
+      "id": "ffyh-ciffyh",
+      "institucion": "UNC, FFyH, CIFFyH",
+      "url": "ffyh.unc.edu.ar/ciffyh",
+      "estado": "ok",
+      "error": null,
+      "ultimo_ok": "2026-12-18",
+      "ultima_revision": "2026-12-18",
+      "fallos_seguidos": 0,
+      "nota": "Leído el 18/12 sin desafío (copia guardada). Si aparece Anubis, pasar a bloqueo."
+    },
+    {
+      "id": "blogs-ffyh-escueladeletras",
+      "institucion": "UNC, Escuela de Letras (blog)",
+      "url": "blogs.ffyh.unc.edu.ar/escueladeletras",
+      "estado": "ok",
+      "error": null,
+      "ultimo_ok": "2026-12-18",
+      "ultima_revision": "2026-12-18",
+      "fallos_seguidos": 0,
+      "nota": "Poco actualizado (últimas entradas de 2020)."
+    },
+    {
+      "id": "unl-noticias",
+      "institucion": "UNL",
+      "url": "www.unl.edu.ar/noticias",
+      "estado": "ok",
+      "error": null,
+      "ultimo_ok": "2026-12-18",
+      "ultima_revision": "2026-12-18",
+      "fallos_seguidos": 0,
+      "nota": "Alternativa a fhuc.unl.edu.ar."
+    },
+    {
+      "id": "unl-agendacultural-letras",
+      "institucion": "UNL, agenda cultural",
+      "url": "www.unl.edu.ar/agendacultural/letras",
+      "estado": "ok",
+      "error": null,
+      "ultimo_ok": "2026-12-18",
+      "ultima_revision": "2026-12-18",
+      "fallos_seguidos": 0,
+      "nota": "Alternativa a fhuc.unl.edu.ar. Mezcla convocatorias artísticas: filtrar solo académicas."
+    },
+    {
+      "id": "unl-agendacultural-convocatorias",
+      "institucion": "UNL, agenda cultural",
+      "url": "www.unl.edu.ar/agendacultural/convocatorias",
+      "estado": "ok",
+      "error": null,
+      "ultimo_ok": "2026-12-18",
+      "ultima_revision": "2026-12-18",
+      "fallos_seguidos": 0,
+      "nota": null
+    },
+    {
+      "id": "fhuc-cedintel",
+      "institucion": "UNL, FHUC, CEDINTEL",
+      "url": "www.fhuc.unl.edu.ar/cedintel",
+      "estado": "bloqueo",
+      "error": "BunkerWeb",
+      "ultimo_ok": null,
+      "ultima_revision": "2026-12-18",
+      "fallos_seguidos": 0,
+      "nota": "Confirmado el 18/12."
+    },
+    {
+      "id": "revistas-uns-csl",
+      "institucion": "UNS, Cuadernos del Sur Letras",
+      "url": "revistas.uns.edu.ar/csl",
+      "estado": "ok",
+      "error": null,
+      "ultimo_ok": "2026-12-18",
+      "ultima_revision": "2026-12-18",
+      "fallos_seguidos": 0,
+      "nota": "Alternativa a humanidades.uns.edu.ar. Feed Atom: revistas.uns.edu.ar/csl/gateway/plugin/WebFeedGatewayPlugin/atom"
     }
   ]
 }
