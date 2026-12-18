@@ -130,10 +130,11 @@ No entraron porque su página oficial no se pudo leer automáticamente el 11/12/
 
 ## 9. Estado de las fuentes (`docs/estado-fuentes.json`)
 
-Registro, por sitio, de la última vez que se pudo leer. Lo actualiza la tarea de los lunes en cada corrida.
+Registro, por sitio, de la última vez que se pudo leer. **La tarea de los lunes lo actualiza en cada corrida y lo incluye en el mismo commit**, siguiendo estas reglas:
 
-- **Campos:** `id`, `institucion`, `url`, `estado` (`ok`, `bloqueo`, `caido`, `no_resuelve`, `ruta_rota`, `otro`, `cubierto`), `error` (texto corto, por ejemplo «503» o «Anubis»), `ultimo_ok` (AAAA-MM-DD o null), `ultima_revision` (AAAA-MM-DD), `fallos_seguidos` (número) y `nota`.
-- **Reintentos:** cada sitio que no esté en `bloqueo` ni `cubierto` se prueba una vez por corrida. Si carga, `estado: ok`, `fallos_seguidos: 0` y se actualiza `ultimo_ok`. Si falla, se suma 1 a `fallos_seguidos`.
-- **Revisión manual:** los sitios en `bloqueo`, y los que llevan 3 o más fallos seguidos, se listan al final del resumen de la corrida para que Thomas los abra a mano. Los `bloqueo` no se reintentan ni se intenta esquivarlos.
-- **Dominio que no resuelve:** se busca una vez en la web si la revista o el sitio se mudó. Si aparece un dominio nuevo y carga, se anota en `nota` como propuesta y se avisa en el resumen; no se cambia la `url` sin confirmación.
-- **Sitios nuevos:** toda página que la tarea lea por primera vez se suma con su estado.
+- **Campos:** `id`, `institucion`, `url`, `estado` (`ok`, `bloqueo`, `caido`, `no_resuelve`, `ruta_rota`, `otro`, `cubierto`), `error` (texto corto, por ejemplo «503» o «Anubis»), `ultimo_ok` (AAAA-MM-DD o null), `ultima_revision` (AAAA-MM-DD), `fallos_seguidos` (número) y `nota`. Al terminar, poner `actualizado` con la fecha del día y validar el JSON (`python3 -m json.tool docs/estado-fuentes.json`).
+- **Cada sitio se prueba una vez por corrida**, salvo los `cubierto` (que no se prueban). Si carga: `estado: ok`, `error: null`, `ultimo_ok` y `ultima_revision` con la fecha del día, `fallos_seguidos: 0`. Si falla: el `estado` que corresponda, `error` y `fallos_seguidos` + 1.
+- **Anti-bots (`bloqueo`):** si aparece un desafío (Anubis, BunkerWeb, Cloudflare «Just a moment») o un 403, se anota y se pasa al siguiente. **Nunca se intenta esquivar.** Para esas instituciones se usan las fuentes secundarias de la sección 3.
+- **Dominio que no resuelve o ruta rota:** una sola búsqueda web por la dirección actual. Si aparece una y carga, se escribe en `nota` como «Posible dirección nueva: …» y se menciona en la respuesta final; la `url` no se cambia sin confirmación.
+- **Sitios nuevos:** toda página que la tarea lea por primera vez se suma con un `id` nuevo.
+- **Respuesta final de la corrida:** incluir un bloque «Estado de las fuentes» con la cantidad por estado, los sitios que se recuperaron, las direcciones nuevas propuestas y la **lista de revisión manual**: todos los `bloqueo` más los que lleven 3 o más fallos seguidos, cada uno con su dirección.
