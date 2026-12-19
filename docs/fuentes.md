@@ -23,8 +23,14 @@ Contexto reutilizable para cualquier búsqueda en sitios académicos argentinos 
 | UNCuyo | ffyl.uncuyo.edu.ar · revistas.uncu.edu.ar (Literaturas Modernas, Boletín GEC, Melibea) |
 | UNR | fhumyar.unr.edu.ar (agenda) |
 | UNC, Lenguas | lenguas.unc.edu.ar/jornadasycongresos |
+| UNC, rectorado (alternativa a FFyH) | unc.edu.ar/noticias (buscador con tipo «Convocatoria» y «Convocatoria externa») · unc.edu.ar/agenda/agenda-concursos · unc.edu.ar/posgrado/becas · unc.edu.ar/ciencia-y-tecnologia/secyt-becas-convocatorias |
+| UNC, FFyH (subsitios a probar) | ffyh.unc.edu.ar/ciffyh (circulares de jornadas del CIFFyH y del Área Letras) · blogs.ffyh.unc.edu.ar/escueladeletras (blog de la Escuela de Letras, poco actualizado). El 18/12 se leyeron sin desafío; si aparece Anubis, pasan a `bloqueo`. |
+| UNL (alternativa a FHUC) | unl.edu.ar/noticias (difunde jornadas de la FHUC, por ejemplo las de Literatura Europea y Norteamericana) · unl.edu.ar/agendacultural/letras · unl.edu.ar/agendacultural/convocatorias |
 | UNTREF | revistas.untref.edu.ar (Chuy, Nueva Revista de Literaturas Populares) · untref.edu.ar/convocatorias |
 | UNPSJB | fhcs.unp.edu.ar |
+| UNS (alternativa a humanidades.uns.edu.ar) | revistas.uns.edu.ar/csl (Cuadernos del Sur, Letras; feed: revistas.uns.edu.ar/csl/gateway/plugin/WebFeedGatewayPlugin/atom) |
+| USAL | p3.usal.edu.ar/index.php/gramma (Gramma, portal nuevo; sin página de avisos: revisar portada y about/submissions) |
+| UCA | erevistas.uca.edu.ar/index.php/LET (Letras; sin página de avisos: revisar about/submissions) |
 | UNT | filo.unt.edu.ar/novedades (incluye concursos docentes) · revistatelar.ct.unt.edu.ar/index.php/revistatelar/announcement (Telar, dominio nuevo desde 2026) |
 | UNJu | fhycs.unju.edu.ar (posgrado/convocatorias) |
 | UNSE | fhu.unse.edu.ar (concursos docentes, revista Cifra) |
@@ -48,9 +54,9 @@ Tienen barreras contra bots (Anubis, BunkerWeb), no resuelven la dirección o da
 - **Error 403:** UNLaM, UNO, UNSAdA, UNNOBA y UNCAus.
 - **Error 503 o caídos:** humanidades.unsa.edu.ar, revista.fhycs.unju.edu.ar, revistas.unq.edu.ar, fhaycs.uader.edu.ar, unf.edu.ar, aal.edu.ar, iibicrit.conicet.gov.ar y aaea.com.ar.
 - **No resuelven:** traductorado.filo.uba.ar, aalc.com.ar, aalitcomparada.org.ar, aadec.org.ar, fch.unsl.edu.ar, humanidades.uns.edu.ar, revistas.unrn.edu.ar, revistas.unp.edu.ar, revistas.unpaz.edu.ar y la revista científica de la FHyCS de la UNaM.
-- **Otros:** hispanismo.cervantes.es estaba en mantenimiento; iili.org es un dominio vencido (la Revista Iberoamericana se mudó: falta confirmar el sitio nuevo); USAL Gramma y UCA Letras dieron 404 en la ruta de avisos (el sitio carga, hay que buscar la ruta nueva).
+- **Otros:** hispanismo.cervantes.es estaba en mantenimiento; iili.org es un dominio vencido (la Revista Iberoamericana se mudó: falta confirmar el sitio nuevo); USAL Gramma y UCA Letras dieron 404 en la ruta de avisos vieja (ya tienen dirección nueva en la sección 2).
 - **Ya cubiertos por otra dirección (no reintentar):** ila.institutos.filo.uba.ar → ilar.institutos.filo.uba.ar; celehis.mdp.edu.ar → fh.mdp.edu.ar/revistas/index.php/celehis y humanidades.mdp.edu.ar; revistas.unt.edu.ar (Telar) → revistatelar.ct.unt.edu.ar.
-- **Fuentes secundarias para los bloqueados:** lenguas.unc.edu.ar (difunde jornadas de la UNC y de literatura comparada), unl.edu.ar/noticias (UNL) y noticias.unsam.edu.ar (UNSAM). Sirven para enterarse; el dato se confirma igual en la página oficial cuando se pueda.
+- **Fuentes secundarias para los bloqueados:** para la **UNC**, unc.edu.ar/noticias, ffyh.unc.edu.ar/ciffyh y lenguas.unc.edu.ar (difunde jornadas de la UNC y de literatura comparada); para la **UNL**, unl.edu.ar/noticias y unl.edu.ar/agendacultural (letras y convocatorias); para la **UNSAM**, noticias.unsam.edu.ar. Las revistas de revistas.unc.edu.ar (Recial, Heterotopías) prohíben bots en su robots.txt y bibliotecavirtual.unl.edu.ar y fhuc.unl.edu.ar (incluido CEDINTEL) muestran el desafío de BunkerWeb: sus llamados suelen recircular en la lista de congresos de la UCM y en las noticias de cada universidad. Sirven para enterarse; el dato se confirma igual en la página oficial cuando se pueda.
 
 ## 4. Lista de universidades nacionales a recorrer
 
