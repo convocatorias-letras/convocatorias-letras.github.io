@@ -1,6 +1,6 @@
 {
  "nota": "Catálogo de revistas académicas de estudios literarios verificado en sus páginas oficiales. Lo usa el asistente Folio.",
- "verificado": "2026-12-11",
+ "verificado": "2026-12-21",
  "revistas": [
   {
    "id": "filologia",
@@ -240,7 +240,7 @@
     "interdisciplina"
    ],
    "lenguas": "Español, portugués o inglés",
-   "recepcion": "permanente",
+   "recepcion": "por convocatoria",
    "lengua": "es",
    "url": "https://fh.mdp.edu.ar/revistas/index.php/etl",
    "envios": "https://fh.mdp.edu.ar/revistas/index.php/etl/about/submissions"
