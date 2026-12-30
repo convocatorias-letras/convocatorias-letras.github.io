@@ -1,6 +1,6 @@
 {
  "nota": "Catálogo de revistas académicas de estudios literarios verificado en sus páginas oficiales. Lo usa el asistente Folio.",
- "verificado": "2026-12-21",
+ "verificado": "2026-12-30",
  "revistas": [
   {
    "id": "filologia",
@@ -472,7 +472,7 @@
     "clásicos"
    ],
    "lenguas": "Español, inglés y portugués",
-   "recepcion": "No especificado",
+   "recepcion": "por convocatoria",
    "lengua": "es",
    "url": "https://revistas.unal.edu.co/index.php/lthc/about",
    "envios": "https://revistas.unal.edu.co/index.php/lthc/about/submissions"
@@ -495,7 +495,7 @@
     "lectores y recepción",
     "reseñas"
    ],
-   "lenguas": "Español, inglés o francés",
+   "lenguas": "Español, inglés y francés",
    "recepcion": "No especificado",
    "lengua": "es",
    "url": "https://revistas-filologicas.unam.mx/literatura-mexicana/index.php/lm/about",
@@ -823,7 +823,7 @@
     "estudios contrastivos",
     "multiculturalidad"
    ],
-   "lenguas": "Inglés y español",
+   "lenguas": "Español e inglés",
    "recepcion": "por convocatoria",
    "lengua": "es",
    "url": "https://journals.uco.es/index.php/hikma",
@@ -921,6 +921,274 @@
    "lengua": "es",
    "url": "https://journals.openedition.org/criticon/",
    "envios": ""
+  },
+  {
+   "id": "telar",
+   "nombre": "Telar",
+   "institucion": "IIELA, Universidad Nacional de Tucumán",
+   "pais": "Argentina",
+   "region": "Argentina",
+   "areas": [
+    "Latinoamericana",
+    "Teoría y crítica"
+   ],
+   "temas": [
+    "literaturas latinoamericanas",
+    "culturas latinoamericanas",
+    "historiografía literaria",
+    "crítica literaria",
+    "teoría cultural"
+   ],
+   "lenguas": "Español",
+   "recepcion": "por convocatoria",
+   "lengua": "es",
+   "url": "https://revistatelar.ct.unt.edu.ar/index.php/revistatelar",
+   "envios": "https://revistatelar.ct.unt.edu.ar/index.php/revistatelar/about/submissions"
+  },
+  {
+   "id": "nrlp",
+   "nombre": "Nueva Revista de Literaturas Populares",
+   "institucion": "Universidad Nacional de Tres de Febrero",
+   "pais": "Argentina",
+   "region": "Argentina",
+   "areas": [
+    "Latinoamericana"
+   ],
+   "temas": [
+    "literatura popular",
+    "narrativa popular",
+    "oralidad",
+    "dossiers",
+    "reseñas"
+   ],
+   "lenguas": "No especificado",
+   "recepcion": "permanente",
+   "lengua": "es",
+   "url": "https://revistas.untref.edu.ar/index.php/nrlp",
+   "envios": "https://revistas.untref.edu.ar/index.php/nrlp/about/submissions"
+  },
+  {
+   "id": "csl",
+   "nombre": "Cuadernos del Sur. Letras",
+   "institucion": "Universidad Nacional del Sur",
+   "pais": "Argentina",
+   "region": "Argentina",
+   "areas": [
+    "Teoría y crítica",
+    "Clásica"
+   ],
+   "temas": [
+    "estudios literarios",
+    "estudios clásicos",
+    "literatura grecolatina",
+    "reseñas"
+   ],
+   "lenguas": "Español, portugués e inglés",
+   "recepcion": "permanente",
+   "lengua": "es",
+   "url": "https://revistas.uns.edu.ar/csl",
+   "envios": "https://revistas.uns.edu.ar/csl/about/submissions"
+  },
+  {
+   "id": "melibea",
+   "nombre": "Melibea",
+   "institucion": "Facultad de Filosofía y Letras, Universidad Nacional de Cuyo",
+   "pais": "Argentina",
+   "region": "Argentina",
+   "areas": [
+    "Género y feminismos",
+    "Comparada y poscolonial"
+   ],
+   "temas": [
+    "mujeres en la literatura",
+    "género",
+    "feminismos",
+    "historia de las mujeres",
+    "literatura comparada"
+   ],
+   "lenguas": "Español, portugués e inglés",
+   "recepcion": "No especificado",
+   "lengua": "es",
+   "url": "https://revistas.uncu.edu.ar/ojs3/index.php/melibea",
+   "envios": "https://revistas.uncu.edu.ar/ojs3/index.php/melibea/about/submissions"
+  },
+  {
+   "id": "pezyflecha",
+   "nombre": "El Pez y la Flecha. Revista de Investigaciones Literarias",
+   "institucion": "Universidad Veracruzana",
+   "pais": "México",
+   "region": "América Latina",
+   "areas": [
+    "Latinoamericana",
+    "Teoría y crítica"
+   ],
+   "temas": [
+    "literatura hispanoamericana",
+    "narradoras",
+    "historiografía literaria",
+    "reseñas"
+   ],
+   "lenguas": "Español",
+   "recepcion": "por convocatoria",
+   "lengua": "es",
+   "url": "https://elpezylaflecha.uv.mx/index.php/elpezylaflecha",
+   "envios": "https://elpezylaflecha.uv.mx/index.php/elpezylaflecha/about/submissions"
+  },
+  {
+   "id": "elc",
+   "nombre": "Estudios de Literatura Colombiana",
+   "institucion": "Universidad de Antioquia",
+   "pais": "Colombia",
+   "region": "América Latina",
+   "areas": [
+    "Latinoamericana"
+   ],
+   "temas": [
+    "literatura colombiana",
+    "investigación literaria",
+    "literaturas indígenas",
+    "literaturas afro",
+    "entrevistas",
+    "reseñas"
+   ],
+   "lenguas": "Español, inglés, portugués, francés y alemán",
+   "recepcion": "por convocatoria",
+   "lengua": "es",
+   "url": "https://revistas.udea.edu.co/index.php/elc",
+   "envios": "https://revistas.udea.edu.co/index.php/elc/about/submissions"
+  },
+  {
+   "id": "perifrasis",
+   "nombre": "Perífrasis. Revista de Literatura, Teoría y Crítica",
+   "institucion": "Universidad de los Andes",
+   "pais": "Colombia",
+   "region": "América Latina",
+   "areas": [
+    "Teoría y crítica",
+    "Latinoamericana"
+   ],
+   "temas": [
+    "literatura",
+    "teoría literaria",
+    "crítica literaria",
+    "enfoques transdisciplinarios",
+    "reseñas",
+    "entrevistas"
+   ],
+   "lenguas": "Español e inglés",
+   "recepcion": "por convocatoria",
+   "lengua": "es",
+   "url": "https://revistas.uniandes.edu.co/index.php/perifrasis/about",
+   "envios": "https://revistas.uniandes.edu.co/index.php/perifrasis/callforpapers"
+  },
+  {
+   "id": "kipus",
+   "nombre": "Kipus. Revista Andina de Letras y Estudios Culturales",
+   "institucion": "Universidad Andina Simón Bolívar",
+   "pais": "Ecuador",
+   "region": "América Latina",
+   "areas": [
+    "Latinoamericana"
+   ],
+   "temas": [
+    "literatura andina",
+    "literatura ecuatoriana",
+    "estudios culturales",
+    "crítica literaria",
+    "reseñas"
+   ],
+   "lenguas": "Español e inglés",
+   "recepcion": "por convocatoria",
+   "lengua": "es",
+   "url": "https://revistas.uasb.edu.ec/index.php/kipus/announcement",
+   "envios": "https://revistas.uasb.edu.ec/index.php/kipus/about/submissions"
+  },
+  {
+   "id": "nuevas-poligrafias",
+   "nombre": "Nuevas Poligrafías. Revista de Teoría Literaria y Literatura Comparada",
+   "institucion": "Facultad de Filosofía y Letras, UNAM",
+   "pais": "México",
+   "region": "América Latina",
+   "areas": [
+    "Teoría y crítica",
+    "Comparada y poscolonial"
+   ],
+   "temas": [
+    "teoría literaria",
+    "literatura comparada",
+    "cuerpo",
+    "estudios de género"
+   ],
+   "lenguas": "No especificado",
+   "recepcion": "permanente",
+   "lengua": "es",
+   "url": "https://revistas.filos.unam.mx/index.php/nuevaspoligrafias/announcement",
+   "envios": "https://revistas.filos.unam.mx/index.php/nuevaspoligrafias/about/submissions"
+  },
+  {
+   "id": "pangeas",
+   "nombre": "Pangeas. Revista Interdisciplinar de Ecocrítica",
+   "institucion": "Universidad de Alicante",
+   "pais": "España",
+   "region": "España y Europa",
+   "areas": [
+    "Ecocrítica"
+   ],
+   "temas": [
+    "ecocrítica",
+    "literatura y medioambiente",
+    "trauma ecológico"
+   ],
+   "lenguas": "Español, portugués e inglés",
+   "recepcion": "por convocatoria",
+   "lengua": "es",
+   "url": "https://revistes.ua.es/pangeas/announcement",
+   "envios": "https://revistes.ua.es/pangeas/directrices-autores"
+  },
+  {
+   "id": "pasavento",
+   "nombre": "Pasavento. Revista de Estudios Hispánicos",
+   "institucion": "Universidad de Alcalá",
+   "pais": "España",
+   "region": "España y Europa",
+   "areas": [
+    "Española",
+    "Latinoamericana",
+    "Narrativa contemporánea"
+   ],
+   "temas": [
+    "literaturas hispánicas",
+    "narrativa contemporánea",
+    "entrevistas",
+    "reseñas"
+   ],
+   "lenguas": "Español",
+   "recepcion": "por convocatoria",
+   "lengua": "es",
+   "url": "https://erevistas.publicaciones.uah.es/ojs/index.php/pasavento/announcement",
+   "envios": "https://erevistas.publicaciones.uah.es/ojs/index.php/pasavento/about/submissions"
+  },
+  {
+   "id": "caracol",
+   "nombre": "Caracol",
+   "institucion": "Universidade de São Paulo",
+   "pais": "Brasil",
+   "region": "Brasil y Portugal",
+   "areas": [
+    "Española",
+    "Latinoamericana"
+   ],
+   "temas": [
+    "estudios hispánicos",
+    "literaturas hispánicas",
+    "traducción",
+    "reseñas"
+   ],
+   "lenguas": "Portugués y español",
+   "recepcion": "por convocatoria",
+   "lengua": "es",
+   "url": "https://revistas.usp.br/caracol/en/announcement",
+   "envios": "https://revistas.usp.br/caracol/en/about/submissions"
   }
  ]
 }

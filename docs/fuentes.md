@@ -1,6 +1,6 @@
 # Guía de fuentes y método para relevar convocatorias académicas
 
-Contexto reutilizable para cualquier búsqueda en sitios académicos argentinos y de habla hispana: convocatorias a publicar y a congresos (letras y estudios literarios) y también concursos y selecciones docentes. Actualizada el 21/12/2026.
+Contexto reutilizable para cualquier búsqueda en sitios académicos argentinos y de habla hispana: convocatorias a publicar y a congresos (letras y estudios literarios) y también concursos y selecciones docentes. Actualizada el 30/12/2026.
 
 ## 1. Método que funciona
 
@@ -15,7 +15,7 @@ Contexto reutilizable para cualquier búsqueda en sitios académicos argentinos 
 
 | Institución | Páginas útiles |
 |---|---|
-| UBA, Filosofía y Letras | letras.filo.uba.ar/novedades · filo.uba.ar/novedades · investigacion.filo.uba.ar · posgrado.filo.uba.ar · revistascientificas.filo.uba.ar/index.php/{filologia, matadero, exlibris, telondefondo}/announcement |
+| UBA, Filosofía y Letras | letras.filo.uba.ar/novedades · filo.uba.ar/novedades · investigacion.filo.uba.ar · posgrado.filo.uba.ar · revistascientificas.filo.uba.ar/index.php/filologia/announcement |
 | Institutos UBA | ilar.institutos.filo.uba.ar (ILA, El Matadero) · iflh.institutos.filo.uba.ar · ilh.institutos.filo.uba.ar · ifc.institutos.filo.uba.ar · iae.institutos.filo.uba.ar |
 | UNLP, FaHCE | congresos.fahce.unlp.edu.ar (Orbis Tertius, AALFF y otros) · idihcs.fahce.unlp.edu.ar (agenda, convocatorias) · orbistertius / olivar / synthesis (.fahce.unlp.edu.ar/announcement) |
 | UNMdP | fh.mdp.edu.ar/revistas/index.php/{etl, catalejos, celehis}/announcement · humanidades.mdp.edu.ar |
@@ -35,9 +35,12 @@ Contexto reutilizable para cualquier búsqueda en sitios académicos argentinos 
 | UNJu | fhycs.unju.edu.ar (posgrado/convocatorias) |
 | UNSE | fhu.unse.edu.ar (concursos docentes, revista Cifra) |
 | UNTDF | untdf.edu.ar/convocatorias (incluye cargos docentes) |
-| Otras que cargan bien | UNICEN (fch.unicen.edu.ar), UNLPam (humanas, cerac), UNRN, UNPA, UNSL (unsl.edu.ar), UNViMe, UNRC, UNVM (humanas.unvm.edu.ar), UNER, UNRaf, UNDeC, UNGS (ungs.edu.ar), UNAHUR, UNLa, UNPAZ, UNAJ, UNM, UNLu, UNA, UNIPE, UNAB, UNCA (huma.unca.edu.ar/novedades) |
+| Otras que cargan bien | UNLPam (humanas, cerac), UNRN, UNPA, UNSL (unsl.edu.ar), UNViMe, UNRC, UNVM (humanas.unvm.edu.ar), UNER, UNRaf, UNDeC, UNGS (ungs.edu.ar), UNAHUR, UNLa, UNPAZ, UNAJ, UNM, UNLu, UNA, UNIPE, UNAB, UNCA (huma.unca.edu.ar/novedades) |
 | Revistas independientes | Luthor (revistaluthor.com.ar/ojs/…/llamado_a_articulos) |
-| España e hispanismo | ucm.es/literaturashispanicas/informacion-sobre-congresos-y-seminarios-1 (la lista más completa de congresos) · hispanistas.ca (boletín y congreso) · revistas.uva.es (Siglo XXI, Ogigia) · ojs.elte.hu/lejana · revistas.um.es/monteagudo · ale.ua.es · revistes.ub.edu/452f |
+| España e hispanismo | ucm.es/literaturashispanicas/informacion-sobre-congresos-y-seminarios-1 (la lista más completa de congresos) · hispanistas.ca (boletín y congreso) · revistas.uva.es (Siglo XXI, Ogigia) · revistas.um.es/monteagudo · ale.ua.es · revistes.ua.es/pangeas · erevistas.publicaciones.uah.es/ojs/index.php/pasavento · revistas.ucm.es/index.php/{ESTR, PYGM} · studiaaurea.com · journals.uco.es/index.php/hikma |
+| América Latina | revistas.unal.edu.co/index.php/lthc/announcement · revistas.udea.edu.co/index.php/{elc, mutatismutandis} · revistas.uniandes.edu.co/index.php/perifrasis/callforpapers · elpezylaflecha.uv.mx · revistas.filos.unam.mx/index.php/nuevaspoligrafias/announcement · revistas.uasb.edu.ec/index.php/kipus/announcement |
+| Brasil (con límite) | periodicos.ufmg.br/index.php/{caligrama, aletria}/announcement · revistas.usp.br/caracol/en/announcement · periodicos.uff.br/gragoata/announcement |
+| Asociaciones | aincrit.org (jornadas de teatro) · asociacionpandora.com (FemCrítica) |
 | Becas | convocatorias.conicet.gov.ar/becas (calendario) |
 
 ## 3. Sitios que bloquean la lectura automática (revisar a mano)
@@ -52,10 +55,13 @@ Tienen barreras contra bots (Anubis, BunkerWeb), no resuelven la dirección o da
 - **UNR:** badebec.unr.edu.ar y rephip.unr.edu.ar (sin respuesta).
 - **UNCo:** revele.uncoma.edu.ar (Anubis; Pilquen).
 - **Error 403:** UNLaM, UNO, UNSAdA, UNNOBA y UNCAus.
-- **Error 503 o caídos:** humanidades.unsa.edu.ar, revista.fhycs.unju.edu.ar, revistas.unq.edu.ar, fhaycs.uader.edu.ar, aal.edu.ar y aaea.com.ar. El 21/12/2026 volvieron a cargar unf.edu.ar, iibicrit.conicet.gov.ar, uno.edu.ar y rephip.unr.edu.ar.
-- **robots.txt que prohíbe la lectura automática (21/12/2026):** revistascientificas.filo.uba.ar/index.php/matadero/announcement (usar ilar.institutos.filo.uba.ar), revistes.ub.edu (452ºF) y revistaseug.ugr.es (Letral).
+- **Error 503 o caídos:** humanidades.unsa.edu.ar, revista.fhycs.unju.edu.ar, revistas.unq.edu.ar, fhaycs.uader.edu.ar, aaea.com.ar, fch.unicen.edu.ar, ojs.elte.hu/lejana y orbistertius.fahce.unlp.edu.ar. El 30/12/2026 volvieron a cargar aal.edu.ar y la lista de congresos de la UCM, y volvió a fallar iibicrit.conicet.gov.ar.
+- **Posibles direcciones nuevas, a confirmar (cargaron el 30/12/2026):** www.orbistertius.unlp.edu.ar/announcement, fhaycs-uader.edu.ar e iilionline.org.
+- **Otros bloqueos anti-bots de América Latina (30/12/2026):** Revista Chilena de Literatura (Anubis), Letras de la UNA de Costa Rica (captcha), La Palabra de la UPTC (BunkerWeb) y Co-herencia de EAFIT (Incapsula).
+- **Fechas anteriores:** El 21/12/2026 volvieron a cargar unf.edu.ar, iibicrit.conicet.gov.ar, uno.edu.ar y rephip.unr.edu.ar.
+- **robots.txt que prohíbe la lectura automática (30/12/2026):** revistascientificas.filo.uba.ar/index.php/{matadero, exlibris, telondefondo}/announcement (para El Matadero, usar ilar.institutos.filo.uba.ar), uco.es (congresos), asphs.net, revistas.pucp.edu.pe (Espinela), revistes.ub.edu (452ºF) y revistaseug.ugr.es (Letral).
 - **No resuelven:** traductorado.filo.uba.ar, aalc.com.ar, aalitcomparada.org.ar, aadec.org.ar, fch.unsl.edu.ar, humanidades.uns.edu.ar, revistas.unrn.edu.ar, revistas.unp.edu.ar, revistas.unpaz.edu.ar y la revista científica de la FHyCS de la UNaM.
-- **Otros:** hispanismo.cervantes.es sigue en mantenimiento (la sección de convocatorias redirige a una página de mantenimiento, 21/12/2026); iili.org es un dominio vencido y en venta (la Revista Iberoamericana se mudó: falta confirmar el sitio nuevo); USAL Gramma y UCA Letras dieron 404 en la ruta de avisos vieja (ya tienen dirección nueva en la sección 2).
+- **Otros:** hispanismo.cervantes.es sigue en mantenimiento (la sección de convocatorias redirige a una página de mantenimiento, 30/12/2026); iili.org es un dominio vencido y en venta (la Revista Iberoamericana se mudó: falta confirmar el sitio nuevo); USAL Gramma y UCA Letras dieron 404 en la ruta de avisos vieja (ya tienen dirección nueva en la sección 2).
 - **Ya cubiertos por otra dirección (no reintentar):** ila.institutos.filo.uba.ar → ilar.institutos.filo.uba.ar; celehis.mdp.edu.ar → fh.mdp.edu.ar/revistas/index.php/celehis y humanidades.mdp.edu.ar; revistas.unt.edu.ar (Telar) → revistatelar.ct.unt.edu.ar.
 - **Fuentes secundarias para los bloqueados:** para la **UNC**, unc.edu.ar/noticias, ffyh.unc.edu.ar/ciffyh y lenguas.unc.edu.ar (difunde jornadas de la UNC y de literatura comparada); para la **UNL**, unl.edu.ar/noticias y unl.edu.ar/agendacultural (letras y convocatorias); para la **UNSAM**, noticias.unsam.edu.ar. Las revistas de revistas.unc.edu.ar (Recial, Heterotopías) prohíben bots en su robots.txt y bibliotecavirtual.unl.edu.ar y fhuc.unl.edu.ar (incluido CEDINTEL) muestran el desafío de BunkerWeb: sus llamados suelen recircular en la lista de congresos de la UCM y en las noticias de cada universidad. Sirven para enterarse; el dato se confirma igual en la página oficial cuando se pueda.
 
@@ -131,9 +137,9 @@ Privadas con revistas de letras: USAL, UCA, UB y UCU (Saga y Crisis).
 
 No entraron porque su página oficial no se pudo leer automáticamente el 11/12/2026. Sumarlas cuando se confirmen a mano o cuando el sitio deje de bloquear:
 
-- **Argentina:** Recial y Heterotopías (UNC), Badebec (UNR), El Taco en la Brea (UNL) y exlibris (UBA, la página pide iniciar sesión). Telar (UNT) ya tiene dirección confirmada: revistatelar.ct.unt.edu.ar.
-- **América Latina:** Revista Iberoamericana (IILI, error 503), Revista Chilena de Literatura (Anubis), Taller de Letras y Acta Literaria (falta confirmar la dirección), Estudios de Literatura Colombiana (UdeA, error 403); Mutatis Mutandis (UdeA) cargó bien el 21/12/2026 en revistas.udea.edu.co/index.php/mutatismutandis, Nueva Revista de Filología Hispánica (error 403) y Remate de Males (falla de DNS).
-- **España y Europa:** Letral e Impossibilia (UGR, Anubis), Lejana (error 403), Kamchatka (error 403), Ocnos (error 403), Revista de Filología Española (falla de DNS), y Pasavento y Revista de Poética Medieval (falta confirmar la dirección).
+- **Argentina:** Recial y Heterotopías (UNC), Badebec (UNR), El Taco en la Brea (UNL) y exlibris (UBA, la página pide iniciar sesión).
+- **América Latina:** Revista Iberoamericana (IILI, error 503), Revista Chilena de Literatura (Anubis), Taller de Letras y Acta Literaria (falta confirmar la dirección), Mutatis Mutandis (UdeA) cargó bien el 21/12/2026 en revistas.udea.edu.co/index.php/mutatismutandis, Nueva Revista de Filología Hispánica (error 403) y Remate de Males (falla de DNS).
+- **España y Europa:** Letral e Impossibilia (UGR, Anubis), Lejana (error 403), Kamchatka (error 403), Ocnos (error 403), Revista de Filología Española (falla de DNS) y Revista de Poética Medieval (falta confirmar la dirección).
 
 ## 9. Estado de las fuentes (`docs/estado-fuentes.json`)
 
